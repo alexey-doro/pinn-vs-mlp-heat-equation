@@ -1,0 +1,479 @@
+{
+ "date": "2026-12-28T18:05:04",
+ "command": "stage2/run2.py --config stage2/configs/suites/I1.toml --desc I1 Adam + L-BFGS continuation",
+ "description": "I1 Adam + L-BFGS continuation",
+ "config_file": "stage2/configs/suites/I1.toml",
+ "set_overrides": [],
+ "diff_from_default": {
+  "description": "I1 Adam + L-BFGS continuation",
+  "train.log_grad_norms": true,
+  "suite.s2.ansatz": "none",
+  "suite.s2.reg_type": "none",
+  "suite.s2.reg_weight": 0.0,
+  "suite.s2.n_val": 0,
+  "suite.s2.val_every": 100,
+  "suite.s2.patience": 20,
+  "suite.s2.checkpoints": [
+   500,
+   2000
+  ],
+  "suite.s2.diag_steps": [
+   10,
+   100,
+   500,
+   1000
+  ],
+  "suite.s2.colloc_strategy": "fixed",
+  "suite.s2.colloc_every": 100,
+  "suite.s2.colloc_nested": false,
+  "suite.s2.colloc_base": 1000,
+  "suite.s2.parent_run": "",
+  "suite.s2.continue_opt": "",
+  "suite.s2.closure_budget": 2000,
+  "suite.s2.continue_dtype": "float64",
+  "suite.s2.continue_lr": 1e-05,
+  "suite.s2.lbfgs_lr": 1.0,
+  "suite.s2.lbfgs_max_iter": 20,
+  "suite.s2.lbfgs_history": 50,
+  "suite.s2.lbfgs_tolerance_grad": 0.0,
+  "suite.s2.lbfgs_tolerance_change": 0.0,
+  "suite.s2.learn_nu": false,
+  "suite.s2.nu_init": 0.05,
+  "suite.s2.nu_eps": 1e-06,
+  "suite.s2.n_test_new": 10000,
+  "suite.name": "I1",
+  "suite.blocks": [
+   {
+    "name": "I1_A_nodata_pde_only",
+    "set": {
+     "data.n_obs_list": [
+      20
+     ],
+     "data.sigma_list": [
+      0.05
+     ],
+     "train.w_data": 0.0,
+     "train.w_ic": 0.0,
+     "train.w_bc": 0.0,
+     "train.w_pde": 1.0,
+     "suite.s2.parent_run": "results/run_005"
+    },
+    "variants": [
+     {
+      "name": "pde_only_lbfgs",
+      "set": {
+       "suite.s2.continue_opt": "lbfgs"
+      }
+     },
+     {
+      "name": "pde_only_adam",
+      "set": {
+       "suite.s2.continue_opt": "adam"
+      }
+     }
+    ]
+   },
+   {
+    "name": "I1_A_nodata_physics_only",
+    "set": {
+     "data.n_obs_list": [
+      20
+     ],
+     "data.sigma_list": [
+      0.05
+     ],
+     "train.w_data": 0.0,
+     "train.w_ic": 1.0,
+     "train.w_bc": 1.0,
+     "train.w_pde": 1.0,
+     "suite.s2.parent_run": "results/run_005"
+    },
+    "variants": [
+     {
+      "name": "physics_only_lbfgs",
+      "set": {
+       "suite.s2.continue_opt": "lbfgs"
+      }
+     },
+     {
+      "name": "physics_only_adam",
+      "set": {
+       "suite.s2.continue_opt": "adam"
+      }
+     }
+    ]
+   },
+   {
+    "name": "I1_R1_mlp",
+    "set": {
+     "data.n_obs_list": [
+      20
+     ],
+     "data.sigma_list": [
+      0.05
+     ],
+     "train.w_data": 1.0,
+     "train.w_ic": 1.0,
+     "train.w_bc": 1.0,
+     "train.w_pde": 0.0,
+     "suite.s2.parent_run": "results/run_004"
+    },
+    "variants": [
+     {
+      "name": "mlp_lbfgs",
+      "set": {
+       "suite.s2.continue_opt": "lbfgs"
+      }
+     },
+     {
+      "name": "mlp_adam",
+      "set": {
+       "suite.s2.continue_opt": "adam"
+      }
+     }
+    ]
+   },
+   {
+    "name": "I1_R1_pinn_l1",
+    "set": {
+     "data.n_obs_list": [
+      20
+     ],
+     "data.sigma_list": [
+      0.05
+     ],
+     "train.w_data": 1.0,
+     "train.w_ic": 1.0,
+     "train.w_bc": 1.0,
+     "train.w_pde": 1.0,
+     "suite.s2.parent_run": "results/run_004"
+    },
+    "variants": [
+     {
+      "name": "pinn_l1_lbfgs",
+      "set": {
+       "suite.s2.continue_opt": "lbfgs"
+      }
+     },
+     {
+      "name": "pinn_l1_adam",
+      "set": {
+       "suite.s2.continue_opt": "adam"
+      }
+     }
+    ]
+   },
+   {
+    "name": "I1_R1_pinn_l10",
+    "set": {
+     "data.n_obs_list": [
+      20
+     ],
+     "data.sigma_list": [
+      0.05
+     ],
+     "train.w_data": 1.0,
+     "train.w_ic": 1.0,
+     "train.w_bc": 1.0,
+     "train.w_pde": 10.0,
+     "suite.s2.parent_run": "results/run_005"
+    },
+    "variants": [
+     {
+      "name": "pinn_l10_lbfgs",
+      "set": {
+       "suite.s2.continue_opt": "lbfgs"
+      }
+     },
+     {
+      "name": "pinn_l10_adam",
+      "set": {
+       "suite.s2.continue_opt": "adam"
+      }
+     }
+    ]
+   },
+   {
+    "name": "I1_R1_pinn_l100",
+    "set": {
+     "data.n_obs_list": [
+      20
+     ],
+     "data.sigma_list": [
+      0.05
+     ],
+     "train.w_data": 1.0,
+     "train.w_ic": 1.0,
+     "train.w_bc": 1.0,
+     "train.w_pde": 100.0,
+     "suite.s2.parent_run": "results/run_005"
+    },
+    "variants": [
+     {
+      "name": "pinn_l100_lbfgs",
+      "set": {
+       "suite.s2.continue_opt": "lbfgs"
+      }
+     },
+     {
+      "name": "pinn_l100_adam",
+      "set": {
+       "suite.s2.continue_opt": "adam"
+      }
+     }
+    ]
+   },
+   {
+    "name": "I1_R1_pinn_l1000",
+    "set": {
+     "data.n_obs_list": [
+      20
+     ],
+     "data.sigma_list": [
+      0.05
+     ],
+     "train.w_data": 1.0,
+     "train.w_ic": 1.0,
+     "train.w_bc": 1.0,
+     "train.w_pde": 1000.0,
+     "suite.s2.parent_run": "results/run_009"
+    },
+    "variants": [
+     {
+      "name": "pinn_l1000_lbfgs",
+      "set": {
+       "suite.s2.continue_opt": "lbfgs"
+      }
+     },
+     {
+      "name": "pinn_l1000_adam",
+      "set": {
+       "suite.s2.continue_opt": "adam"
+      }
+     }
+    ]
+   },
+   {
+    "name": "I1_R1_pinn_l10000",
+    "set": {
+     "data.n_obs_list": [
+      20
+     ],
+     "data.sigma_list": [
+      0.05
+     ],
+     "train.w_data": 1.0,
+     "train.w_ic": 1.0,
+     "train.w_bc": 1.0,
+     "train.w_pde": 10000.0,
+     "suite.s2.parent_run": "results/run_009"
+    },
+    "variants": [
+     {
+      "name": "pinn_l10000_lbfgs",
+      "set": {
+       "suite.s2.continue_opt": "lbfgs"
+      }
+     },
+     {
+      "name": "pinn_l10000_adam",
+      "set": {
+       "suite.s2.continue_opt": "adam"
+      }
+     }
+    ]
+   },
+   {
+    "name": "I1_R2_mlp",
+    "set": {
+     "data.n_obs_list": [
+      200
+     ],
+     "data.sigma_list": [
+      0.0
+     ],
+     "train.w_data": 1.0,
+     "train.w_ic": 1.0,
+     "train.w_bc": 1.0,
+     "train.w_pde": 0.0,
+     "suite.s2.parent_run": "results/run_004"
+    },
+    "variants": [
+     {
+      "name": "mlp_lbfgs",
+      "set": {
+       "suite.s2.continue_opt": "lbfgs"
+      }
+     },
+     {
+      "name": "mlp_adam",
+      "set": {
+       "suite.s2.continue_opt": "adam"
+      }
+     }
+    ]
+   },
+   {
+    "name": "I1_R2_pinn_l1",
+    "set": {
+     "data.n_obs_list": [
+      200
+     ],
+     "data.sigma_list": [
+      0.0
+     ],
+     "train.w_data": 1.0,
+     "train.w_ic": 1.0,
+     "train.w_bc": 1.0,
+     "train.w_pde": 1.0,
+     "suite.s2.parent_run": "results/run_004"
+    },
+    "variants": [
+     {
+      "name": "pinn_l1_lbfgs",
+      "set": {
+       "suite.s2.continue_opt": "lbfgs"
+      }
+     },
+     {
+      "name": "pinn_l1_adam",
+      "set": {
+       "suite.s2.continue_opt": "adam"
+      }
+     }
+    ]
+   },
+   {
+    "name": "I1_R2_pinn_l10",
+    "set": {
+     "data.n_obs_list": [
+      200
+     ],
+     "data.sigma_list": [
+      0.0
+     ],
+     "train.w_data": 1.0,
+     "train.w_ic": 1.0,
+     "train.w_bc": 1.0,
+     "train.w_pde": 10.0,
+     "suite.s2.parent_run": "results/run_008"
+    },
+    "variants": [
+     {
+      "name": "pinn_l10_lbfgs",
+      "set": {
+       "suite.s2.continue_opt": "lbfgs"
+      }
+     },
+     {
+      "name": "pinn_l10_adam",
+      "set": {
+       "suite.s2.continue_opt": "adam"
+      }
+     }
+    ]
+   },
+   {
+    "name": "I1_R2_pinn_l100",
+    "set": {
+     "data.n_obs_list": [
+      200
+     ],
+     "data.sigma_list": [
+      0.0
+     ],
+     "train.w_data": 1.0,
+     "train.w_ic": 1.0,
+     "train.w_bc": 1.0,
+     "train.w_pde": 100.0,
+     "suite.s2.parent_run": "results/run_008"
+    },
+    "variants": [
+     {
+      "name": "pinn_l100_lbfgs",
+      "set": {
+       "suite.s2.continue_opt": "lbfgs"
+      }
+     },
+     {
+      "name": "pinn_l100_adam",
+      "set": {
+       "suite.s2.continue_opt": "adam"
+      }
+     }
+    ]
+   },
+   {
+    "name": "I1_R2_pinn_l1000",
+    "set": {
+     "data.n_obs_list": [
+      200
+     ],
+     "data.sigma_list": [
+      0.0
+     ],
+     "train.w_data": 1.0,
+     "train.w_ic": 1.0,
+     "train.w_bc": 1.0,
+     "train.w_pde": 1000.0,
+     "suite.s2.parent_run": "results/run_009"
+    },
+    "variants": [
+     {
+      "name": "pinn_l1000_lbfgs",
+      "set": {
+       "suite.s2.continue_opt": "lbfgs"
+      }
+     },
+     {
+      "name": "pinn_l1000_adam",
+      "set": {
+       "suite.s2.continue_opt": "adam"
+      }
+     }
+    ]
+   },
+   {
+    "name": "I1_R2_pinn_l10000",
+    "set": {
+     "data.n_obs_list": [
+      200
+     ],
+     "data.sigma_list": [
+      0.0
+     ],
+     "train.w_data": 1.0,
+     "train.w_ic": 1.0,
+     "train.w_bc": 1.0,
+     "train.w_pde": 10000.0,
+     "suite.s2.parent_run": "results/run_009"
+    },
+    "variants": [
+     {
+      "name": "pinn_l10000_lbfgs",
+      "set": {
+       "suite.s2.continue_opt": "lbfgs"
+      }
+     },
+     {
+      "name": "pinn_l10000_adam",
+      "set": {
+       "suite.s2.continue_opt": "adam"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "n_cases": 84,
+ "versions": {
+  "python": "3.11.9",
+  "torch": "2.16.0",
+  "numpy": "2.4.6",
+  "pandas": "3.1.2",
+  "platform": "macOS-27.3-arm64-arm-64bit"
+ },
+ "n_done": 84,
+ "finished": "2026-12-28T18:07:23",
+ "elapsed_s": 138.2241483329999
+}

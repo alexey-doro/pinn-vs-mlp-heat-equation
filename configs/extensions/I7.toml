@@ -1,0 +1,112 @@
+# I7: confirmation seeds 45-51. Configurations fixed before the first run: 13 x 7 = 91 trainings.
+# Strengthened MLP = early-stopped PV selection of I3: R1 AdamW 1e-6, R2 AdamW 1e-3. Regularized MLP (R1) =
+# L2 1e-3. Improved PINN: (a) hard IC+BC, lambda = 1; (b) soft, weights (1,100,100,1000), noticed on test error on
+# seeds 42-44 (I25), so seeds 45-51 are its confirmation.
+[suite]
+name = "I7"
+
+[data]
+seeds = [45, 46, 47, 48, 49, 50, 51]
+
+[train]
+log_grad_norms = true
+
+[suite.s2]
+n_val = 20
+val_every = 100
+patience = 20
+diag_steps = [0, 10, 100, 500, 1000, 2500, 5000, 10000, 20000]
+
+[[suite.blocks]]
+name = "I7_R1"
+[suite.blocks.set]
+"data.n_obs_list" = [20]
+"data.sigma_list" = [0.05]
+"problem.ic" = "A"
+[[suite.blocks.variants]]
+name = "mlp"
+[suite.blocks.variants.set]
+"train.w_pde" = 0.0
+[[suite.blocks.variants]]
+name = "pinn"
+[suite.blocks.variants.set]
+"train.w_pde" = 1.0
+[[suite.blocks.variants]]
+name = "strengthened_mlp"
+[suite.blocks.variants.set]
+"train.w_pde" = 0.0
+"suite.s2.reg_type" = "adamw"
+"suite.s2.reg_weight" = 1e-06
+[[suite.blocks.variants]]
+name = "regularized_mlp"
+[suite.blocks.variants.set]
+"train.w_pde" = 0.0
+"suite.s2.reg_type" = "l2"
+"suite.s2.reg_weight" = 0.001
+[[suite.blocks.variants]]
+name = "pinn_hard"
+[suite.blocks.variants.set]
+"train.w_pde" = 1.0
+"suite.s2.ansatz" = "hard_ic_bc"
+"train.w_ic" = 0.0
+"train.w_bc" = 0.0
+[[suite.blocks.variants]]
+name = "pinn_compensated"
+[suite.blocks.variants.set]
+"train.w_pde" = 1000.0
+"train.w_ic" = 100.0
+"train.w_bc" = 100.0
+
+[[suite.blocks]]
+name = "I7_R2"
+[suite.blocks.set]
+"data.n_obs_list" = [200]
+"data.sigma_list" = [0.0]
+"problem.ic" = "A"
+[[suite.blocks.variants]]
+name = "mlp"
+[suite.blocks.variants.set]
+"train.w_pde" = 0.0
+[[suite.blocks.variants]]
+name = "pinn"
+[suite.blocks.variants.set]
+"train.w_pde" = 1.0
+[[suite.blocks.variants]]
+name = "strengthened_mlp"
+[suite.blocks.variants.set]
+"train.w_pde" = 0.0
+"suite.s2.reg_type" = "adamw"
+"suite.s2.reg_weight" = 0.001
+[[suite.blocks.variants]]
+name = "pinn_hard"
+[suite.blocks.variants.set]
+"train.w_pde" = 1.0
+"suite.s2.ansatz" = "hard_ic_bc"
+"train.w_ic" = 0.0
+"train.w_bc" = 0.0
+[[suite.blocks.variants]]
+name = "pinn_compensated"
+[suite.blocks.variants.set]
+"train.w_pde" = 1000.0
+"train.w_ic" = 100.0
+"train.w_bc" = 100.0
+
+[[suite.blocks]]
+name = "I7_A_nodata"
+[suite.blocks.set]
+"data.n_obs_list" = [20]
+"data.sigma_list" = [0.05]
+"problem.ic" = "A"
+[[suite.blocks.variants]]
+name = "physics_only"
+[suite.blocks.variants.set]
+"train.w_pde" = 1.0
+"train.w_data" = 0.0
+[[suite.blocks.variants]]
+name = "hard_physics_only"
+[suite.blocks.variants.set]
+"train.w_pde" = 1.0
+"train.w_data" = 0.0
+"suite.s2.ansatz" = "hard_ic_bc"
+"train.w_ic" = 0.0
+"train.w_bc" = 0.0

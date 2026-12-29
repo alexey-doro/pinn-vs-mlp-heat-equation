@@ -1,0 +1,63 @@
+{
+ "date": "2026-12-21T02:18:07",
+ "command": "run.py --config configs/suites/E-S.toml --desc E-S",
+ "description": "E-S",
+ "config_file": "configs/suites/E-S.toml",
+ "set_overrides": [],
+ "diff_from_default": {
+  "description": "E-S",
+  "data.n_obs_list": [
+   20
+  ],
+  "data.sigma_list": [
+   0.05
+  ],
+  "suite.name": "E-S",
+  "suite.blocks": [
+   {
+    "name": "ES_R1",
+    "sweep": {
+     "mode": "grid",
+     "axes": {
+      "train.steps": [
+       5000,
+       40000
+      ]
+     }
+    },
+    "variants": [
+     {
+      "name": "mlp",
+      "set": {
+       "train.w_pde": 0.0
+      }
+     },
+     {
+      "name": "pinn",
+      "set": {
+       "train.w_pde": 1.0
+      }
+     },
+     {
+      "name": "physics_only",
+      "set": {
+       "train.w_data": 0.0,
+       "train.w_pde": 1.0
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "n_cases": 18,
+ "versions": {
+  "python": "3.11.9",
+  "torch": "2.16.0",
+  "numpy": "2.4.6",
+  "pandas": "3.1.2",
+  "platform": "macOS-27.3-arm64-arm-64bit"
+ },
+ "n_done": 18,
+ "finished": "2026-12-21T02:20:57",
+ "elapsed_s": 170.29633687499881
+}

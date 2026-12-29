@@ -1,0 +1,20 @@
+
+# Control run_017: MLP and correct-nu PINN with 5000 steps, matched to E7_short.toml.
+[suite]
+name = "short_controls"
+[train]
+steps = 5000
+[[suite.blocks]]
+name = "controls_R1"
+[suite.blocks.set]
+"data.n_obs_list" = [20]
+"data.sigma_list" = [0.05]
+[suite.blocks.sweep.axes]
+"train.w_pde" = [0.0, 0.1, 1.0, 10.0, 100.0]
+[[suite.blocks]]
+name = "controls_R2"
+[suite.blocks.set]
+"data.n_obs_list" = [200]
+"data.sigma_list" = [0.0]
+[suite.blocks.sweep.axes]
+"train.w_pde" = [0.0, 0.1, 1.0, 10.0, 100.0]

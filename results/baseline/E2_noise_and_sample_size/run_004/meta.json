@@ -1,0 +1,27 @@
+{
+ "date": "2026-12-21T02:07:03",
+ "command": "run.py --config configs/suites/E2.toml --desc E2",
+ "description": "E2",
+ "config_file": "configs/suites/E2.toml",
+ "set_overrides": [],
+ "diff_from_default": {
+  "description": "E2",
+  "suite.name": "E2",
+  "sweep.mode": "grid",
+  "sweep.axes.train.w_pde": [
+   0.0,
+   1.0
+  ]
+ },
+ "n_cases": 48,
+ "versions": {
+  "python": "3.11.9",
+  "torch": "2.16.0",
+  "numpy": "2.4.6",
+  "pandas": "3.1.2",
+  "platform": "macOS-27.3-arm64-arm-64bit"
+ },
+ "n_done": 48,
+ "finished": "2026-12-21T02:12:20",
+ "elapsed_s": 317.2961233749993
+}

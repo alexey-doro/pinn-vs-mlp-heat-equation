@@ -1,0 +1,24 @@
+2026-12-21T02:34:51 [1/12] E2s__mlp__w_pde=0.0__seed42__n020g4x5__sig0.05: done wall=18.7s rmse=3.917e-02
+2026-12-21T02:34:51 [2/12] E2s__mlp__w_pde=0.0__seed43__n020g4x5__sig0.05: done wall=18.7s rmse=1.888e-02
+2026-12-21T02:34:52 [3/12] E2s__mlp__w_pde=0.0__seed43__n050g5x10__sig0.05: done wall=19.0s rmse=2.554e-02
+2026-12-21T02:34:52 [4/12] E2s__mlp__w_pde=0.0__seed44__n020g4x5__sig0.05: done wall=19.0s rmse=2.536e-02
+2026-12-21T02:34:52 [5/12] E2s__mlp__w_pde=0.0__seed44__n050g5x10__sig0.05: done wall=19.1s rmse=4.657e-02
+2026-12-21T02:34:52 [6/12] E2s__mlp__w_pde=0.0__seed42__n050g5x10__sig0.05: done wall=19.3s rmse=3.657e-02
+2026-12-21T02:35:32 [7/12] E2s__pinn__w_pde=1.0__seed42__n020g4x5__sig0.05: done wall=60.0s rmse=8.769e-03
+2026-12-21T02:35:51 [8/12] E2s__pinn__w_pde=1.0__seed43__n020g4x5__sig0.05: done wall=60.3s rmse=4.486e-03
+2026-12-21T02:35:52 [9/12] E2s__pinn__w_pde=1.0__seed42__n050g5x10__sig0.05: done wall=61.2s rmse=6.224e-03
+2026-12-21T02:35:53 [10/12] E2s__pinn__w_pde=1.0__seed43__n050g5x10__sig0.05: done wall=61.0s rmse=2.562e-03
+2026-12-21T02:35:53 [11/12] E2s__pinn__w_pde=1.0__seed44__n050g5x10__sig0.05: done wall=61.1s rmse=2.635e-03
+2026-12-21T02:35:53 [12/12] E2s__pinn__w_pde=1.0__seed44__n020g4x5__sig0.05: done wall=61.7s rmse=8.273e-03
+2026-12-21T02:41:05 [1/12] E2s__mlp__w_pde=0.0__seed42__n020g4x5__sig0.05: skipped 
+2026-12-21T02:41:05 [2/12] E2s__mlp__w_pde=0.0__seed42__n050g5x10__sig0.05: skipped 
+2026-12-21T02:41:05 [3/12] E2s__mlp__w_pde=0.0__seed43__n020g4x5__sig0.05: skipped 
+2026-12-21T02:41:05 [4/12] E2s__mlp__w_pde=0.0__seed43__n050g5x10__sig0.05: skipped 
+2026-12-21T02:41:05 [5/12] E2s__mlp__w_pde=0.0__seed44__n020g4x5__sig0.05: skipped 
+2026-12-21T02:41:05 [6/12] E2s__mlp__w_pde=0.0__seed44__n050g5x10__sig0.05: skipped 
+2026-12-21T02:41:05 [7/12] E2s__pinn__w_pde=1.0__seed42__n020g4x5__sig0.05: skipped 
+2026-12-21T02:41:05 [8/12] E2s__pinn__w_pde=1.0__seed42__n050g5x10__sig0.05: skipped 
+2026-12-21T02:41:05 [9/12] E2s__pinn__w_pde=1.0__seed43__n020g4x5__sig0.05: skipped 
+2026-12-21T02:41:05 [10/12] E2s__pinn__w_pde=1.0__seed43__n050g5x10__sig0.05: skipped 
+2026-12-21T02:41:05 [11/12] E2s__pinn__w_pde=1.0__seed44__n020g4x5__sig0.05: skipped 
+2026-12-21T02:41:05 [12/12] E2s__pinn__w_pde=1.0__seed44__n050g5x10__sig0.05: skipped 

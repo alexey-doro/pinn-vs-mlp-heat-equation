@@ -1,0 +1,5 @@
+steps,regime,cases,beats_mlp,beats_true
+5000,R1,60,28,3
+5000,R2,60,0,0
+20000,R1,60,60,3
+20000,R2,60,0,0

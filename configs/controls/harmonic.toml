@@ -1,0 +1,13 @@
+
+# Control run_016: recovery of the rapidly decaying mode 24 (clean data).
+[suite]
+name = "harmonic"
+[problem]
+ic = "high_harmonic"
+[data]
+n_obs_list = [50]
+sigma_list = [0.0]
+[sweep]
+mode = "grid"
+[sweep.axes]
+"train.w_pde" = [0.0, 1.0]

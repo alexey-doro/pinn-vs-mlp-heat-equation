@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-28T11:05:18",
+ "command": "run.py --config configs/suites/equal_time.toml --workers 1",
+ "description": "equal_time",
+ "config_file": "configs/suites/equal_time.toml",
+ "set_overrides": [],
+ "diff_from_default": {
+  "description": "equal_time",
+  "data.n_obs_list": [
+   20
+  ],
+  "data.sigma_list": [
+   0.05
+  ],
+  "train.time_budget_s": 10.0,
+  "train.lr_schedule": "const",
+  "train.steps": 200000,
+  "suite.name": "equal_time",
+  "sweep.mode": "grid",
+  "sweep.axes.train.w_pde": [
+   0.0,
+   1.0
+  ]
+ },
+ "n_cases": 6,
+ "versions": {
+  "python": "3.12.16",
+  "torch": "2.16.0",
+  "numpy": "2.5.5",
+  "pandas": "3.1.2",
+  "platform": "macOS-27.0.1-arm64-arm-64bit"
+ },
+ "n_done": 6,
+ "finished": "2026-12-28T11:06:19",
+ "elapsed_s": 61.54049583298911
+}

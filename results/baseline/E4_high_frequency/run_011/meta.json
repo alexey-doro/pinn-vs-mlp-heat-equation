@@ -1,0 +1,35 @@
+{
+ "date": "2026-12-21T02:33:08",
+ "command": "run.py --config configs/suites/E4.toml --desc E4",
+ "description": "E4",
+ "config_file": "configs/suites/E4.toml",
+ "set_overrides": [],
+ "diff_from_default": {
+  "description": "E4",
+  "problem.ic": "B",
+  "data.n_obs_list": [
+   20,
+   50
+  ],
+  "data.sigma_list": [
+   0.0
+  ],
+  "suite.name": "E4",
+  "sweep.mode": "grid",
+  "sweep.axes.train.w_pde": [
+   0.0,
+   1.0
+  ]
+ },
+ "n_cases": 12,
+ "versions": {
+  "python": "3.11.9",
+  "torch": "2.16.0",
+  "numpy": "2.4.6",
+  "pandas": "3.1.2",
+  "platform": "macOS-27.3-arm64-arm-64bit"
+ },
+ "n_done": 12,
+ "finished": "2026-12-21T02:34:30",
+ "elapsed_s": 82.28060487499897
+}

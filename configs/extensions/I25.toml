@@ -1,0 +1,179 @@
+# I25: independent loss weights (data, IC, BC, PDE), R1 and R2, seeds 42-44: 11 x 2 x 3 = 66 trainings.
+# baseline (1,1,1,1) and strong_physics (1,1,1,1000) are reused from series 1 (reports/PLANNED_RUNS.csv).
+[suite]
+name = "I25"
+
+[data]
+seeds = [42, 43, 44]
+
+[train]
+log_grad_norms = true
+
+[suite.s2]
+diag_steps = [0, 10, 100, 500, 1000, 2500, 5000, 10000, 20000]
+
+[[suite.blocks]]
+name = "I25_R1"
+[suite.blocks.set]
+"data.n_obs_list" = [20]
+"data.sigma_list" = [0.05]
+[[suite.blocks.variants]]
+name = "data_low"
+[suite.blocks.variants.set]
+"train.w_data" = 0.1
+"train.w_ic" = 1.0
+"train.w_bc" = 1.0
+"train.w_pde" = 1.0
+[[suite.blocks.variants]]
+name = "data_high"
+[suite.blocks.variants.set]
+"train.w_data" = 10.0
+"train.w_ic" = 1.0
+"train.w_bc" = 1.0
+"train.w_pde" = 1.0
+[[suite.blocks.variants]]
+name = "ic_low"
+[suite.blocks.variants.set]
+"train.w_data" = 1.0
+"train.w_ic" = 0.1
+"train.w_bc" = 1.0
+"train.w_pde" = 1.0
+[[suite.blocks.variants]]
+name = "ic_high"
+[suite.blocks.variants.set]
+"train.w_data" = 1.0
+"train.w_ic" = 10.0
+"train.w_bc" = 1.0
+"train.w_pde" = 1.0
+[[suite.blocks.variants]]
+name = "bc_low"
+[suite.blocks.variants.set]
+"train.w_data" = 1.0
+"train.w_ic" = 1.0
+"train.w_bc" = 0.1
+"train.w_pde" = 1.0
+[[suite.blocks.variants]]
+name = "bc_high"
+[suite.blocks.variants.set]
+"train.w_data" = 1.0
+"train.w_ic" = 1.0
+"train.w_bc" = 10.0
+"train.w_pde" = 1.0
+[[suite.blocks.variants]]
+name = "strong_conditions"
+[suite.blocks.variants.set]
+"train.w_data" = 1.0
+"train.w_ic" = 10.0
+"train.w_bc" = 10.0
+"train.w_pde" = 1.0
+[[suite.blocks.variants]]
+name = "compensated_physics"
+[suite.blocks.variants.set]
+"train.w_data" = 1.0
+"train.w_ic" = 100.0
+"train.w_bc" = 100.0
+"train.w_pde" = 1000.0
+[[suite.blocks.variants]]
+name = "scaling_control"
+[suite.blocks.variants.set]
+"train.w_data" = 0.01
+"train.w_ic" = 1.0
+"train.w_bc" = 1.0
+"train.w_pde" = 10.0
+[[suite.blocks.variants]]
+name = "ic_only_compensated"
+[suite.blocks.variants.set]
+"train.w_data" = 1.0
+"train.w_ic" = 100.0
+"train.w_bc" = 1.0
+"train.w_pde" = 1000.0
+[[suite.blocks.variants]]
+name = "bc_only_compensated"
+[suite.blocks.variants.set]
+"train.w_data" = 1.0
+"train.w_ic" = 1.0
+"train.w_bc" = 100.0
+"train.w_pde" = 1000.0
+
+[[suite.blocks]]
+name = "I25_R2"
+[suite.blocks.set]
+"data.n_obs_list" = [200]
+"data.sigma_list" = [0.0]
+[[suite.blocks.variants]]
+name = "data_low"
+[suite.blocks.variants.set]
+"train.w_data" = 0.1
+"train.w_ic" = 1.0
+"train.w_bc" = 1.0
+"train.w_pde" = 1.0
+[[suite.blocks.variants]]
+name = "data_high"
+[suite.blocks.variants.set]
+"train.w_data" = 10.0
+"train.w_ic" = 1.0
+"train.w_bc" = 1.0
+"train.w_pde" = 1.0
+[[suite.blocks.variants]]
+name = "ic_low"
+[suite.blocks.variants.set]
+"train.w_data" = 1.0
+"train.w_ic" = 0.1
+"train.w_bc" = 1.0
+"train.w_pde" = 1.0
+[[suite.blocks.variants]]
+name = "ic_high"
+[suite.blocks.variants.set]
+"train.w_data" = 1.0
+"train.w_ic" = 10.0
+"train.w_bc" = 1.0
+"train.w_pde" = 1.0
+[[suite.blocks.variants]]
+name = "bc_low"
+[suite.blocks.variants.set]
+"train.w_data" = 1.0
+"train.w_ic" = 1.0
+"train.w_bc" = 0.1
+"train.w_pde" = 1.0
+[[suite.blocks.variants]]
+name = "bc_high"
+[suite.blocks.variants.set]
+"train.w_data" = 1.0
+"train.w_ic" = 1.0
+"train.w_bc" = 10.0
+"train.w_pde" = 1.0
+[[suite.blocks.variants]]
+name = "strong_conditions"
+[suite.blocks.variants.set]
+"train.w_data" = 1.0
+"train.w_ic" = 10.0
+"train.w_bc" = 10.0
+"train.w_pde" = 1.0
+[[suite.blocks.variants]]
+name = "compensated_physics"
+[suite.blocks.variants.set]
+"train.w_data" = 1.0
+"train.w_ic" = 100.0
+"train.w_bc" = 100.0
+"train.w_pde" = 1000.0
+[[suite.blocks.variants]]
+name = "scaling_control"
+[suite.blocks.variants.set]
+"train.w_data" = 0.01
+"train.w_ic" = 1.0
+"train.w_bc" = 1.0
+"train.w_pde" = 10.0
+[[suite.blocks.variants]]
+name = "ic_only_compensated"
+[suite.blocks.variants.set]
+"train.w_data" = 1.0
+"train.w_ic" = 100.0
+"train.w_bc" = 1.0
+"train.w_pde" = 1000.0
+[[suite.blocks.variants]]
+name = "bc_only_compensated"
+[suite.blocks.variants.set]
+"train.w_data" = 1.0
+"train.w_ic" = 1.0
+"train.w_bc" = 100.0
+"train.w_pde" = 1000.0

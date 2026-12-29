@@ -1,0 +1,749 @@
+tasks,priority,regime,config,seed,n_obs,sigma,ic,w_data,w_ic,w_bc,w_pde,steps,nu_m,width,n_colloc,s2,kind,new_training,reuse_run,reuse_id,parent_run,parent_id,est_worker_s,status
+I25,high,R1,baseline,42,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,,reuse,False,run_004,E2__pinn__w_pde=1.0__seed42__n020__sig0.05,,,0.0,available
+I25,high,R1,baseline,43,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,,reuse,False,run_004,E2__pinn__w_pde=1.0__seed43__n020__sig0.05,,,0.0,available
+I25,high,R1,baseline,44,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,,reuse,False,run_004,E2__pinn__w_pde=1.0__seed44__n020__sig0.05,,,0.0,available
+I25,high,R1,data_low,42,20,0.05,A,0.1,1.0,1.0,1.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I25,high,R1,data_low,43,20,0.05,A,0.1,1.0,1.0,1.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I25,high,R1,data_low,44,20,0.05,A,0.1,1.0,1.0,1.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I25,high,R1,data_high,42,20,0.05,A,10.0,1.0,1.0,1.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I25,high,R1,data_high,43,20,0.05,A,10.0,1.0,1.0,1.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I25,high,R1,data_high,44,20,0.05,A,10.0,1.0,1.0,1.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I25,high,R1,ic_low,42,20,0.05,A,1.0,0.1,1.0,1.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I25,high,R1,ic_low,43,20,0.05,A,1.0,0.1,1.0,1.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I25,high,R1,ic_low,44,20,0.05,A,1.0,0.1,1.0,1.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I25,high,R1,ic_high,42,20,0.05,A,1.0,10.0,1.0,1.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I25,high,R1,ic_high,43,20,0.05,A,1.0,10.0,1.0,1.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I25,high,R1,ic_high,44,20,0.05,A,1.0,10.0,1.0,1.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I25,high,R1,bc_low,42,20,0.05,A,1.0,1.0,0.1,1.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I25,high,R1,bc_low,43,20,0.05,A,1.0,1.0,0.1,1.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I25,high,R1,bc_low,44,20,0.05,A,1.0,1.0,0.1,1.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I25,high,R1,bc_high,42,20,0.05,A,1.0,1.0,10.0,1.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I25,high,R1,bc_high,43,20,0.05,A,1.0,1.0,10.0,1.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I25,high,R1,bc_high,44,20,0.05,A,1.0,1.0,10.0,1.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I25,high,R1,strong_conditions,42,20,0.05,A,1.0,10.0,10.0,1.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I25,high,R1,strong_conditions,43,20,0.05,A,1.0,10.0,10.0,1.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I25,high,R1,strong_conditions,44,20,0.05,A,1.0,10.0,10.0,1.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I25,high,R1,strong_physics,42,20,0.05,A,1.0,1.0,1.0,1000.0,20000,0.05,32,1000,,reuse,False,run_009,E3a_R1_ext__pinn__w_pde=1000.0__seed42__n020__sig0.05,,,0.0,available
+I25,high,R1,strong_physics,43,20,0.05,A,1.0,1.0,1.0,1000.0,20000,0.05,32,1000,,reuse,False,run_009,E3a_R1_ext__pinn__w_pde=1000.0__seed43__n020__sig0.05,,,0.0,available
+I25,high,R1,strong_physics,44,20,0.05,A,1.0,1.0,1.0,1000.0,20000,0.05,32,1000,,reuse,False,run_009,E3a_R1_ext__pinn__w_pde=1000.0__seed44__n020__sig0.05,,,0.0,available
+I25,high,R1,compensated_physics,42,20,0.05,A,1.0,100.0,100.0,1000.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I25,high,R1,compensated_physics,43,20,0.05,A,1.0,100.0,100.0,1000.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I25,high,R1,compensated_physics,44,20,0.05,A,1.0,100.0,100.0,1000.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I25,high,R1,scaling_control,42,20,0.05,A,0.01,1.0,1.0,10.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I25,high,R1,scaling_control,43,20,0.05,A,0.01,1.0,1.0,10.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I25,high,R1,scaling_control,44,20,0.05,A,0.01,1.0,1.0,10.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I25,high,R1,ic_only_compensated,42,20,0.05,A,1.0,100.0,1.0,1000.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I25,high,R1,ic_only_compensated,43,20,0.05,A,1.0,100.0,1.0,1000.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I25,high,R1,ic_only_compensated,44,20,0.05,A,1.0,100.0,1.0,1000.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I25,high,R1,bc_only_compensated,42,20,0.05,A,1.0,1.0,100.0,1000.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I25,high,R1,bc_only_compensated,43,20,0.05,A,1.0,1.0,100.0,1000.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I25,high,R1,bc_only_compensated,44,20,0.05,A,1.0,1.0,100.0,1000.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I25,high,R2,baseline,42,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,,reuse,False,run_004,E2__pinn__w_pde=1.0__seed42__n200__sig0.0,,,0.0,available
+I25,high,R2,baseline,43,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,,reuse,False,run_004,E2__pinn__w_pde=1.0__seed43__n200__sig0.0,,,0.0,available
+I25,high,R2,baseline,44,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,,reuse,False,run_004,E2__pinn__w_pde=1.0__seed44__n200__sig0.0,,,0.0,available
+I25,high,R2,data_low,42,200,0.0,A,0.1,1.0,1.0,1.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I25,high,R2,data_low,43,200,0.0,A,0.1,1.0,1.0,1.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I25,high,R2,data_low,44,200,0.0,A,0.1,1.0,1.0,1.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I25,high,R2,data_high,42,200,0.0,A,10.0,1.0,1.0,1.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I25,high,R2,data_high,43,200,0.0,A,10.0,1.0,1.0,1.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I25,high,R2,data_high,44,200,0.0,A,10.0,1.0,1.0,1.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I25,high,R2,ic_low,42,200,0.0,A,1.0,0.1,1.0,1.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I25,high,R2,ic_low,43,200,0.0,A,1.0,0.1,1.0,1.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I25,high,R2,ic_low,44,200,0.0,A,1.0,0.1,1.0,1.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I25,high,R2,ic_high,42,200,0.0,A,1.0,10.0,1.0,1.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I25,high,R2,ic_high,43,200,0.0,A,1.0,10.0,1.0,1.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I25,high,R2,ic_high,44,200,0.0,A,1.0,10.0,1.0,1.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I25,high,R2,bc_low,42,200,0.0,A,1.0,1.0,0.1,1.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I25,high,R2,bc_low,43,200,0.0,A,1.0,1.0,0.1,1.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I25,high,R2,bc_low,44,200,0.0,A,1.0,1.0,0.1,1.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I25,high,R2,bc_high,42,200,0.0,A,1.0,1.0,10.0,1.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I25,high,R2,bc_high,43,200,0.0,A,1.0,1.0,10.0,1.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I25,high,R2,bc_high,44,200,0.0,A,1.0,1.0,10.0,1.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I25,high,R2,strong_conditions,42,200,0.0,A,1.0,10.0,10.0,1.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I25,high,R2,strong_conditions,43,200,0.0,A,1.0,10.0,10.0,1.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I25,high,R2,strong_conditions,44,200,0.0,A,1.0,10.0,10.0,1.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I25,high,R2,strong_physics,42,200,0.0,A,1.0,1.0,1.0,1000.0,20000,0.05,32,1000,,reuse,False,run_009,E3b_R2_ext__pinn__w_pde=1000.0__seed42__n200__sig0.0,,,0.0,available
+I25,high,R2,strong_physics,43,200,0.0,A,1.0,1.0,1.0,1000.0,20000,0.05,32,1000,,reuse,False,run_009,E3b_R2_ext__pinn__w_pde=1000.0__seed43__n200__sig0.0,,,0.0,available
+I25,high,R2,strong_physics,44,200,0.0,A,1.0,1.0,1.0,1000.0,20000,0.05,32,1000,,reuse,False,run_009,E3b_R2_ext__pinn__w_pde=1000.0__seed44__n200__sig0.0,,,0.0,available
+I25,high,R2,compensated_physics,42,200,0.0,A,1.0,100.0,100.0,1000.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I25,high,R2,compensated_physics,43,200,0.0,A,1.0,100.0,100.0,1000.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I25,high,R2,compensated_physics,44,200,0.0,A,1.0,100.0,100.0,1000.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I25,high,R2,scaling_control,42,200,0.0,A,0.01,1.0,1.0,10.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I25,high,R2,scaling_control,43,200,0.0,A,0.01,1.0,1.0,10.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I25,high,R2,scaling_control,44,200,0.0,A,0.01,1.0,1.0,10.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I25,high,R2,ic_only_compensated,42,200,0.0,A,1.0,100.0,1.0,1000.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I25,high,R2,ic_only_compensated,43,200,0.0,A,1.0,100.0,1.0,1000.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I25,high,R2,ic_only_compensated,44,200,0.0,A,1.0,100.0,1.0,1000.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I25,high,R2,bc_only_compensated,42,200,0.0,A,1.0,1.0,100.0,1000.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I25,high,R2,bc_only_compensated,43,200,0.0,A,1.0,1.0,100.0,1000.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I25,high,R2,bc_only_compensated,44,200,0.0,A,1.0,1.0,100.0,1000.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I3,high,R1,mlp,42,20,0.05,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,,reuse,False,run_004,E2__mlp__w_pde=0.0__seed42__n020__sig0.05,,,0.0,available
+I3,high,R1,mlp,43,20,0.05,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,,reuse,False,run_004,E2__mlp__w_pde=0.0__seed43__n020__sig0.05,,,0.0,available
+I3,high,R1,mlp,44,20,0.05,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,,reuse,False,run_004,E2__mlp__w_pde=0.0__seed44__n020__sig0.05,,,0.0,available
+I3,high,R1,pinn,42,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,,reuse,False,run_004,E2__pinn__w_pde=1.0__seed42__n020__sig0.05,,,0.0,available
+I3,high,R1,pinn,43,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,,reuse,False,run_004,E2__pinn__w_pde=1.0__seed43__n020__sig0.05,,,0.0,available
+I3,high,R1,pinn,44,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,,reuse,False,run_004,E2__pinn__w_pde=1.0__seed44__n020__sig0.05,,,0.0,available
+I3,high,R2,mlp,42,200,0.0,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,,reuse,False,run_004,E2__mlp__w_pde=0.0__seed42__n200__sig0.0,,,0.0,available
+I3,high,R2,mlp,43,200,0.0,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,,reuse,False,run_004,E2__mlp__w_pde=0.0__seed43__n200__sig0.0,,,0.0,available
+I3,high,R2,mlp,44,200,0.0,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,,reuse,False,run_004,E2__mlp__w_pde=0.0__seed44__n200__sig0.0,,,0.0,available
+I3,high,R2,pinn,42,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,,reuse,False,run_004,E2__pinn__w_pde=1.0__seed42__n200__sig0.0,,,0.0,available
+I3,high,R2,pinn,43,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,,reuse,False,run_004,E2__pinn__w_pde=1.0__seed43__n200__sig0.0,,,0.0,available
+I3,high,R2,pinn,44,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,,reuse,False,run_004,E2__pinn__w_pde=1.0__seed44__n200__sig0.0,,,0.0,available
+I3,high,R1,mlp,42,20,0.05,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_weight"": 0.0, ""val_every"": 100}",new,True,,,,,18.0,planned
+I3,high,R1,mlp,43,20,0.05,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_weight"": 0.0, ""val_every"": 100}",new,True,,,,,18.0,planned
+I3,high,R1,mlp,44,20,0.05,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_weight"": 0.0, ""val_every"": 100}",new,True,,,,,18.0,planned
+I3,high,R1,pinn,42,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_weight"": 0.0, ""val_every"": 100}",new,True,,,,,65.0,planned
+I3,high,R1,pinn,43,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_weight"": 0.0, ""val_every"": 100}",new,True,,,,,65.0,planned
+I3,high,R1,pinn,44,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_weight"": 0.0, ""val_every"": 100}",new,True,,,,,65.0,planned
+I3,high,R2,mlp,42,200,0.0,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_weight"": 0.0, ""val_every"": 100}",new,True,,,,,18.0,planned
+I3,high,R2,mlp,43,200,0.0,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_weight"": 0.0, ""val_every"": 100}",new,True,,,,,18.0,planned
+I3,high,R2,mlp,44,200,0.0,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_weight"": 0.0, ""val_every"": 100}",new,True,,,,,18.0,planned
+I3,high,R2,pinn,42,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_weight"": 0.0, ""val_every"": 100}",new,True,,,,,65.0,planned
+I3,high,R2,pinn,43,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_weight"": 0.0, ""val_every"": 100}",new,True,,,,,65.0,planned
+I3,high,R2,pinn,44,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_weight"": 0.0, ""val_every"": 100}",new,True,,,,,65.0,planned
+I3,high,R1,mlp,42,20,0.05,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""l2"", ""reg_weight"": 1e-06, ""val_every"": 100}",new,True,,,,,18.0,planned
+I3,high,R1,mlp,43,20,0.05,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""l2"", ""reg_weight"": 1e-06, ""val_every"": 100}",new,True,,,,,18.0,planned
+I3,high,R1,mlp,44,20,0.05,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""l2"", ""reg_weight"": 1e-06, ""val_every"": 100}",new,True,,,,,18.0,planned
+I3,high,R1,mlp,42,20,0.05,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""l2"", ""reg_weight"": 1e-05, ""val_every"": 100}",new,True,,,,,18.0,planned
+I3,high,R1,mlp,43,20,0.05,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""l2"", ""reg_weight"": 1e-05, ""val_every"": 100}",new,True,,,,,18.0,planned
+I3,high,R1,mlp,44,20,0.05,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""l2"", ""reg_weight"": 1e-05, ""val_every"": 100}",new,True,,,,,18.0,planned
+I3,high,R1,mlp,42,20,0.05,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""l2"", ""reg_weight"": 0.0001, ""val_every"": 100}",new,True,,,,,18.0,planned
+I3,high,R1,mlp,43,20,0.05,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""l2"", ""reg_weight"": 0.0001, ""val_every"": 100}",new,True,,,,,18.0,planned
+I3,high,R1,mlp,44,20,0.05,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""l2"", ""reg_weight"": 0.0001, ""val_every"": 100}",new,True,,,,,18.0,planned
+I3,high,R1,mlp,42,20,0.05,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""l2"", ""reg_weight"": 0.001, ""val_every"": 100}",new,True,,,,,18.0,planned
+I3,high,R1,mlp,43,20,0.05,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""l2"", ""reg_weight"": 0.001, ""val_every"": 100}",new,True,,,,,18.0,planned
+I3,high,R1,mlp,44,20,0.05,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""l2"", ""reg_weight"": 0.001, ""val_every"": 100}",new,True,,,,,18.0,planned
+I3,high,R1,mlp,42,20,0.05,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""l2"", ""reg_weight"": 0.01, ""val_every"": 100}",new,True,,,,,18.0,planned
+I3,high,R1,mlp,43,20,0.05,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""l2"", ""reg_weight"": 0.01, ""val_every"": 100}",new,True,,,,,18.0,planned
+I3,high,R1,mlp,44,20,0.05,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""l2"", ""reg_weight"": 0.01, ""val_every"": 100}",new,True,,,,,18.0,planned
+I3,high,R1,mlp,42,20,0.05,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""adamw"", ""reg_weight"": 1e-06, ""val_every"": 100}",new,True,,,,,18.0,planned
+I3,high,R1,mlp,43,20,0.05,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""adamw"", ""reg_weight"": 1e-06, ""val_every"": 100}",new,True,,,,,18.0,planned
+I3,high,R1,mlp,44,20,0.05,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""adamw"", ""reg_weight"": 1e-06, ""val_every"": 100}",new,True,,,,,18.0,planned
+I3,high,R1,mlp,42,20,0.05,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""adamw"", ""reg_weight"": 1e-05, ""val_every"": 100}",new,True,,,,,18.0,planned
+I3,high,R1,mlp,43,20,0.05,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""adamw"", ""reg_weight"": 1e-05, ""val_every"": 100}",new,True,,,,,18.0,planned
+I3,high,R1,mlp,44,20,0.05,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""adamw"", ""reg_weight"": 1e-05, ""val_every"": 100}",new,True,,,,,18.0,planned
+I3,high,R1,mlp,42,20,0.05,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""adamw"", ""reg_weight"": 0.0001, ""val_every"": 100}",new,True,,,,,18.0,planned
+I3,high,R1,mlp,43,20,0.05,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""adamw"", ""reg_weight"": 0.0001, ""val_every"": 100}",new,True,,,,,18.0,planned
+I3,high,R1,mlp,44,20,0.05,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""adamw"", ""reg_weight"": 0.0001, ""val_every"": 100}",new,True,,,,,18.0,planned
+I3,high,R1,mlp,42,20,0.05,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""adamw"", ""reg_weight"": 0.001, ""val_every"": 100}",new,True,,,,,18.0,planned
+I3,high,R1,mlp,43,20,0.05,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""adamw"", ""reg_weight"": 0.001, ""val_every"": 100}",new,True,,,,,18.0,planned
+I3,high,R1,mlp,44,20,0.05,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""adamw"", ""reg_weight"": 0.001, ""val_every"": 100}",new,True,,,,,18.0,planned
+I3,high,R1,mlp,42,20,0.05,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""adamw"", ""reg_weight"": 0.01, ""val_every"": 100}",new,True,,,,,18.0,planned
+I3,high,R1,mlp,43,20,0.05,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""adamw"", ""reg_weight"": 0.01, ""val_every"": 100}",new,True,,,,,18.0,planned
+I3,high,R1,mlp,44,20,0.05,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""adamw"", ""reg_weight"": 0.01, ""val_every"": 100}",new,True,,,,,18.0,planned
+I3,high,R1,pinn,42,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""l2"", ""reg_weight"": 1e-06, ""val_every"": 100}",new,True,,,,,65.0,planned
+I3,high,R1,pinn,43,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""l2"", ""reg_weight"": 1e-06, ""val_every"": 100}",new,True,,,,,65.0,planned
+I3,high,R1,pinn,44,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""l2"", ""reg_weight"": 1e-06, ""val_every"": 100}",new,True,,,,,65.0,planned
+I3,high,R1,pinn,42,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""l2"", ""reg_weight"": 1e-05, ""val_every"": 100}",new,True,,,,,65.0,planned
+I3,high,R1,pinn,43,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""l2"", ""reg_weight"": 1e-05, ""val_every"": 100}",new,True,,,,,65.0,planned
+I3,high,R1,pinn,44,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""l2"", ""reg_weight"": 1e-05, ""val_every"": 100}",new,True,,,,,65.0,planned
+I3,high,R1,pinn,42,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""l2"", ""reg_weight"": 0.0001, ""val_every"": 100}",new,True,,,,,65.0,planned
+I3,high,R1,pinn,43,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""l2"", ""reg_weight"": 0.0001, ""val_every"": 100}",new,True,,,,,65.0,planned
+I3,high,R1,pinn,44,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""l2"", ""reg_weight"": 0.0001, ""val_every"": 100}",new,True,,,,,65.0,planned
+I3,high,R1,pinn,42,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""l2"", ""reg_weight"": 0.001, ""val_every"": 100}",new,True,,,,,65.0,planned
+I3,high,R1,pinn,43,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""l2"", ""reg_weight"": 0.001, ""val_every"": 100}",new,True,,,,,65.0,planned
+I3,high,R1,pinn,44,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""l2"", ""reg_weight"": 0.001, ""val_every"": 100}",new,True,,,,,65.0,planned
+I3,high,R1,pinn,42,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""l2"", ""reg_weight"": 0.01, ""val_every"": 100}",new,True,,,,,65.0,planned
+I3,high,R1,pinn,43,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""l2"", ""reg_weight"": 0.01, ""val_every"": 100}",new,True,,,,,65.0,planned
+I3,high,R1,pinn,44,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""l2"", ""reg_weight"": 0.01, ""val_every"": 100}",new,True,,,,,65.0,planned
+I3,high,R1,pinn,42,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""adamw"", ""reg_weight"": 1e-06, ""val_every"": 100}",new,True,,,,,65.0,planned
+I3,high,R1,pinn,43,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""adamw"", ""reg_weight"": 1e-06, ""val_every"": 100}",new,True,,,,,65.0,planned
+I3,high,R1,pinn,44,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""adamw"", ""reg_weight"": 1e-06, ""val_every"": 100}",new,True,,,,,65.0,planned
+I3,high,R1,pinn,42,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""adamw"", ""reg_weight"": 1e-05, ""val_every"": 100}",new,True,,,,,65.0,planned
+I3,high,R1,pinn,43,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""adamw"", ""reg_weight"": 1e-05, ""val_every"": 100}",new,True,,,,,65.0,planned
+I3,high,R1,pinn,44,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""adamw"", ""reg_weight"": 1e-05, ""val_every"": 100}",new,True,,,,,65.0,planned
+I3,high,R1,pinn,42,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""adamw"", ""reg_weight"": 0.0001, ""val_every"": 100}",new,True,,,,,65.0,planned
+I3,high,R1,pinn,43,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""adamw"", ""reg_weight"": 0.0001, ""val_every"": 100}",new,True,,,,,65.0,planned
+I3,high,R1,pinn,44,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""adamw"", ""reg_weight"": 0.0001, ""val_every"": 100}",new,True,,,,,65.0,planned
+I3,high,R1,pinn,42,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""adamw"", ""reg_weight"": 0.001, ""val_every"": 100}",new,True,,,,,65.0,planned
+I3,high,R1,pinn,43,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""adamw"", ""reg_weight"": 0.001, ""val_every"": 100}",new,True,,,,,65.0,planned
+I3,high,R1,pinn,44,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""adamw"", ""reg_weight"": 0.001, ""val_every"": 100}",new,True,,,,,65.0,planned
+I3,high,R1,pinn,42,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""adamw"", ""reg_weight"": 0.01, ""val_every"": 100}",new,True,,,,,65.0,planned
+I3,high,R1,pinn,43,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""adamw"", ""reg_weight"": 0.01, ""val_every"": 100}",new,True,,,,,65.0,planned
+I3,high,R1,pinn,44,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""adamw"", ""reg_weight"": 0.01, ""val_every"": 100}",new,True,,,,,65.0,planned
+I3,high,R2,mlp,42,200,0.0,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""l2"", ""reg_weight"": 1e-06, ""val_every"": 100}",new,True,,,,,18.0,planned
+I3,high,R2,mlp,43,200,0.0,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""l2"", ""reg_weight"": 1e-06, ""val_every"": 100}",new,True,,,,,18.0,planned
+I3,high,R2,mlp,44,200,0.0,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""l2"", ""reg_weight"": 1e-06, ""val_every"": 100}",new,True,,,,,18.0,planned
+I3,high,R2,mlp,42,200,0.0,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""l2"", ""reg_weight"": 1e-05, ""val_every"": 100}",new,True,,,,,18.0,planned
+I3,high,R2,mlp,43,200,0.0,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""l2"", ""reg_weight"": 1e-05, ""val_every"": 100}",new,True,,,,,18.0,planned
+I3,high,R2,mlp,44,200,0.0,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""l2"", ""reg_weight"": 1e-05, ""val_every"": 100}",new,True,,,,,18.0,planned
+I3,high,R2,mlp,42,200,0.0,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""l2"", ""reg_weight"": 0.0001, ""val_every"": 100}",new,True,,,,,18.0,planned
+I3,high,R2,mlp,43,200,0.0,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""l2"", ""reg_weight"": 0.0001, ""val_every"": 100}",new,True,,,,,18.0,planned
+I3,high,R2,mlp,44,200,0.0,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""l2"", ""reg_weight"": 0.0001, ""val_every"": 100}",new,True,,,,,18.0,planned
+I3,high,R2,mlp,42,200,0.0,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""l2"", ""reg_weight"": 0.001, ""val_every"": 100}",new,True,,,,,18.0,planned
+I3,high,R2,mlp,43,200,0.0,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""l2"", ""reg_weight"": 0.001, ""val_every"": 100}",new,True,,,,,18.0,planned
+I3,high,R2,mlp,44,200,0.0,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""l2"", ""reg_weight"": 0.001, ""val_every"": 100}",new,True,,,,,18.0,planned
+I3,high,R2,mlp,42,200,0.0,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""l2"", ""reg_weight"": 0.01, ""val_every"": 100}",new,True,,,,,18.0,planned
+I3,high,R2,mlp,43,200,0.0,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""l2"", ""reg_weight"": 0.01, ""val_every"": 100}",new,True,,,,,18.0,planned
+I3,high,R2,mlp,44,200,0.0,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""l2"", ""reg_weight"": 0.01, ""val_every"": 100}",new,True,,,,,18.0,planned
+I3,high,R2,mlp,42,200,0.0,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""adamw"", ""reg_weight"": 1e-06, ""val_every"": 100}",new,True,,,,,18.0,planned
+I3,high,R2,mlp,43,200,0.0,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""adamw"", ""reg_weight"": 1e-06, ""val_every"": 100}",new,True,,,,,18.0,planned
+I3,high,R2,mlp,44,200,0.0,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""adamw"", ""reg_weight"": 1e-06, ""val_every"": 100}",new,True,,,,,18.0,planned
+I3,high,R2,mlp,42,200,0.0,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""adamw"", ""reg_weight"": 1e-05, ""val_every"": 100}",new,True,,,,,18.0,planned
+I3,high,R2,mlp,43,200,0.0,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""adamw"", ""reg_weight"": 1e-05, ""val_every"": 100}",new,True,,,,,18.0,planned
+I3,high,R2,mlp,44,200,0.0,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""adamw"", ""reg_weight"": 1e-05, ""val_every"": 100}",new,True,,,,,18.0,planned
+I3,high,R2,mlp,42,200,0.0,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""adamw"", ""reg_weight"": 0.0001, ""val_every"": 100}",new,True,,,,,18.0,planned
+I3,high,R2,mlp,43,200,0.0,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""adamw"", ""reg_weight"": 0.0001, ""val_every"": 100}",new,True,,,,,18.0,planned
+I3,high,R2,mlp,44,200,0.0,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""adamw"", ""reg_weight"": 0.0001, ""val_every"": 100}",new,True,,,,,18.0,planned
+I3,high,R2,mlp,42,200,0.0,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""adamw"", ""reg_weight"": 0.001, ""val_every"": 100}",new,True,,,,,18.0,planned
+I3,high,R2,mlp,43,200,0.0,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""adamw"", ""reg_weight"": 0.001, ""val_every"": 100}",new,True,,,,,18.0,planned
+I3,high,R2,mlp,44,200,0.0,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""adamw"", ""reg_weight"": 0.001, ""val_every"": 100}",new,True,,,,,18.0,planned
+I3,high,R2,mlp,42,200,0.0,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""adamw"", ""reg_weight"": 0.01, ""val_every"": 100}",new,True,,,,,18.0,planned
+I3,high,R2,mlp,43,200,0.0,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""adamw"", ""reg_weight"": 0.01, ""val_every"": 100}",new,True,,,,,18.0,planned
+I3,high,R2,mlp,44,200,0.0,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""adamw"", ""reg_weight"": 0.01, ""val_every"": 100}",new,True,,,,,18.0,planned
+I3,high,R2,pinn,42,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""l2"", ""reg_weight"": 1e-06, ""val_every"": 100}",new,True,,,,,65.0,planned
+I3,high,R2,pinn,43,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""l2"", ""reg_weight"": 1e-06, ""val_every"": 100}",new,True,,,,,65.0,planned
+I3,high,R2,pinn,44,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""l2"", ""reg_weight"": 1e-06, ""val_every"": 100}",new,True,,,,,65.0,planned
+I3,high,R2,pinn,42,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""l2"", ""reg_weight"": 1e-05, ""val_every"": 100}",new,True,,,,,65.0,planned
+I3,high,R2,pinn,43,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""l2"", ""reg_weight"": 1e-05, ""val_every"": 100}",new,True,,,,,65.0,planned
+I3,high,R2,pinn,44,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""l2"", ""reg_weight"": 1e-05, ""val_every"": 100}",new,True,,,,,65.0,planned
+I3,high,R2,pinn,42,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""l2"", ""reg_weight"": 0.0001, ""val_every"": 100}",new,True,,,,,65.0,planned
+I3,high,R2,pinn,43,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""l2"", ""reg_weight"": 0.0001, ""val_every"": 100}",new,True,,,,,65.0,planned
+I3,high,R2,pinn,44,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""l2"", ""reg_weight"": 0.0001, ""val_every"": 100}",new,True,,,,,65.0,planned
+I3,high,R2,pinn,42,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""l2"", ""reg_weight"": 0.001, ""val_every"": 100}",new,True,,,,,65.0,planned
+I3,high,R2,pinn,43,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""l2"", ""reg_weight"": 0.001, ""val_every"": 100}",new,True,,,,,65.0,planned
+I3,high,R2,pinn,44,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""l2"", ""reg_weight"": 0.001, ""val_every"": 100}",new,True,,,,,65.0,planned
+I3,high,R2,pinn,42,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""l2"", ""reg_weight"": 0.01, ""val_every"": 100}",new,True,,,,,65.0,planned
+I3,high,R2,pinn,43,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""l2"", ""reg_weight"": 0.01, ""val_every"": 100}",new,True,,,,,65.0,planned
+I3,high,R2,pinn,44,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""l2"", ""reg_weight"": 0.01, ""val_every"": 100}",new,True,,,,,65.0,planned
+I3,high,R2,pinn,42,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""adamw"", ""reg_weight"": 1e-06, ""val_every"": 100}",new,True,,,,,65.0,planned
+I3,high,R2,pinn,43,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""adamw"", ""reg_weight"": 1e-06, ""val_every"": 100}",new,True,,,,,65.0,planned
+I3,high,R2,pinn,44,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""adamw"", ""reg_weight"": 1e-06, ""val_every"": 100}",new,True,,,,,65.0,planned
+I3,high,R2,pinn,42,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""adamw"", ""reg_weight"": 1e-05, ""val_every"": 100}",new,True,,,,,65.0,planned
+I3,high,R2,pinn,43,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""adamw"", ""reg_weight"": 1e-05, ""val_every"": 100}",new,True,,,,,65.0,planned
+I3,high,R2,pinn,44,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""adamw"", ""reg_weight"": 1e-05, ""val_every"": 100}",new,True,,,,,65.0,planned
+I3,high,R2,pinn,42,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""adamw"", ""reg_weight"": 0.0001, ""val_every"": 100}",new,True,,,,,65.0,planned
+I3,high,R2,pinn,43,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""adamw"", ""reg_weight"": 0.0001, ""val_every"": 100}",new,True,,,,,65.0,planned
+I3,high,R2,pinn,44,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""adamw"", ""reg_weight"": 0.0001, ""val_every"": 100}",new,True,,,,,65.0,planned
+I3,high,R2,pinn,42,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""adamw"", ""reg_weight"": 0.001, ""val_every"": 100}",new,True,,,,,65.0,planned
+I3,high,R2,pinn,43,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""adamw"", ""reg_weight"": 0.001, ""val_every"": 100}",new,True,,,,,65.0,planned
+I3,high,R2,pinn,44,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""adamw"", ""reg_weight"": 0.001, ""val_every"": 100}",new,True,,,,,65.0,planned
+I3,high,R2,pinn,42,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""adamw"", ""reg_weight"": 0.01, ""val_every"": 100}",new,True,,,,,65.0,planned
+I3,high,R2,pinn,43,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""adamw"", ""reg_weight"": 0.01, ""val_every"": 100}",new,True,,,,,65.0,planned
+I3,high,R2,pinn,44,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""n_val"": 20, ""patience"": 20, ""reg_type"": ""adamw"", ""reg_weight"": 0.01, ""val_every"": 100}",new,True,,,,,65.0,planned
+I2,high,R1,mlp,42,20,0.05,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,,reuse,False,run_004,E2__mlp__w_pde=0.0__seed42__n020__sig0.05,,,0.0,available
+I2,high,R1,mlp,43,20,0.05,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,,reuse,False,run_004,E2__mlp__w_pde=0.0__seed43__n020__sig0.05,,,0.0,available
+I2,high,R1,mlp,44,20,0.05,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,,reuse,False,run_004,E2__mlp__w_pde=0.0__seed44__n020__sig0.05,,,0.0,available
+I2,high,R2,mlp,42,200,0.0,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,,reuse,False,run_004,E2__mlp__w_pde=0.0__seed42__n200__sig0.0,,,0.0,available
+I2,high,R2,mlp,43,200,0.0,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,,reuse,False,run_004,E2__mlp__w_pde=0.0__seed43__n200__sig0.0,,,0.0,available
+I2,high,R2,mlp,44,200,0.0,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,,reuse,False,run_004,E2__mlp__w_pde=0.0__seed44__n200__sig0.0,,,0.0,available
+I2,high,R1,pinn,42,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,,reuse,False,run_004,E2__pinn__w_pde=1.0__seed42__n020__sig0.05,,,0.0,available
+I2,high,R1,pinn,43,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,,reuse,False,run_004,E2__pinn__w_pde=1.0__seed43__n020__sig0.05,,,0.0,available
+I2,high,R1,pinn,44,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,,reuse,False,run_004,E2__pinn__w_pde=1.0__seed44__n020__sig0.05,,,0.0,available
+I2,high,R1,pinn,42,20,0.05,A,1.0,1.0,1.0,100.0,20000,0.05,32,1000,,reuse,False,run_005,E3a_R1__pinn__w_pde=100.0__seed42__n020__sig0.05,,,0.0,available
+I2,high,R1,pinn,43,20,0.05,A,1.0,1.0,1.0,100.0,20000,0.05,32,1000,,reuse,False,run_005,E3a_R1__pinn__w_pde=100.0__seed43__n020__sig0.05,,,0.0,available
+I2,high,R1,pinn,44,20,0.05,A,1.0,1.0,1.0,100.0,20000,0.05,32,1000,,reuse,False,run_005,E3a_R1__pinn__w_pde=100.0__seed44__n020__sig0.05,,,0.0,available
+I2,high,R1,pinn,42,20,0.05,A,1.0,1.0,1.0,1000.0,20000,0.05,32,1000,,reuse,False,run_009,E3a_R1_ext__pinn__w_pde=1000.0__seed42__n020__sig0.05,,,0.0,available
+I2,high,R1,pinn,43,20,0.05,A,1.0,1.0,1.0,1000.0,20000,0.05,32,1000,,reuse,False,run_009,E3a_R1_ext__pinn__w_pde=1000.0__seed43__n020__sig0.05,,,0.0,available
+I2,high,R1,pinn,44,20,0.05,A,1.0,1.0,1.0,1000.0,20000,0.05,32,1000,,reuse,False,run_009,E3a_R1_ext__pinn__w_pde=1000.0__seed44__n020__sig0.05,,,0.0,available
+I2,high,R2,pinn,42,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,,reuse,False,run_004,E2__pinn__w_pde=1.0__seed42__n200__sig0.0,,,0.0,available
+I2,high,R2,pinn,43,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,,reuse,False,run_004,E2__pinn__w_pde=1.0__seed43__n200__sig0.0,,,0.0,available
+I2,high,R2,pinn,44,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,,reuse,False,run_004,E2__pinn__w_pde=1.0__seed44__n200__sig0.0,,,0.0,available
+I2,high,R2,pinn,42,200,0.0,A,1.0,1.0,1.0,100.0,20000,0.05,32,1000,,reuse,False,run_008,E3b_R2__pinn__w_pde=100.0__seed42__n200__sig0.0,,,0.0,available
+I2,high,R2,pinn,43,200,0.0,A,1.0,1.0,1.0,100.0,20000,0.05,32,1000,,reuse,False,run_008,E3b_R2__pinn__w_pde=100.0__seed43__n200__sig0.0,,,0.0,available
+I2,high,R2,pinn,44,200,0.0,A,1.0,1.0,1.0,100.0,20000,0.05,32,1000,,reuse,False,run_008,E3b_R2__pinn__w_pde=100.0__seed44__n200__sig0.0,,,0.0,available
+I2,high,R2,pinn,42,200,0.0,A,1.0,1.0,1.0,1000.0,20000,0.05,32,1000,,reuse,False,run_009,E3b_R2_ext__pinn__w_pde=1000.0__seed42__n200__sig0.0,,,0.0,available
+I2,high,R2,pinn,43,200,0.0,A,1.0,1.0,1.0,1000.0,20000,0.05,32,1000,,reuse,False,run_009,E3b_R2_ext__pinn__w_pde=1000.0__seed43__n200__sig0.0,,,0.0,available
+I2,high,R2,pinn,44,200,0.0,A,1.0,1.0,1.0,1000.0,20000,0.05,32,1000,,reuse,False,run_009,E3b_R2_ext__pinn__w_pde=1000.0__seed44__n200__sig0.0,,,0.0,available
+I2,high,A_nodata,physics_only,42,20,0.05,A,0.0,1.0,1.0,1.0,20000,0.05,32,1000,,reuse,False,run_005,E3c_nodata__physics_only__seed42__n020__sig0.05,,,0.0,available
+I2,high,A_nodata,physics_only,43,20,0.05,A,0.0,1.0,1.0,1.0,20000,0.05,32,1000,,reuse,False,run_005,E3c_nodata__physics_only__seed43__n020__sig0.05,,,0.0,available
+I2,high,A_nodata,physics_only,44,20,0.05,A,0.0,1.0,1.0,1.0,20000,0.05,32,1000,,reuse,False,run_005,E3c_nodata__physics_only__seed44__n020__sig0.05,,,0.0,available
+I2,high,B_n20,pinn,42,20,0.0,B,1.0,1.0,1.0,1.0,20000,0.05,32,1000,,reuse,False,run_011,E4__pinn__w_pde=1.0__seed42__n020__sig0.0,,,0.0,available
+I2,high,B_n20,pinn,43,20,0.0,B,1.0,1.0,1.0,1.0,20000,0.05,32,1000,,reuse,False,run_011,E4__pinn__w_pde=1.0__seed43__n020__sig0.0,,,0.0,available
+I2,high,B_n20,pinn,44,20,0.0,B,1.0,1.0,1.0,1.0,20000,0.05,32,1000,,reuse,False,run_011,E4__pinn__w_pde=1.0__seed44__n020__sig0.0,,,0.0,available
+I2,high,R1,mlp,42,20,0.05,A,1.0,0.0,0.0,0.0,20000,0.05,32,1000,"{""ansatz"": ""hard_ic_bc""}",new,True,,,,,18.0,planned
+I2,high,R1,mlp,43,20,0.05,A,1.0,0.0,0.0,0.0,20000,0.05,32,1000,"{""ansatz"": ""hard_ic_bc""}",new,True,,,,,18.0,planned
+I2,high,R1,mlp,44,20,0.05,A,1.0,0.0,0.0,0.0,20000,0.05,32,1000,"{""ansatz"": ""hard_ic_bc""}",new,True,,,,,18.0,planned
+I2,high,R2,mlp,42,200,0.0,A,1.0,0.0,0.0,0.0,20000,0.05,32,1000,"{""ansatz"": ""hard_ic_bc""}",new,True,,,,,18.0,planned
+I2,high,R2,mlp,43,200,0.0,A,1.0,0.0,0.0,0.0,20000,0.05,32,1000,"{""ansatz"": ""hard_ic_bc""}",new,True,,,,,18.0,planned
+I2,high,R2,mlp,44,200,0.0,A,1.0,0.0,0.0,0.0,20000,0.05,32,1000,"{""ansatz"": ""hard_ic_bc""}",new,True,,,,,18.0,planned
+I2,high,R1,pinn,42,20,0.05,A,1.0,0.0,0.0,1.0,20000,0.05,32,1000,"{""ansatz"": ""hard_ic_bc""}",new,True,,,,,65.0,planned
+I2,high,R1,pinn,43,20,0.05,A,1.0,0.0,0.0,1.0,20000,0.05,32,1000,"{""ansatz"": ""hard_ic_bc""}",new,True,,,,,65.0,planned
+I2,high,R1,pinn,44,20,0.05,A,1.0,0.0,0.0,1.0,20000,0.05,32,1000,"{""ansatz"": ""hard_ic_bc""}",new,True,,,,,65.0,planned
+I2,high,R1,pinn,42,20,0.05,A,1.0,0.0,0.0,100.0,20000,0.05,32,1000,"{""ansatz"": ""hard_ic_bc""}",new,True,,,,,65.0,planned
+I2,high,R1,pinn,43,20,0.05,A,1.0,0.0,0.0,100.0,20000,0.05,32,1000,"{""ansatz"": ""hard_ic_bc""}",new,True,,,,,65.0,planned
+I2,high,R1,pinn,44,20,0.05,A,1.0,0.0,0.0,100.0,20000,0.05,32,1000,"{""ansatz"": ""hard_ic_bc""}",new,True,,,,,65.0,planned
+I2,high,R1,pinn,42,20,0.05,A,1.0,0.0,0.0,1000.0,20000,0.05,32,1000,"{""ansatz"": ""hard_ic_bc""}",new,True,,,,,65.0,planned
+I2,high,R1,pinn,43,20,0.05,A,1.0,0.0,0.0,1000.0,20000,0.05,32,1000,"{""ansatz"": ""hard_ic_bc""}",new,True,,,,,65.0,planned
+I2,high,R1,pinn,44,20,0.05,A,1.0,0.0,0.0,1000.0,20000,0.05,32,1000,"{""ansatz"": ""hard_ic_bc""}",new,True,,,,,65.0,planned
+I2,high,R2,pinn,42,200,0.0,A,1.0,0.0,0.0,1.0,20000,0.05,32,1000,"{""ansatz"": ""hard_ic_bc""}",new,True,,,,,65.0,planned
+I2,high,R2,pinn,43,200,0.0,A,1.0,0.0,0.0,1.0,20000,0.05,32,1000,"{""ansatz"": ""hard_ic_bc""}",new,True,,,,,65.0,planned
+I2,high,R2,pinn,44,200,0.0,A,1.0,0.0,0.0,1.0,20000,0.05,32,1000,"{""ansatz"": ""hard_ic_bc""}",new,True,,,,,65.0,planned
+I2,high,R2,pinn,42,200,0.0,A,1.0,0.0,0.0,100.0,20000,0.05,32,1000,"{""ansatz"": ""hard_ic_bc""}",new,True,,,,,65.0,planned
+I2,high,R2,pinn,43,200,0.0,A,1.0,0.0,0.0,100.0,20000,0.05,32,1000,"{""ansatz"": ""hard_ic_bc""}",new,True,,,,,65.0,planned
+I2,high,R2,pinn,44,200,0.0,A,1.0,0.0,0.0,100.0,20000,0.05,32,1000,"{""ansatz"": ""hard_ic_bc""}",new,True,,,,,65.0,planned
+I2,high,R2,pinn,42,200,0.0,A,1.0,0.0,0.0,1000.0,20000,0.05,32,1000,"{""ansatz"": ""hard_ic_bc""}",new,True,,,,,65.0,planned
+I2,high,R2,pinn,43,200,0.0,A,1.0,0.0,0.0,1000.0,20000,0.05,32,1000,"{""ansatz"": ""hard_ic_bc""}",new,True,,,,,65.0,planned
+I2,high,R2,pinn,44,200,0.0,A,1.0,0.0,0.0,1000.0,20000,0.05,32,1000,"{""ansatz"": ""hard_ic_bc""}",new,True,,,,,65.0,planned
+I2,high,A_nodata,physics_only,42,20,0.05,A,0.0,0.0,0.0,1.0,20000,0.05,32,1000,"{""ansatz"": ""hard_ic_bc""}",new,True,,,,,65.0,planned
+I2,high,A_nodata,physics_only,43,20,0.05,A,0.0,0.0,0.0,1.0,20000,0.05,32,1000,"{""ansatz"": ""hard_ic_bc""}",new,True,,,,,65.0,planned
+I2,high,A_nodata,physics_only,44,20,0.05,A,0.0,0.0,0.0,1.0,20000,0.05,32,1000,"{""ansatz"": ""hard_ic_bc""}",new,True,,,,,65.0,planned
+I2,high,B_n20,pinn,42,20,0.0,B,1.0,0.0,0.0,1.0,20000,0.05,32,1000,"{""ansatz"": ""hard_ic_bc""}",new,True,,,,,65.0,planned
+I2,high,B_n20,pinn,43,20,0.0,B,1.0,0.0,0.0,1.0,20000,0.05,32,1000,"{""ansatz"": ""hard_ic_bc""}",new,True,,,,,65.0,planned
+I2,high,B_n20,pinn,44,20,0.0,B,1.0,0.0,0.0,1.0,20000,0.05,32,1000,"{""ansatz"": ""hard_ic_bc""}",new,True,,,,,65.0,planned
+I2,high,R1,pinn,42,20,0.05,A,1.0,0.0,1.0,1.0,20000,0.05,32,1000,"{""ansatz"": ""hard_ic""}",new,True,,,,,65.0,planned
+I2,high,R1,pinn,43,20,0.05,A,1.0,0.0,1.0,1.0,20000,0.05,32,1000,"{""ansatz"": ""hard_ic""}",new,True,,,,,65.0,planned
+I2,high,R1,pinn,44,20,0.05,A,1.0,0.0,1.0,1.0,20000,0.05,32,1000,"{""ansatz"": ""hard_ic""}",new,True,,,,,65.0,planned
+I2,high,R2,pinn,42,200,0.0,A,1.0,0.0,1.0,1.0,20000,0.05,32,1000,"{""ansatz"": ""hard_ic""}",new,True,,,,,65.0,planned
+I2,high,R2,pinn,43,200,0.0,A,1.0,0.0,1.0,1.0,20000,0.05,32,1000,"{""ansatz"": ""hard_ic""}",new,True,,,,,65.0,planned
+I2,high,R2,pinn,44,200,0.0,A,1.0,0.0,1.0,1.0,20000,0.05,32,1000,"{""ansatz"": ""hard_ic""}",new,True,,,,,65.0,planned
+I2,high,R1,pinn,42,20,0.05,A,1.0,1.0,0.0,1.0,20000,0.05,32,1000,"{""ansatz"": ""hard_bc""}",new,True,,,,,65.0,planned
+I2,high,R1,pinn,43,20,0.05,A,1.0,1.0,0.0,1.0,20000,0.05,32,1000,"{""ansatz"": ""hard_bc""}",new,True,,,,,65.0,planned
+I2,high,R1,pinn,44,20,0.05,A,1.0,1.0,0.0,1.0,20000,0.05,32,1000,"{""ansatz"": ""hard_bc""}",new,True,,,,,65.0,planned
+I2,high,R2,pinn,42,200,0.0,A,1.0,1.0,0.0,1.0,20000,0.05,32,1000,"{""ansatz"": ""hard_bc""}",new,True,,,,,65.0,planned
+I2,high,R2,pinn,43,200,0.0,A,1.0,1.0,0.0,1.0,20000,0.05,32,1000,"{""ansatz"": ""hard_bc""}",new,True,,,,,65.0,planned
+I2,high,R2,pinn,44,200,0.0,A,1.0,1.0,0.0,1.0,20000,0.05,32,1000,"{""ansatz"": ""hard_bc""}",new,True,,,,,65.0,planned
+I1,high,R1,mlp,42,20,0.05,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""continue_opt"": ""lbfgs""}",continuation,True,,,run_004,E2__mlp__w_pde=0.0__seed42__n020__sig0.05,,planned
+I1,high,R1,mlp,43,20,0.05,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""continue_opt"": ""lbfgs""}",continuation,True,,,run_004,E2__mlp__w_pde=0.0__seed43__n020__sig0.05,,planned
+I1,high,R1,mlp,44,20,0.05,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""continue_opt"": ""lbfgs""}",continuation,True,,,run_004,E2__mlp__w_pde=0.0__seed44__n020__sig0.05,,planned
+I1,high,R1,mlp,42,20,0.05,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""continue_opt"": ""adam""}",continuation,True,,,run_004,E2__mlp__w_pde=0.0__seed42__n020__sig0.05,,planned
+I1,high,R1,mlp,43,20,0.05,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""continue_opt"": ""adam""}",continuation,True,,,run_004,E2__mlp__w_pde=0.0__seed43__n020__sig0.05,,planned
+I1,high,R1,mlp,44,20,0.05,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""continue_opt"": ""adam""}",continuation,True,,,run_004,E2__mlp__w_pde=0.0__seed44__n020__sig0.05,,planned
+I1,high,R2,mlp,42,200,0.0,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""continue_opt"": ""lbfgs""}",continuation,True,,,run_004,E2__mlp__w_pde=0.0__seed42__n200__sig0.0,,planned
+I1,high,R2,mlp,43,200,0.0,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""continue_opt"": ""lbfgs""}",continuation,True,,,run_004,E2__mlp__w_pde=0.0__seed43__n200__sig0.0,,planned
+I1,high,R2,mlp,44,200,0.0,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""continue_opt"": ""lbfgs""}",continuation,True,,,run_004,E2__mlp__w_pde=0.0__seed44__n200__sig0.0,,planned
+I1,high,R2,mlp,42,200,0.0,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""continue_opt"": ""adam""}",continuation,True,,,run_004,E2__mlp__w_pde=0.0__seed42__n200__sig0.0,,planned
+I1,high,R2,mlp,43,200,0.0,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""continue_opt"": ""adam""}",continuation,True,,,run_004,E2__mlp__w_pde=0.0__seed43__n200__sig0.0,,planned
+I1,high,R2,mlp,44,200,0.0,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""continue_opt"": ""adam""}",continuation,True,,,run_004,E2__mlp__w_pde=0.0__seed44__n200__sig0.0,,planned
+I1,high,R1,pinn,42,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""continue_opt"": ""lbfgs""}",continuation,True,,,run_004,E2__pinn__w_pde=1.0__seed42__n020__sig0.05,,planned
+I1,high,R1,pinn,43,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""continue_opt"": ""lbfgs""}",continuation,True,,,run_004,E2__pinn__w_pde=1.0__seed43__n020__sig0.05,,planned
+I1,high,R1,pinn,44,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""continue_opt"": ""lbfgs""}",continuation,True,,,run_004,E2__pinn__w_pde=1.0__seed44__n020__sig0.05,,planned
+I1,high,R1,pinn,42,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""continue_opt"": ""adam""}",continuation,True,,,run_004,E2__pinn__w_pde=1.0__seed42__n020__sig0.05,,planned
+I1,high,R1,pinn,43,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""continue_opt"": ""adam""}",continuation,True,,,run_004,E2__pinn__w_pde=1.0__seed43__n020__sig0.05,,planned
+I1,high,R1,pinn,44,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""continue_opt"": ""adam""}",continuation,True,,,run_004,E2__pinn__w_pde=1.0__seed44__n020__sig0.05,,planned
+I1,high,R1,pinn,42,20,0.05,A,1.0,1.0,1.0,10.0,20000,0.05,32,1000,"{""continue_opt"": ""lbfgs""}",continuation,True,,,run_005,E3a_R1__pinn__w_pde=10.0__seed42__n020__sig0.05,,planned
+I1,high,R1,pinn,43,20,0.05,A,1.0,1.0,1.0,10.0,20000,0.05,32,1000,"{""continue_opt"": ""lbfgs""}",continuation,True,,,run_005,E3a_R1__pinn__w_pde=10.0__seed43__n020__sig0.05,,planned
+I1,high,R1,pinn,44,20,0.05,A,1.0,1.0,1.0,10.0,20000,0.05,32,1000,"{""continue_opt"": ""lbfgs""}",continuation,True,,,run_005,E3a_R1__pinn__w_pde=10.0__seed44__n020__sig0.05,,planned
+I1,high,R1,pinn,42,20,0.05,A,1.0,1.0,1.0,10.0,20000,0.05,32,1000,"{""continue_opt"": ""adam""}",continuation,True,,,run_005,E3a_R1__pinn__w_pde=10.0__seed42__n020__sig0.05,,planned
+I1,high,R1,pinn,43,20,0.05,A,1.0,1.0,1.0,10.0,20000,0.05,32,1000,"{""continue_opt"": ""adam""}",continuation,True,,,run_005,E3a_R1__pinn__w_pde=10.0__seed43__n020__sig0.05,,planned
+I1,high,R1,pinn,44,20,0.05,A,1.0,1.0,1.0,10.0,20000,0.05,32,1000,"{""continue_opt"": ""adam""}",continuation,True,,,run_005,E3a_R1__pinn__w_pde=10.0__seed44__n020__sig0.05,,planned
+I1,high,R1,pinn,42,20,0.05,A,1.0,1.0,1.0,100.0,20000,0.05,32,1000,"{""continue_opt"": ""lbfgs""}",continuation,True,,,run_005,E3a_R1__pinn__w_pde=100.0__seed42__n020__sig0.05,,planned
+I1,high,R1,pinn,43,20,0.05,A,1.0,1.0,1.0,100.0,20000,0.05,32,1000,"{""continue_opt"": ""lbfgs""}",continuation,True,,,run_005,E3a_R1__pinn__w_pde=100.0__seed43__n020__sig0.05,,planned
+I1,high,R1,pinn,44,20,0.05,A,1.0,1.0,1.0,100.0,20000,0.05,32,1000,"{""continue_opt"": ""lbfgs""}",continuation,True,,,run_005,E3a_R1__pinn__w_pde=100.0__seed44__n020__sig0.05,,planned
+I1,high,R1,pinn,42,20,0.05,A,1.0,1.0,1.0,100.0,20000,0.05,32,1000,"{""continue_opt"": ""adam""}",continuation,True,,,run_005,E3a_R1__pinn__w_pde=100.0__seed42__n020__sig0.05,,planned
+I1,high,R1,pinn,43,20,0.05,A,1.0,1.0,1.0,100.0,20000,0.05,32,1000,"{""continue_opt"": ""adam""}",continuation,True,,,run_005,E3a_R1__pinn__w_pde=100.0__seed43__n020__sig0.05,,planned
+I1,high,R1,pinn,44,20,0.05,A,1.0,1.0,1.0,100.0,20000,0.05,32,1000,"{""continue_opt"": ""adam""}",continuation,True,,,run_005,E3a_R1__pinn__w_pde=100.0__seed44__n020__sig0.05,,planned
+I1,high,R1,pinn,42,20,0.05,A,1.0,1.0,1.0,1000.0,20000,0.05,32,1000,"{""continue_opt"": ""lbfgs""}",continuation,True,,,run_009,E3a_R1_ext__pinn__w_pde=1000.0__seed42__n020__sig0.05,,planned
+I1,high,R1,pinn,43,20,0.05,A,1.0,1.0,1.0,1000.0,20000,0.05,32,1000,"{""continue_opt"": ""lbfgs""}",continuation,True,,,run_009,E3a_R1_ext__pinn__w_pde=1000.0__seed43__n020__sig0.05,,planned
+I1,high,R1,pinn,44,20,0.05,A,1.0,1.0,1.0,1000.0,20000,0.05,32,1000,"{""continue_opt"": ""lbfgs""}",continuation,True,,,run_009,E3a_R1_ext__pinn__w_pde=1000.0__seed44__n020__sig0.05,,planned
+I1,high,R1,pinn,42,20,0.05,A,1.0,1.0,1.0,1000.0,20000,0.05,32,1000,"{""continue_opt"": ""adam""}",continuation,True,,,run_009,E3a_R1_ext__pinn__w_pde=1000.0__seed42__n020__sig0.05,,planned
+I1,high,R1,pinn,43,20,0.05,A,1.0,1.0,1.0,1000.0,20000,0.05,32,1000,"{""continue_opt"": ""adam""}",continuation,True,,,run_009,E3a_R1_ext__pinn__w_pde=1000.0__seed43__n020__sig0.05,,planned
+I1,high,R1,pinn,44,20,0.05,A,1.0,1.0,1.0,1000.0,20000,0.05,32,1000,"{""continue_opt"": ""adam""}",continuation,True,,,run_009,E3a_R1_ext__pinn__w_pde=1000.0__seed44__n020__sig0.05,,planned
+I1,high,R1,pinn,42,20,0.05,A,1.0,1.0,1.0,10000.0,20000,0.05,32,1000,"{""continue_opt"": ""lbfgs""}",continuation,True,,,run_009,E3a_R1_ext__pinn__w_pde=10000.0__seed42__n020__sig0.05,,planned
+I1,high,R1,pinn,43,20,0.05,A,1.0,1.0,1.0,10000.0,20000,0.05,32,1000,"{""continue_opt"": ""lbfgs""}",continuation,True,,,run_009,E3a_R1_ext__pinn__w_pde=10000.0__seed43__n020__sig0.05,,planned
+I1,high,R1,pinn,44,20,0.05,A,1.0,1.0,1.0,10000.0,20000,0.05,32,1000,"{""continue_opt"": ""lbfgs""}",continuation,True,,,run_009,E3a_R1_ext__pinn__w_pde=10000.0__seed44__n020__sig0.05,,planned
+I1,high,R1,pinn,42,20,0.05,A,1.0,1.0,1.0,10000.0,20000,0.05,32,1000,"{""continue_opt"": ""adam""}",continuation,True,,,run_009,E3a_R1_ext__pinn__w_pde=10000.0__seed42__n020__sig0.05,,planned
+I1,high,R1,pinn,43,20,0.05,A,1.0,1.0,1.0,10000.0,20000,0.05,32,1000,"{""continue_opt"": ""adam""}",continuation,True,,,run_009,E3a_R1_ext__pinn__w_pde=10000.0__seed43__n020__sig0.05,,planned
+I1,high,R1,pinn,44,20,0.05,A,1.0,1.0,1.0,10000.0,20000,0.05,32,1000,"{""continue_opt"": ""adam""}",continuation,True,,,run_009,E3a_R1_ext__pinn__w_pde=10000.0__seed44__n020__sig0.05,,planned
+I1,high,R2,pinn,42,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""continue_opt"": ""lbfgs""}",continuation,True,,,run_004,E2__pinn__w_pde=1.0__seed42__n200__sig0.0,,planned
+I1,high,R2,pinn,43,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""continue_opt"": ""lbfgs""}",continuation,True,,,run_004,E2__pinn__w_pde=1.0__seed43__n200__sig0.0,,planned
+I1,high,R2,pinn,44,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""continue_opt"": ""lbfgs""}",continuation,True,,,run_004,E2__pinn__w_pde=1.0__seed44__n200__sig0.0,,planned
+I1,high,R2,pinn,42,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""continue_opt"": ""adam""}",continuation,True,,,run_004,E2__pinn__w_pde=1.0__seed42__n200__sig0.0,,planned
+I1,high,R2,pinn,43,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""continue_opt"": ""adam""}",continuation,True,,,run_004,E2__pinn__w_pde=1.0__seed43__n200__sig0.0,,planned
+I1,high,R2,pinn,44,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""continue_opt"": ""adam""}",continuation,True,,,run_004,E2__pinn__w_pde=1.0__seed44__n200__sig0.0,,planned
+I1,high,R2,pinn,42,200,0.0,A,1.0,1.0,1.0,10.0,20000,0.05,32,1000,"{""continue_opt"": ""lbfgs""}",continuation,True,,,run_008,E3b_R2__pinn__w_pde=10.0__seed42__n200__sig0.0,,planned
+I1,high,R2,pinn,43,200,0.0,A,1.0,1.0,1.0,10.0,20000,0.05,32,1000,"{""continue_opt"": ""lbfgs""}",continuation,True,,,run_008,E3b_R2__pinn__w_pde=10.0__seed43__n200__sig0.0,,planned
+I1,high,R2,pinn,44,200,0.0,A,1.0,1.0,1.0,10.0,20000,0.05,32,1000,"{""continue_opt"": ""lbfgs""}",continuation,True,,,run_008,E3b_R2__pinn__w_pde=10.0__seed44__n200__sig0.0,,planned
+I1,high,R2,pinn,42,200,0.0,A,1.0,1.0,1.0,10.0,20000,0.05,32,1000,"{""continue_opt"": ""adam""}",continuation,True,,,run_008,E3b_R2__pinn__w_pde=10.0__seed42__n200__sig0.0,,planned
+I1,high,R2,pinn,43,200,0.0,A,1.0,1.0,1.0,10.0,20000,0.05,32,1000,"{""continue_opt"": ""adam""}",continuation,True,,,run_008,E3b_R2__pinn__w_pde=10.0__seed43__n200__sig0.0,,planned
+I1,high,R2,pinn,44,200,0.0,A,1.0,1.0,1.0,10.0,20000,0.05,32,1000,"{""continue_opt"": ""adam""}",continuation,True,,,run_008,E3b_R2__pinn__w_pde=10.0__seed44__n200__sig0.0,,planned
+I1,high,R2,pinn,42,200,0.0,A,1.0,1.0,1.0,100.0,20000,0.05,32,1000,"{""continue_opt"": ""lbfgs""}",continuation,True,,,run_008,E3b_R2__pinn__w_pde=100.0__seed42__n200__sig0.0,,planned
+I1,high,R2,pinn,43,200,0.0,A,1.0,1.0,1.0,100.0,20000,0.05,32,1000,"{""continue_opt"": ""lbfgs""}",continuation,True,,,run_008,E3b_R2__pinn__w_pde=100.0__seed43__n200__sig0.0,,planned
+I1,high,R2,pinn,44,200,0.0,A,1.0,1.0,1.0,100.0,20000,0.05,32,1000,"{""continue_opt"": ""lbfgs""}",continuation,True,,,run_008,E3b_R2__pinn__w_pde=100.0__seed44__n200__sig0.0,,planned
+I1,high,R2,pinn,42,200,0.0,A,1.0,1.0,1.0,100.0,20000,0.05,32,1000,"{""continue_opt"": ""adam""}",continuation,True,,,run_008,E3b_R2__pinn__w_pde=100.0__seed42__n200__sig0.0,,planned
+I1,high,R2,pinn,43,200,0.0,A,1.0,1.0,1.0,100.0,20000,0.05,32,1000,"{""continue_opt"": ""adam""}",continuation,True,,,run_008,E3b_R2__pinn__w_pde=100.0__seed43__n200__sig0.0,,planned
+I1,high,R2,pinn,44,200,0.0,A,1.0,1.0,1.0,100.0,20000,0.05,32,1000,"{""continue_opt"": ""adam""}",continuation,True,,,run_008,E3b_R2__pinn__w_pde=100.0__seed44__n200__sig0.0,,planned
+I1,high,R2,pinn,42,200,0.0,A,1.0,1.0,1.0,1000.0,20000,0.05,32,1000,"{""continue_opt"": ""lbfgs""}",continuation,True,,,run_009,E3b_R2_ext__pinn__w_pde=1000.0__seed42__n200__sig0.0,,planned
+I1,high,R2,pinn,43,200,0.0,A,1.0,1.0,1.0,1000.0,20000,0.05,32,1000,"{""continue_opt"": ""lbfgs""}",continuation,True,,,run_009,E3b_R2_ext__pinn__w_pde=1000.0__seed43__n200__sig0.0,,planned
+I1,high,R2,pinn,44,200,0.0,A,1.0,1.0,1.0,1000.0,20000,0.05,32,1000,"{""continue_opt"": ""lbfgs""}",continuation,True,,,run_009,E3b_R2_ext__pinn__w_pde=1000.0__seed44__n200__sig0.0,,planned
+I1,high,R2,pinn,42,200,0.0,A,1.0,1.0,1.0,1000.0,20000,0.05,32,1000,"{""continue_opt"": ""adam""}",continuation,True,,,run_009,E3b_R2_ext__pinn__w_pde=1000.0__seed42__n200__sig0.0,,planned
+I1,high,R2,pinn,43,200,0.0,A,1.0,1.0,1.0,1000.0,20000,0.05,32,1000,"{""continue_opt"": ""adam""}",continuation,True,,,run_009,E3b_R2_ext__pinn__w_pde=1000.0__seed43__n200__sig0.0,,planned
+I1,high,R2,pinn,44,200,0.0,A,1.0,1.0,1.0,1000.0,20000,0.05,32,1000,"{""continue_opt"": ""adam""}",continuation,True,,,run_009,E3b_R2_ext__pinn__w_pde=1000.0__seed44__n200__sig0.0,,planned
+I1,high,R2,pinn,42,200,0.0,A,1.0,1.0,1.0,10000.0,20000,0.05,32,1000,"{""continue_opt"": ""lbfgs""}",continuation,True,,,run_009,E3b_R2_ext__pinn__w_pde=10000.0__seed42__n200__sig0.0,,planned
+I1,high,R2,pinn,43,200,0.0,A,1.0,1.0,1.0,10000.0,20000,0.05,32,1000,"{""continue_opt"": ""lbfgs""}",continuation,True,,,run_009,E3b_R2_ext__pinn__w_pde=10000.0__seed43__n200__sig0.0,,planned
+I1,high,R2,pinn,44,200,0.0,A,1.0,1.0,1.0,10000.0,20000,0.05,32,1000,"{""continue_opt"": ""lbfgs""}",continuation,True,,,run_009,E3b_R2_ext__pinn__w_pde=10000.0__seed44__n200__sig0.0,,planned
+I1,high,R2,pinn,42,200,0.0,A,1.0,1.0,1.0,10000.0,20000,0.05,32,1000,"{""continue_opt"": ""adam""}",continuation,True,,,run_009,E3b_R2_ext__pinn__w_pde=10000.0__seed42__n200__sig0.0,,planned
+I1,high,R2,pinn,43,200,0.0,A,1.0,1.0,1.0,10000.0,20000,0.05,32,1000,"{""continue_opt"": ""adam""}",continuation,True,,,run_009,E3b_R2_ext__pinn__w_pde=10000.0__seed43__n200__sig0.0,,planned
+I1,high,R2,pinn,44,200,0.0,A,1.0,1.0,1.0,10000.0,20000,0.05,32,1000,"{""continue_opt"": ""adam""}",continuation,True,,,run_009,E3b_R2_ext__pinn__w_pde=10000.0__seed44__n200__sig0.0,,planned
+I1,high,A_nodata,physics_only,42,20,0.05,A,0.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""continue_opt"": ""lbfgs""}",continuation,True,,,run_005,E3c_nodata__physics_only__seed42__n020__sig0.05,,planned
+I1,high,A_nodata,physics_only,43,20,0.05,A,0.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""continue_opt"": ""lbfgs""}",continuation,True,,,run_005,E3c_nodata__physics_only__seed43__n020__sig0.05,,planned
+I1,high,A_nodata,physics_only,44,20,0.05,A,0.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""continue_opt"": ""lbfgs""}",continuation,True,,,run_005,E3c_nodata__physics_only__seed44__n020__sig0.05,,planned
+I1,high,A_nodata,physics_only,42,20,0.05,A,0.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""continue_opt"": ""adam""}",continuation,True,,,run_005,E3c_nodata__physics_only__seed42__n020__sig0.05,,planned
+I1,high,A_nodata,physics_only,43,20,0.05,A,0.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""continue_opt"": ""adam""}",continuation,True,,,run_005,E3c_nodata__physics_only__seed43__n020__sig0.05,,planned
+I1,high,A_nodata,physics_only,44,20,0.05,A,0.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""continue_opt"": ""adam""}",continuation,True,,,run_005,E3c_nodata__physics_only__seed44__n020__sig0.05,,planned
+I1,high,A_nodata,pde_only,42,20,0.05,A,0.0,0.0,0.0,1.0,20000,0.05,32,1000,"{""continue_opt"": ""lbfgs""}",continuation,True,,,run_005,E3c_nodata__pde_only__seed42__n020__sig0.05,,planned
+I1,high,A_nodata,pde_only,43,20,0.05,A,0.0,0.0,0.0,1.0,20000,0.05,32,1000,"{""continue_opt"": ""lbfgs""}",continuation,True,,,run_005,E3c_nodata__pde_only__seed43__n020__sig0.05,,planned
+I1,high,A_nodata,pde_only,44,20,0.05,A,0.0,0.0,0.0,1.0,20000,0.05,32,1000,"{""continue_opt"": ""lbfgs""}",continuation,True,,,run_005,E3c_nodata__pde_only__seed44__n020__sig0.05,,planned
+I1,high,A_nodata,pde_only,42,20,0.05,A,0.0,0.0,0.0,1.0,20000,0.05,32,1000,"{""continue_opt"": ""adam""}",continuation,True,,,run_005,E3c_nodata__pde_only__seed42__n020__sig0.05,,planned
+I1,high,A_nodata,pde_only,43,20,0.05,A,0.0,0.0,0.0,1.0,20000,0.05,32,1000,"{""continue_opt"": ""adam""}",continuation,True,,,run_005,E3c_nodata__pde_only__seed43__n020__sig0.05,,planned
+I1,high,A_nodata,pde_only,44,20,0.05,A,0.0,0.0,0.0,1.0,20000,0.05,32,1000,"{""continue_opt"": ""adam""}",continuation,True,,,run_005,E3c_nodata__pde_only__seed44__n020__sig0.05,,planned
+I21,high,R1,mlp,42,20,0.05,A,1.0,1.0,1.0,0.0,40000,0.05,32,1000,"{""checkpoints"": [100, 500, 1000, 2500, 5000, 10000, 20000, 30000, 40000]}",new,True,,,,,36.0,planned
+I21,high,R1,mlp,43,20,0.05,A,1.0,1.0,1.0,0.0,40000,0.05,32,1000,"{""checkpoints"": [100, 500, 1000, 2500, 5000, 10000, 20000, 30000, 40000]}",new,True,,,,,36.0,planned
+I21,high,R1,mlp,44,20,0.05,A,1.0,1.0,1.0,0.0,40000,0.05,32,1000,"{""checkpoints"": [100, 500, 1000, 2500, 5000, 10000, 20000, 30000, 40000]}",new,True,,,,,36.0,planned
+I21,high,R1,physics_only,42,20,0.05,A,0.0,1.0,1.0,1.0,40000,0.05,32,1000,"{""checkpoints"": [100, 500, 1000, 2500, 5000, 10000, 20000, 30000, 40000]}",new,True,,,,,130.0,planned
+I21,high,R1,physics_only,43,20,0.05,A,0.0,1.0,1.0,1.0,40000,0.05,32,1000,"{""checkpoints"": [100, 500, 1000, 2500, 5000, 10000, 20000, 30000, 40000]}",new,True,,,,,130.0,planned
+I21,high,R1,physics_only,44,20,0.05,A,0.0,1.0,1.0,1.0,40000,0.05,32,1000,"{""checkpoints"": [100, 500, 1000, 2500, 5000, 10000, 20000, 30000, 40000]}",new,True,,,,,130.0,planned
+I21,high,R1,regularized_mlp,42,20,0.05,A,1.0,1.0,1.0,0.0,40000,0.05,32,1000,"{""checkpoints"": [100, 500, 1000, 2500, 5000, 10000, 20000, 30000, 40000], ""reg_type"": ""selected in I3""}",new,True,,,,,36.0,planned
+I21,high,R1,regularized_mlp,43,20,0.05,A,1.0,1.0,1.0,0.0,40000,0.05,32,1000,"{""checkpoints"": [100, 500, 1000, 2500, 5000, 10000, 20000, 30000, 40000], ""reg_type"": ""selected in I3""}",new,True,,,,,36.0,planned
+I21,high,R1,regularized_mlp,44,20,0.05,A,1.0,1.0,1.0,0.0,40000,0.05,32,1000,"{""checkpoints"": [100, 500, 1000, 2500, 5000, 10000, 20000, 30000, 40000], ""reg_type"": ""selected in I3""}",new,True,,,,,36.0,planned
+I21,high,R1,pinn,42,20,0.05,A,1.0,1.0,1.0,1.0,40000,0.05,32,1000,"{""checkpoints"": [100, 500, 1000, 2500, 5000, 10000, 20000, 30000, 40000]}",new,True,,,,,130.0,planned
+I21,high,R1,pinn,43,20,0.05,A,1.0,1.0,1.0,1.0,40000,0.05,32,1000,"{""checkpoints"": [100, 500, 1000, 2500, 5000, 10000, 20000, 30000, 40000]}",new,True,,,,,130.0,planned
+I21,high,R1,pinn,44,20,0.05,A,1.0,1.0,1.0,1.0,40000,0.05,32,1000,"{""checkpoints"": [100, 500, 1000, 2500, 5000, 10000, 20000, 30000, 40000]}",new,True,,,,,130.0,planned
+I21,high,R1,pinn,42,20,0.05,A,1.0,1.0,1.0,100.0,40000,0.05,32,1000,"{""checkpoints"": [100, 500, 1000, 2500, 5000, 10000, 20000, 30000, 40000]}",new,True,,,,,130.0,planned
+I21,high,R1,pinn,43,20,0.05,A,1.0,1.0,1.0,100.0,40000,0.05,32,1000,"{""checkpoints"": [100, 500, 1000, 2500, 5000, 10000, 20000, 30000, 40000]}",new,True,,,,,130.0,planned
+I21,high,R1,pinn,44,20,0.05,A,1.0,1.0,1.0,100.0,40000,0.05,32,1000,"{""checkpoints"": [100, 500, 1000, 2500, 5000, 10000, 20000, 30000, 40000]}",new,True,,,,,130.0,planned
+I21,high,R1,pinn,42,20,0.05,A,1.0,1.0,1.0,1000.0,40000,0.05,32,1000,"{""checkpoints"": [100, 500, 1000, 2500, 5000, 10000, 20000, 30000, 40000]}",new,True,,,,,130.0,planned
+I21,high,R1,pinn,43,20,0.05,A,1.0,1.0,1.0,1000.0,40000,0.05,32,1000,"{""checkpoints"": [100, 500, 1000, 2500, 5000, 10000, 20000, 30000, 40000]}",new,True,,,,,130.0,planned
+I21,high,R1,pinn,44,20,0.05,A,1.0,1.0,1.0,1000.0,40000,0.05,32,1000,"{""checkpoints"": [100, 500, 1000, 2500, 5000, 10000, 20000, 30000, 40000]}",new,True,,,,,130.0,planned
+I21,high,R2,mlp,42,200,0.0,A,1.0,1.0,1.0,0.0,40000,0.05,32,1000,"{""checkpoints"": [100, 500, 1000, 2500, 5000, 10000, 20000, 30000, 40000]}",new,True,,,,,36.0,planned
+I21,high,R2,mlp,43,200,0.0,A,1.0,1.0,1.0,0.0,40000,0.05,32,1000,"{""checkpoints"": [100, 500, 1000, 2500, 5000, 10000, 20000, 30000, 40000]}",new,True,,,,,36.0,planned
+I21,high,R2,mlp,44,200,0.0,A,1.0,1.0,1.0,0.0,40000,0.05,32,1000,"{""checkpoints"": [100, 500, 1000, 2500, 5000, 10000, 20000, 30000, 40000]}",new,True,,,,,36.0,planned
+I21,high,R2,pinn,42,200,0.0,A,1.0,1.0,1.0,1.0,40000,0.05,32,1000,"{""checkpoints"": [100, 500, 1000, 2500, 5000, 10000, 20000, 30000, 40000]}",new,True,,,,,130.0,planned
+I21,high,R2,pinn,43,200,0.0,A,1.0,1.0,1.0,1.0,40000,0.05,32,1000,"{""checkpoints"": [100, 500, 1000, 2500, 5000, 10000, 20000, 30000, 40000]}",new,True,,,,,130.0,planned
+I21,high,R2,pinn,44,200,0.0,A,1.0,1.0,1.0,1.0,40000,0.05,32,1000,"{""checkpoints"": [100, 500, 1000, 2500, 5000, 10000, 20000, 30000, 40000]}",new,True,,,,,130.0,planned
+I21,high,R2,pinn,42,200,0.0,A,1.0,1.0,1.0,1000.0,40000,0.05,32,1000,"{""checkpoints"": [100, 500, 1000, 2500, 5000, 10000, 20000, 30000, 40000]}",new,True,,,,,130.0,planned
+I21,high,R2,pinn,43,200,0.0,A,1.0,1.0,1.0,1000.0,40000,0.05,32,1000,"{""checkpoints"": [100, 500, 1000, 2500, 5000, 10000, 20000, 30000, 40000]}",new,True,,,,,130.0,planned
+I21,high,R2,pinn,44,200,0.0,A,1.0,1.0,1.0,1000.0,40000,0.05,32,1000,"{""checkpoints"": [100, 500, 1000, 2500, 5000, 10000, 20000, 30000, 40000]}",new,True,,,,,130.0,planned
+I4,medium,N20,pde_ic,42,20,0.05,A,0.0,1.0,0.0,1.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I4,medium,N20,pde_ic,43,20,0.05,A,0.0,1.0,0.0,1.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I4,medium,N20,pde_ic,44,20,0.05,A,0.0,1.0,0.0,1.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I4,medium,N20,pde_bc,42,20,0.05,A,0.0,0.0,1.0,1.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I4,medium,N20,pde_bc,43,20,0.05,A,0.0,0.0,1.0,1.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I4,medium,N20,pde_bc,44,20,0.05,A,0.0,0.0,1.0,1.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I27,medium,R1,pinn,42,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,50,"{""colloc_nested"": true}",new,True,,,,,65.0,planned
+I27,medium,R1,pinn,43,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,50,"{""colloc_nested"": true}",new,True,,,,,65.0,planned
+I27,medium,R1,pinn,44,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,50,"{""colloc_nested"": true}",new,True,,,,,65.0,planned
+I27,medium,R1,pinn,42,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,100,"{""colloc_nested"": true}",new,True,,,,,65.0,planned
+I27,medium,R1,pinn,43,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,100,"{""colloc_nested"": true}",new,True,,,,,65.0,planned
+I27,medium,R1,pinn,44,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,100,"{""colloc_nested"": true}",new,True,,,,,65.0,planned
+I27,medium,R1,pinn,42,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,500,"{""colloc_nested"": true}",new,True,,,,,65.0,planned
+I27,medium,R1,pinn,43,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,500,"{""colloc_nested"": true}",new,True,,,,,65.0,planned
+I27,medium,R1,pinn,44,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,500,"{""colloc_nested"": true}",new,True,,,,,65.0,planned
+I27,medium,R1,pinn,42,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,2000,"{""colloc_nested"": true}",new,True,,,,,65.0,planned
+I27,medium,R1,pinn,43,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,2000,"{""colloc_nested"": true}",new,True,,,,,65.0,planned
+I27,medium,R1,pinn,44,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,2000,"{""colloc_nested"": true}",new,True,,,,,65.0,planned
+I27,medium,R2,pinn,42,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,32,50,"{""colloc_nested"": true}",new,True,,,,,65.0,planned
+I27,medium,R2,pinn,43,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,32,50,"{""colloc_nested"": true}",new,True,,,,,65.0,planned
+I27,medium,R2,pinn,44,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,32,50,"{""colloc_nested"": true}",new,True,,,,,65.0,planned
+I27,medium,R2,pinn,42,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,32,100,"{""colloc_nested"": true}",new,True,,,,,65.0,planned
+I27,medium,R2,pinn,43,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,32,100,"{""colloc_nested"": true}",new,True,,,,,65.0,planned
+I27,medium,R2,pinn,44,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,32,100,"{""colloc_nested"": true}",new,True,,,,,65.0,planned
+I27,medium,R2,pinn,42,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,32,500,"{""colloc_nested"": true}",new,True,,,,,65.0,planned
+I27,medium,R2,pinn,43,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,32,500,"{""colloc_nested"": true}",new,True,,,,,65.0,planned
+I27,medium,R2,pinn,44,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,32,500,"{""colloc_nested"": true}",new,True,,,,,65.0,planned
+I27,medium,R2,pinn,42,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,32,2000,"{""colloc_nested"": true}",new,True,,,,,65.0,planned
+I27,medium,R2,pinn,43,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,32,2000,"{""colloc_nested"": true}",new,True,,,,,65.0,planned
+I27,medium,R2,pinn,44,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,32,2000,"{""colloc_nested"": true}",new,True,,,,,65.0,planned
+I5,medium,R1,pinn,42,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,100,"{""colloc_every"": 100, ""colloc_strategy"": ""every_k""}",new,True,,,,,65.0,planned
+I5,medium,R1,pinn,43,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,100,"{""colloc_every"": 100, ""colloc_strategy"": ""every_k""}",new,True,,,,,65.0,planned
+I5,medium,R1,pinn,44,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,100,"{""colloc_every"": 100, ""colloc_strategy"": ""every_k""}",new,True,,,,,65.0,planned
+I5,medium,R1,pinn,42,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""colloc_every"": 100, ""colloc_strategy"": ""every_k""}",new,True,,,,,65.0,planned
+I5,medium,R1,pinn,43,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""colloc_every"": 100, ""colloc_strategy"": ""every_k""}",new,True,,,,,65.0,planned
+I5,medium,R1,pinn,44,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""colloc_every"": 100, ""colloc_strategy"": ""every_k""}",new,True,,,,,65.0,planned
+I5,medium,R1,pinn,42,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,100,"{""colloc_every"": 1, ""colloc_strategy"": ""every_k""}",new,True,,,,,65.0,planned
+I5,medium,R1,pinn,43,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,100,"{""colloc_every"": 1, ""colloc_strategy"": ""every_k""}",new,True,,,,,65.0,planned
+I5,medium,R1,pinn,44,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,100,"{""colloc_every"": 1, ""colloc_strategy"": ""every_k""}",new,True,,,,,65.0,planned
+I5,medium,R1,pinn,42,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""colloc_every"": 1, ""colloc_strategy"": ""every_k""}",new,True,,,,,65.0,planned
+I5,medium,R1,pinn,43,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""colloc_every"": 1, ""colloc_strategy"": ""every_k""}",new,True,,,,,65.0,planned
+I5,medium,R1,pinn,44,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""colloc_every"": 1, ""colloc_strategy"": ""every_k""}",new,True,,,,,65.0,planned
+I5,medium,R2,pinn,42,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,32,100,"{""colloc_every"": 100, ""colloc_strategy"": ""every_k""}",new,True,,,,,65.0,planned
+I5,medium,R2,pinn,43,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,32,100,"{""colloc_every"": 100, ""colloc_strategy"": ""every_k""}",new,True,,,,,65.0,planned
+I5,medium,R2,pinn,44,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,32,100,"{""colloc_every"": 100, ""colloc_strategy"": ""every_k""}",new,True,,,,,65.0,planned
+I5,medium,R2,pinn,42,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""colloc_every"": 100, ""colloc_strategy"": ""every_k""}",new,True,,,,,65.0,planned
+I5,medium,R2,pinn,43,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""colloc_every"": 100, ""colloc_strategy"": ""every_k""}",new,True,,,,,65.0,planned
+I5,medium,R2,pinn,44,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""colloc_every"": 100, ""colloc_strategy"": ""every_k""}",new,True,,,,,65.0,planned
+I5,medium,R2,pinn,42,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,32,100,"{""colloc_every"": 1, ""colloc_strategy"": ""every_k""}",new,True,,,,,65.0,planned
+I5,medium,R2,pinn,43,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,32,100,"{""colloc_every"": 1, ""colloc_strategy"": ""every_k""}",new,True,,,,,65.0,planned
+I5,medium,R2,pinn,44,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,32,100,"{""colloc_every"": 1, ""colloc_strategy"": ""every_k""}",new,True,,,,,65.0,planned
+I5,medium,R2,pinn,42,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""colloc_every"": 1, ""colloc_strategy"": ""every_k""}",new,True,,,,,65.0,planned
+I5,medium,R2,pinn,43,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""colloc_every"": 1, ""colloc_strategy"": ""every_k""}",new,True,,,,,65.0,planned
+I5,medium,R2,pinn,44,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""colloc_every"": 1, ""colloc_strategy"": ""every_k""}",new,True,,,,,65.0,planned
+I26,medium,R1,mlp,42,20,0.05,A,1.0,1.0,1.0,0.0,20000,0.05,8,1000,,new,True,,,,,18.0,planned
+I26,medium,R1,mlp,43,20,0.05,A,1.0,1.0,1.0,0.0,20000,0.05,8,1000,,new,True,,,,,18.0,planned
+I26,medium,R1,mlp,44,20,0.05,A,1.0,1.0,1.0,0.0,20000,0.05,8,1000,,new,True,,,,,18.0,planned
+I26,medium,R1,mlp,42,20,0.05,A,1.0,1.0,1.0,0.0,20000,0.05,16,1000,,new,True,,,,,18.0,planned
+I26,medium,R1,mlp,43,20,0.05,A,1.0,1.0,1.0,0.0,20000,0.05,16,1000,,new,True,,,,,18.0,planned
+I26,medium,R1,mlp,44,20,0.05,A,1.0,1.0,1.0,0.0,20000,0.05,16,1000,,new,True,,,,,18.0,planned
+I26,medium,R1,mlp,42,20,0.05,A,1.0,1.0,1.0,0.0,20000,0.05,64,1000,,new,True,,,,,18.0,planned
+I26,medium,R1,mlp,43,20,0.05,A,1.0,1.0,1.0,0.0,20000,0.05,64,1000,,new,True,,,,,18.0,planned
+I26,medium,R1,mlp,44,20,0.05,A,1.0,1.0,1.0,0.0,20000,0.05,64,1000,,new,True,,,,,18.0,planned
+I26,medium,R1,pinn,42,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,8,1000,,new,True,,,,,65.0,planned
+I26,medium,R1,pinn,43,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,8,1000,,new,True,,,,,65.0,planned
+I26,medium,R1,pinn,44,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,8,1000,,new,True,,,,,65.0,planned
+I26,medium,R1,pinn,42,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,16,1000,,new,True,,,,,65.0,planned
+I26,medium,R1,pinn,43,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,16,1000,,new,True,,,,,65.0,planned
+I26,medium,R1,pinn,44,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,16,1000,,new,True,,,,,65.0,planned
+I26,medium,R1,pinn,42,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,64,1000,,new,True,,,,,65.0,planned
+I26,medium,R1,pinn,43,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,64,1000,,new,True,,,,,65.0,planned
+I26,medium,R1,pinn,44,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,64,1000,,new,True,,,,,65.0,planned
+I26,medium,R2,mlp,42,200,0.0,A,1.0,1.0,1.0,0.0,20000,0.05,8,1000,,new,True,,,,,18.0,planned
+I26,medium,R2,mlp,43,200,0.0,A,1.0,1.0,1.0,0.0,20000,0.05,8,1000,,new,True,,,,,18.0,planned
+I26,medium,R2,mlp,44,200,0.0,A,1.0,1.0,1.0,0.0,20000,0.05,8,1000,,new,True,,,,,18.0,planned
+I26,medium,R2,mlp,42,200,0.0,A,1.0,1.0,1.0,0.0,20000,0.05,16,1000,,new,True,,,,,18.0,planned
+I26,medium,R2,mlp,43,200,0.0,A,1.0,1.0,1.0,0.0,20000,0.05,16,1000,,new,True,,,,,18.0,planned
+I26,medium,R2,mlp,44,200,0.0,A,1.0,1.0,1.0,0.0,20000,0.05,16,1000,,new,True,,,,,18.0,planned
+I26,medium,R2,mlp,42,200,0.0,A,1.0,1.0,1.0,0.0,20000,0.05,64,1000,,new,True,,,,,18.0,planned
+I26,medium,R2,mlp,43,200,0.0,A,1.0,1.0,1.0,0.0,20000,0.05,64,1000,,new,True,,,,,18.0,planned
+I26,medium,R2,mlp,44,200,0.0,A,1.0,1.0,1.0,0.0,20000,0.05,64,1000,,new,True,,,,,18.0,planned
+I26,medium,R2,pinn,42,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,8,1000,,new,True,,,,,65.0,planned
+I26,medium,R2,pinn,43,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,8,1000,,new,True,,,,,65.0,planned
+I26,medium,R2,pinn,44,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,8,1000,,new,True,,,,,65.0,planned
+I26,medium,R2,pinn,42,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,16,1000,,new,True,,,,,65.0,planned
+I26,medium,R2,pinn,43,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,16,1000,,new,True,,,,,65.0,planned
+I26,medium,R2,pinn,44,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,16,1000,,new,True,,,,,65.0,planned
+I26,medium,R2,pinn,42,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,64,1000,,new,True,,,,,65.0,planned
+I26,medium,R2,pinn,43,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,64,1000,,new,True,,,,,65.0,planned
+I26,medium,R2,pinn,44,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,64,1000,,new,True,,,,,65.0,planned
+I28,medium,R2,pinn,42,200,0.0,A,1.0,1.0,1.0,0.1,20000,0.045,32,1000,,new,True,,,,,65.0,planned
+I28,medium,R2,pinn,43,200,0.0,A,1.0,1.0,1.0,0.1,20000,0.045,32,1000,,new,True,,,,,65.0,planned
+I28,medium,R2,pinn,44,200,0.0,A,1.0,1.0,1.0,0.1,20000,0.045,32,1000,,new,True,,,,,65.0,planned
+I28,medium,R2,pinn,42,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.045,32,1000,,new,True,,,,,65.0,planned
+I28,medium,R2,pinn,43,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.045,32,1000,,new,True,,,,,65.0,planned
+I28,medium,R2,pinn,44,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.045,32,1000,,new,True,,,,,65.0,planned
+I28,medium,R2,pinn,42,200,0.0,A,1.0,1.0,1.0,0.1,20000,0.048,32,1000,,new,True,,,,,65.0,planned
+I28,medium,R2,pinn,43,200,0.0,A,1.0,1.0,1.0,0.1,20000,0.048,32,1000,,new,True,,,,,65.0,planned
+I28,medium,R2,pinn,44,200,0.0,A,1.0,1.0,1.0,0.1,20000,0.048,32,1000,,new,True,,,,,65.0,planned
+I28,medium,R2,pinn,42,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.048,32,1000,,new,True,,,,,65.0,planned
+I28,medium,R2,pinn,43,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.048,32,1000,,new,True,,,,,65.0,planned
+I28,medium,R2,pinn,44,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.048,32,1000,,new,True,,,,,65.0,planned
+I28,medium,R2,pinn,42,200,0.0,A,1.0,1.0,1.0,0.1,20000,0.049,32,1000,,new,True,,,,,65.0,planned
+I28,medium,R2,pinn,43,200,0.0,A,1.0,1.0,1.0,0.1,20000,0.049,32,1000,,new,True,,,,,65.0,planned
+I28,medium,R2,pinn,44,200,0.0,A,1.0,1.0,1.0,0.1,20000,0.049,32,1000,,new,True,,,,,65.0,planned
+I28,medium,R2,pinn,42,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.049,32,1000,,new,True,,,,,65.0,planned
+I28,medium,R2,pinn,43,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.049,32,1000,,new,True,,,,,65.0,planned
+I28,medium,R2,pinn,44,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.049,32,1000,,new,True,,,,,65.0,planned
+I28,medium,R2,pinn,42,200,0.0,A,1.0,1.0,1.0,0.1,20000,0.051,32,1000,,new,True,,,,,65.0,planned
+I28,medium,R2,pinn,43,200,0.0,A,1.0,1.0,1.0,0.1,20000,0.051,32,1000,,new,True,,,,,65.0,planned
+I28,medium,R2,pinn,44,200,0.0,A,1.0,1.0,1.0,0.1,20000,0.051,32,1000,,new,True,,,,,65.0,planned
+I28,medium,R2,pinn,42,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.051,32,1000,,new,True,,,,,65.0,planned
+I28,medium,R2,pinn,43,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.051,32,1000,,new,True,,,,,65.0,planned
+I28,medium,R2,pinn,44,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.051,32,1000,,new,True,,,,,65.0,planned
+I28,medium,R2,pinn,42,200,0.0,A,1.0,1.0,1.0,0.1,20000,0.052,32,1000,,new,True,,,,,65.0,planned
+I28,medium,R2,pinn,43,200,0.0,A,1.0,1.0,1.0,0.1,20000,0.052,32,1000,,new,True,,,,,65.0,planned
+I28,medium,R2,pinn,44,200,0.0,A,1.0,1.0,1.0,0.1,20000,0.052,32,1000,,new,True,,,,,65.0,planned
+I28,medium,R2,pinn,42,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.052,32,1000,,new,True,,,,,65.0,planned
+I28,medium,R2,pinn,43,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.052,32,1000,,new,True,,,,,65.0,planned
+I28,medium,R2,pinn,44,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.052,32,1000,,new,True,,,,,65.0,planned
+I28,medium,R2,pinn,42,200,0.0,A,1.0,1.0,1.0,0.1,20000,0.055,32,1000,,new,True,,,,,65.0,planned
+I28,medium,R2,pinn,43,200,0.0,A,1.0,1.0,1.0,0.1,20000,0.055,32,1000,,new,True,,,,,65.0,planned
+I28,medium,R2,pinn,44,200,0.0,A,1.0,1.0,1.0,0.1,20000,0.055,32,1000,,new,True,,,,,65.0,planned
+I28,medium,R2,pinn,42,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.055,32,1000,,new,True,,,,,65.0,planned
+I28,medium,R2,pinn,43,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.055,32,1000,,new,True,,,,,65.0,planned
+I28,medium,R2,pinn,44,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.055,32,1000,,new,True,,,,,65.0,planned
+I28,medium,R1,pinn,42,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.045,32,1000,,new,True,,,,,65.0,planned
+I28,medium,R1,pinn,43,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.045,32,1000,,new,True,,,,,65.0,planned
+I28,medium,R1,pinn,44,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.045,32,1000,,new,True,,,,,65.0,planned
+I28,medium,R1,pinn,42,20,0.05,A,1.0,1.0,1.0,100.0,20000,0.045,32,1000,,new,True,,,,,65.0,planned
+I28,medium,R1,pinn,43,20,0.05,A,1.0,1.0,1.0,100.0,20000,0.045,32,1000,,new,True,,,,,65.0,planned
+I28,medium,R1,pinn,44,20,0.05,A,1.0,1.0,1.0,100.0,20000,0.045,32,1000,,new,True,,,,,65.0,planned
+I28,medium,R1,pinn,42,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.048,32,1000,,new,True,,,,,65.0,planned
+I28,medium,R1,pinn,43,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.048,32,1000,,new,True,,,,,65.0,planned
+I28,medium,R1,pinn,44,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.048,32,1000,,new,True,,,,,65.0,planned
+I28,medium,R1,pinn,42,20,0.05,A,1.0,1.0,1.0,100.0,20000,0.048,32,1000,,new,True,,,,,65.0,planned
+I28,medium,R1,pinn,43,20,0.05,A,1.0,1.0,1.0,100.0,20000,0.048,32,1000,,new,True,,,,,65.0,planned
+I28,medium,R1,pinn,44,20,0.05,A,1.0,1.0,1.0,100.0,20000,0.048,32,1000,,new,True,,,,,65.0,planned
+I28,medium,R1,pinn,42,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.049,32,1000,,new,True,,,,,65.0,planned
+I28,medium,R1,pinn,43,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.049,32,1000,,new,True,,,,,65.0,planned
+I28,medium,R1,pinn,44,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.049,32,1000,,new,True,,,,,65.0,planned
+I28,medium,R1,pinn,42,20,0.05,A,1.0,1.0,1.0,100.0,20000,0.049,32,1000,,new,True,,,,,65.0,planned
+I28,medium,R1,pinn,43,20,0.05,A,1.0,1.0,1.0,100.0,20000,0.049,32,1000,,new,True,,,,,65.0,planned
+I28,medium,R1,pinn,44,20,0.05,A,1.0,1.0,1.0,100.0,20000,0.049,32,1000,,new,True,,,,,65.0,planned
+I28,medium,R1,pinn,42,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.051,32,1000,,new,True,,,,,65.0,planned
+I28,medium,R1,pinn,43,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.051,32,1000,,new,True,,,,,65.0,planned
+I28,medium,R1,pinn,44,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.051,32,1000,,new,True,,,,,65.0,planned
+I28,medium,R1,pinn,42,20,0.05,A,1.0,1.0,1.0,100.0,20000,0.051,32,1000,,new,True,,,,,65.0,planned
+I28,medium,R1,pinn,43,20,0.05,A,1.0,1.0,1.0,100.0,20000,0.051,32,1000,,new,True,,,,,65.0,planned
+I28,medium,R1,pinn,44,20,0.05,A,1.0,1.0,1.0,100.0,20000,0.051,32,1000,,new,True,,,,,65.0,planned
+I28,medium,R1,pinn,42,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.052,32,1000,,new,True,,,,,65.0,planned
+I28,medium,R1,pinn,43,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.052,32,1000,,new,True,,,,,65.0,planned
+I28,medium,R1,pinn,44,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.052,32,1000,,new,True,,,,,65.0,planned
+I28,medium,R1,pinn,42,20,0.05,A,1.0,1.0,1.0,100.0,20000,0.052,32,1000,,new,True,,,,,65.0,planned
+I28,medium,R1,pinn,43,20,0.05,A,1.0,1.0,1.0,100.0,20000,0.052,32,1000,,new,True,,,,,65.0,planned
+I28,medium,R1,pinn,44,20,0.05,A,1.0,1.0,1.0,100.0,20000,0.052,32,1000,,new,True,,,,,65.0,planned
+I28,medium,R1,pinn,42,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.055,32,1000,,new,True,,,,,65.0,planned
+I28,medium,R1,pinn,43,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.055,32,1000,,new,True,,,,,65.0,planned
+I28,medium,R1,pinn,44,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.055,32,1000,,new,True,,,,,65.0,planned
+I28,medium,R1,pinn,42,20,0.05,A,1.0,1.0,1.0,100.0,20000,0.055,32,1000,,new,True,,,,,65.0,planned
+I28,medium,R1,pinn,43,20,0.05,A,1.0,1.0,1.0,100.0,20000,0.055,32,1000,,new,True,,,,,65.0,planned
+I28,medium,R1,pinn,44,20,0.05,A,1.0,1.0,1.0,100.0,20000,0.055,32,1000,,new,True,,,,,65.0,planned
+I7,medium,R1,mlp,45,20,0.05,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,,new,True,,,,,18.0,planned
+I7,medium,R1,mlp,46,20,0.05,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,,new,True,,,,,18.0,planned
+I7,medium,R1,mlp,47,20,0.05,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,,new,True,,,,,18.0,planned
+I7,medium,R1,mlp,48,20,0.05,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,,new,True,,,,,18.0,planned
+I7,medium,R1,mlp,49,20,0.05,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,,new,True,,,,,18.0,planned
+I7,medium,R1,mlp,50,20,0.05,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,,new,True,,,,,18.0,planned
+I7,medium,R1,mlp,51,20,0.05,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,,new,True,,,,,18.0,planned
+I7,medium,R1,pinn,45,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I7,medium,R1,pinn,46,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I7,medium,R1,pinn,47,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I7,medium,R1,pinn,48,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I7,medium,R1,pinn,49,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I7,medium,R1,pinn,50,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I7,medium,R1,pinn,51,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I7,medium,R2,mlp,45,200,0.0,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,,new,True,,,,,18.0,planned
+I7,medium,R2,mlp,46,200,0.0,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,,new,True,,,,,18.0,planned
+I7,medium,R2,mlp,47,200,0.0,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,,new,True,,,,,18.0,planned
+I7,medium,R2,mlp,48,200,0.0,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,,new,True,,,,,18.0,planned
+I7,medium,R2,mlp,49,200,0.0,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,,new,True,,,,,18.0,planned
+I7,medium,R2,mlp,50,200,0.0,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,,new,True,,,,,18.0,planned
+I7,medium,R2,mlp,51,200,0.0,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,,new,True,,,,,18.0,planned
+I7,medium,R2,pinn,45,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I7,medium,R2,pinn,46,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I7,medium,R2,pinn,47,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I7,medium,R2,pinn,48,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I7,medium,R2,pinn,49,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I7,medium,R2,pinn,50,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I7,medium,R2,pinn,51,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I7,medium,R1,strengthened_mlp,45,20,0.05,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""reg_type"": ""selected in I3""}",new,True,,,,,18.0,planned
+I7,medium,R1,strengthened_mlp,46,20,0.05,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""reg_type"": ""selected in I3""}",new,True,,,,,18.0,planned
+I7,medium,R1,strengthened_mlp,47,20,0.05,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""reg_type"": ""selected in I3""}",new,True,,,,,18.0,planned
+I7,medium,R1,strengthened_mlp,48,20,0.05,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""reg_type"": ""selected in I3""}",new,True,,,,,18.0,planned
+I7,medium,R1,strengthened_mlp,49,20,0.05,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""reg_type"": ""selected in I3""}",new,True,,,,,18.0,planned
+I7,medium,R1,strengthened_mlp,50,20,0.05,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""reg_type"": ""selected in I3""}",new,True,,,,,18.0,planned
+I7,medium,R1,strengthened_mlp,51,20,0.05,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""reg_type"": ""selected in I3""}",new,True,,,,,18.0,planned
+I7,medium,R2,strengthened_mlp,45,200,0.0,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""reg_type"": ""selected in I3""}",new,True,,,,,18.0,planned
+I7,medium,R2,strengthened_mlp,46,200,0.0,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""reg_type"": ""selected in I3""}",new,True,,,,,18.0,planned
+I7,medium,R2,strengthened_mlp,47,200,0.0,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""reg_type"": ""selected in I3""}",new,True,,,,,18.0,planned
+I7,medium,R2,strengthened_mlp,48,200,0.0,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""reg_type"": ""selected in I3""}",new,True,,,,,18.0,planned
+I7,medium,R2,strengthened_mlp,49,200,0.0,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""reg_type"": ""selected in I3""}",new,True,,,,,18.0,planned
+I7,medium,R2,strengthened_mlp,50,200,0.0,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""reg_type"": ""selected in I3""}",new,True,,,,,18.0,planned
+I7,medium,R2,strengthened_mlp,51,200,0.0,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""reg_type"": ""selected in I3""}",new,True,,,,,18.0,planned
+I7,medium,R1,improved_pinn,45,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""choice"": ""selected before new seeds""}",new,True,,,,,65.0,planned
+I7,medium,R1,improved_pinn,46,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""choice"": ""selected before new seeds""}",new,True,,,,,65.0,planned
+I7,medium,R1,improved_pinn,47,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""choice"": ""selected before new seeds""}",new,True,,,,,65.0,planned
+I7,medium,R1,improved_pinn,48,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""choice"": ""selected before new seeds""}",new,True,,,,,65.0,planned
+I7,medium,R1,improved_pinn,49,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""choice"": ""selected before new seeds""}",new,True,,,,,65.0,planned
+I7,medium,R1,improved_pinn,50,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""choice"": ""selected before new seeds""}",new,True,,,,,65.0,planned
+I7,medium,R1,improved_pinn,51,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""choice"": ""selected before new seeds""}",new,True,,,,,65.0,planned
+I7,medium,R2,improved_pinn,45,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""choice"": ""selected before new seeds""}",new,True,,,,,65.0,planned
+I7,medium,R2,improved_pinn,46,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""choice"": ""selected before new seeds""}",new,True,,,,,65.0,planned
+I7,medium,R2,improved_pinn,47,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""choice"": ""selected before new seeds""}",new,True,,,,,65.0,planned
+I7,medium,R2,improved_pinn,48,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""choice"": ""selected before new seeds""}",new,True,,,,,65.0,planned
+I7,medium,R2,improved_pinn,49,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""choice"": ""selected before new seeds""}",new,True,,,,,65.0,planned
+I7,medium,R2,improved_pinn,50,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""choice"": ""selected before new seeds""}",new,True,,,,,65.0,planned
+I7,medium,R2,improved_pinn,51,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""choice"": ""selected before new seeds""}",new,True,,,,,65.0,planned
+I7,medium,A_nodata,physics_only,45,20,0.05,A,0.0,1.0,1.0,1.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I7,medium,A_nodata,physics_only,46,20,0.05,A,0.0,1.0,1.0,1.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I7,medium,A_nodata,physics_only,47,20,0.05,A,0.0,1.0,1.0,1.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I7,medium,A_nodata,physics_only,48,20,0.05,A,0.0,1.0,1.0,1.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I7,medium,A_nodata,physics_only,49,20,0.05,A,0.0,1.0,1.0,1.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I7,medium,A_nodata,physics_only,50,20,0.05,A,0.0,1.0,1.0,1.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I7,medium,A_nodata,physics_only,51,20,0.05,A,0.0,1.0,1.0,1.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I7,medium,A_nodata,hard_physics_only,45,20,0.05,A,0.0,0.0,0.0,1.0,20000,0.05,32,1000,"{""ansatz"": ""hard_ic_bc""}",new,True,,,,,65.0,planned
+I7,medium,A_nodata,hard_physics_only,46,20,0.05,A,0.0,0.0,0.0,1.0,20000,0.05,32,1000,"{""ansatz"": ""hard_ic_bc""}",new,True,,,,,65.0,planned
+I7,medium,A_nodata,hard_physics_only,47,20,0.05,A,0.0,0.0,0.0,1.0,20000,0.05,32,1000,"{""ansatz"": ""hard_ic_bc""}",new,True,,,,,65.0,planned
+I7,medium,A_nodata,hard_physics_only,48,20,0.05,A,0.0,0.0,0.0,1.0,20000,0.05,32,1000,"{""ansatz"": ""hard_ic_bc""}",new,True,,,,,65.0,planned
+I7,medium,A_nodata,hard_physics_only,49,20,0.05,A,0.0,0.0,0.0,1.0,20000,0.05,32,1000,"{""ansatz"": ""hard_ic_bc""}",new,True,,,,,65.0,planned
+I7,medium,A_nodata,hard_physics_only,50,20,0.05,A,0.0,0.0,0.0,1.0,20000,0.05,32,1000,"{""ansatz"": ""hard_ic_bc""}",new,True,,,,,65.0,planned
+I7,medium,A_nodata,hard_physics_only,51,20,0.05,A,0.0,0.0,0.0,1.0,20000,0.05,32,1000,"{""ansatz"": ""hard_ic_bc""}",new,True,,,,,65.0,planned
+I8,optional,B_n20,mlp,42,50,0.0,B,1.0,1.0,1.0,0.0,20000,0.05,32,1000,,reuse,False,run_011,E4__mlp__w_pde=0.0__seed42__n050__sig0.0,,,0.0,available
+I8,optional,B_n20,mlp,43,50,0.0,B,1.0,1.0,1.0,0.0,20000,0.05,32,1000,,reuse,False,run_011,E4__mlp__w_pde=0.0__seed43__n050__sig0.0,,,0.0,available
+I8,optional,B_n20,mlp,44,50,0.0,B,1.0,1.0,1.0,0.0,20000,0.05,32,1000,,reuse,False,run_011,E4__mlp__w_pde=0.0__seed44__n050__sig0.0,,,0.0,available
+I8,optional,B_n20,pinn,42,50,0.0,B,1.0,1.0,1.0,1.0,20000,0.05,32,1000,,reuse,False,run_011,E4__pinn__w_pde=1.0__seed42__n050__sig0.0,,,0.0,available
+I8,optional,B_n20,pinn,43,50,0.0,B,1.0,1.0,1.0,1.0,20000,0.05,32,1000,,reuse,False,run_011,E4__pinn__w_pde=1.0__seed43__n050__sig0.0,,,0.0,available
+I8,optional,B_n20,pinn,44,50,0.0,B,1.0,1.0,1.0,1.0,20000,0.05,32,1000,,reuse,False,run_011,E4__pinn__w_pde=1.0__seed44__n050__sig0.0,,,0.0,available
+I8,optional,B_n20,hard_pinn,42,50,0.0,B,1.0,0.0,0.0,1.0,20000,0.05,32,1000,"{""ansatz"": ""hard_ic_bc""}",new,True,,,,,65.0,planned
+I8,optional,B_n20,hard_pinn,43,50,0.0,B,1.0,0.0,0.0,1.0,20000,0.05,32,1000,"{""ansatz"": ""hard_ic_bc""}",new,True,,,,,65.0,planned
+I8,optional,B_n20,hard_pinn,44,50,0.0,B,1.0,0.0,0.0,1.0,20000,0.05,32,1000,"{""ansatz"": ""hard_ic_bc""}",new,True,,,,,65.0,planned
+I8,optional,B_n20,mlp,42,50,0.0,sin(pi*x/L) + 0.4*sin(8*pi*x/L),1.0,1.0,1.0,0.0,20000,0.05,32,1000,,new,True,,,,,18.0,planned
+I8,optional,B_n20,mlp,43,50,0.0,sin(pi*x/L) + 0.4*sin(8*pi*x/L),1.0,1.0,1.0,0.0,20000,0.05,32,1000,,new,True,,,,,18.0,planned
+I8,optional,B_n20,mlp,44,50,0.0,sin(pi*x/L) + 0.4*sin(8*pi*x/L),1.0,1.0,1.0,0.0,20000,0.05,32,1000,,new,True,,,,,18.0,planned
+I8,optional,B_n20,mlp,42,50,0.0,sin(pi*x/L) + 0.4*sin(16*pi*x/L),1.0,1.0,1.0,0.0,20000,0.05,32,1000,,new,True,,,,,18.0,planned
+I8,optional,B_n20,mlp,43,50,0.0,sin(pi*x/L) + 0.4*sin(16*pi*x/L),1.0,1.0,1.0,0.0,20000,0.05,32,1000,,new,True,,,,,18.0,planned
+I8,optional,B_n20,mlp,44,50,0.0,sin(pi*x/L) + 0.4*sin(16*pi*x/L),1.0,1.0,1.0,0.0,20000,0.05,32,1000,,new,True,,,,,18.0,planned
+I8,optional,B_n20,mlp,42,50,0.0,sin(pi*x/L) + 0.4*sin(24*pi*x/L),1.0,1.0,1.0,0.0,20000,0.05,32,1000,,new,True,,,,,18.0,planned
+I8,optional,B_n20,mlp,43,50,0.0,sin(pi*x/L) + 0.4*sin(24*pi*x/L),1.0,1.0,1.0,0.0,20000,0.05,32,1000,,new,True,,,,,18.0,planned
+I8,optional,B_n20,mlp,44,50,0.0,sin(pi*x/L) + 0.4*sin(24*pi*x/L),1.0,1.0,1.0,0.0,20000,0.05,32,1000,,new,True,,,,,18.0,planned
+I8,optional,B_n20,pinn,42,50,0.0,sin(pi*x/L) + 0.4*sin(8*pi*x/L),1.0,1.0,1.0,1.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I8,optional,B_n20,pinn,43,50,0.0,sin(pi*x/L) + 0.4*sin(8*pi*x/L),1.0,1.0,1.0,1.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I8,optional,B_n20,pinn,44,50,0.0,sin(pi*x/L) + 0.4*sin(8*pi*x/L),1.0,1.0,1.0,1.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I8,optional,B_n20,pinn,42,50,0.0,sin(pi*x/L) + 0.4*sin(16*pi*x/L),1.0,1.0,1.0,1.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I8,optional,B_n20,pinn,43,50,0.0,sin(pi*x/L) + 0.4*sin(16*pi*x/L),1.0,1.0,1.0,1.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I8,optional,B_n20,pinn,44,50,0.0,sin(pi*x/L) + 0.4*sin(16*pi*x/L),1.0,1.0,1.0,1.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I8,optional,B_n20,pinn,42,50,0.0,sin(pi*x/L) + 0.4*sin(24*pi*x/L),1.0,1.0,1.0,1.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I8,optional,B_n20,pinn,43,50,0.0,sin(pi*x/L) + 0.4*sin(24*pi*x/L),1.0,1.0,1.0,1.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I8,optional,B_n20,pinn,44,50,0.0,sin(pi*x/L) + 0.4*sin(24*pi*x/L),1.0,1.0,1.0,1.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I8,optional,B_n20,hard_pinn,42,50,0.0,sin(pi*x/L) + 0.4*sin(8*pi*x/L),1.0,0.0,0.0,1.0,20000,0.05,32,1000,"{""ansatz"": ""hard_ic_bc""}",new,True,,,,,65.0,planned
+I8,optional,B_n20,hard_pinn,43,50,0.0,sin(pi*x/L) + 0.4*sin(8*pi*x/L),1.0,0.0,0.0,1.0,20000,0.05,32,1000,"{""ansatz"": ""hard_ic_bc""}",new,True,,,,,65.0,planned
+I8,optional,B_n20,hard_pinn,44,50,0.0,sin(pi*x/L) + 0.4*sin(8*pi*x/L),1.0,0.0,0.0,1.0,20000,0.05,32,1000,"{""ansatz"": ""hard_ic_bc""}",new,True,,,,,65.0,planned
+I8,optional,B_n20,hard_pinn,42,50,0.0,sin(pi*x/L) + 0.4*sin(16*pi*x/L),1.0,0.0,0.0,1.0,20000,0.05,32,1000,"{""ansatz"": ""hard_ic_bc""}",new,True,,,,,65.0,planned
+I8,optional,B_n20,hard_pinn,43,50,0.0,sin(pi*x/L) + 0.4*sin(16*pi*x/L),1.0,0.0,0.0,1.0,20000,0.05,32,1000,"{""ansatz"": ""hard_ic_bc""}",new,True,,,,,65.0,planned
+I8,optional,B_n20,hard_pinn,44,50,0.0,sin(pi*x/L) + 0.4*sin(16*pi*x/L),1.0,0.0,0.0,1.0,20000,0.05,32,1000,"{""ansatz"": ""hard_ic_bc""}",new,True,,,,,65.0,planned
+I8,optional,B_n20,hard_pinn,42,50,0.0,sin(pi*x/L) + 0.4*sin(24*pi*x/L),1.0,0.0,0.0,1.0,20000,0.05,32,1000,"{""ansatz"": ""hard_ic_bc""}",new,True,,,,,65.0,planned
+I8,optional,B_n20,hard_pinn,43,50,0.0,sin(pi*x/L) + 0.4*sin(24*pi*x/L),1.0,0.0,0.0,1.0,20000,0.05,32,1000,"{""ansatz"": ""hard_ic_bc""}",new,True,,,,,65.0,planned
+I8,optional,B_n20,hard_pinn,44,50,0.0,sin(pi*x/L) + 0.4*sin(24*pi*x/L),1.0,0.0,0.0,1.0,20000,0.05,32,1000,"{""ansatz"": ""hard_ic_bc""}",new,True,,,,,65.0,planned
+I16,optional,R1,pinn,42,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""learn_nu"": true, ""nu_init"": 0.02}",new,True,,,,,65.0,planned
+I16,optional,R1,pinn,43,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""learn_nu"": true, ""nu_init"": 0.02}",new,True,,,,,65.0,planned
+I16,optional,R1,pinn,44,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""learn_nu"": true, ""nu_init"": 0.02}",new,True,,,,,65.0,planned
+I16,optional,R1,pinn,42,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""learn_nu"": true, ""nu_init"": 0.05}",new,True,,,,,65.0,planned
+I16,optional,R1,pinn,43,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""learn_nu"": true, ""nu_init"": 0.05}",new,True,,,,,65.0,planned
+I16,optional,R1,pinn,44,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""learn_nu"": true, ""nu_init"": 0.05}",new,True,,,,,65.0,planned
+I16,optional,R1,pinn,42,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""learn_nu"": true, ""nu_init"": 0.1}",new,True,,,,,65.0,planned
+I16,optional,R1,pinn,43,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""learn_nu"": true, ""nu_init"": 0.1}",new,True,,,,,65.0,planned
+I16,optional,R1,pinn,44,20,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""learn_nu"": true, ""nu_init"": 0.1}",new,True,,,,,65.0,planned
+I16,optional,R2,pinn,42,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""learn_nu"": true, ""nu_init"": 0.02}",new,True,,,,,65.0,planned
+I16,optional,R2,pinn,43,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""learn_nu"": true, ""nu_init"": 0.02}",new,True,,,,,65.0,planned
+I16,optional,R2,pinn,44,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""learn_nu"": true, ""nu_init"": 0.02}",new,True,,,,,65.0,planned
+I16,optional,R2,pinn,42,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""learn_nu"": true, ""nu_init"": 0.05}",new,True,,,,,65.0,planned
+I16,optional,R2,pinn,43,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""learn_nu"": true, ""nu_init"": 0.05}",new,True,,,,,65.0,planned
+I16,optional,R2,pinn,44,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""learn_nu"": true, ""nu_init"": 0.05}",new,True,,,,,65.0,planned
+I16,optional,R2,pinn,42,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""learn_nu"": true, ""nu_init"": 0.1}",new,True,,,,,65.0,planned
+I16,optional,R2,pinn,43,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""learn_nu"": true, ""nu_init"": 0.1}",new,True,,,,,65.0,planned
+I16,optional,R2,pinn,44,200,0.0,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""learn_nu"": true, ""nu_init"": 0.1}",new,True,,,,,65.0,planned
+I16,optional,A_nodata,no_data_control,42,20,0.05,A,0.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""learn_nu"": true, ""nu_init"": 0.02}",new,True,,,,,65.0,planned
+I16,optional,A_nodata,no_data_control,42,20,0.05,A,0.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""learn_nu"": true, ""nu_init"": 0.05}",new,True,,,,,65.0,planned
+I16,optional,A_nodata,no_data_control,42,20,0.05,A,0.0,1.0,1.0,1.0,20000,0.05,32,1000,"{""learn_nu"": true, ""nu_init"": 0.1}",new,True,,,,,65.0,planned
+I29,optional,R1,mlp,42,5,0.05,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,,new,True,,,,,18.0,planned
+I29,optional,R1,mlp,43,5,0.05,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,,new,True,,,,,18.0,planned
+I29,optional,R1,mlp,44,5,0.05,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,,new,True,,,,,18.0,planned
+I29,optional,R1,mlp,42,15,0.05,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,,new,True,,,,,18.0,planned
+I29,optional,R1,mlp,43,15,0.05,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,,new,True,,,,,18.0,planned
+I29,optional,R1,mlp,44,15,0.05,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,,new,True,,,,,18.0,planned
+I29,optional,R1,mlp,42,30,0.05,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,,new,True,,,,,18.0,planned
+I29,optional,R1,mlp,43,30,0.05,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,,new,True,,,,,18.0,planned
+I29,optional,R1,mlp,44,30,0.05,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,,new,True,,,,,18.0,planned
+I29,optional,R1,mlp,42,100,0.05,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,,new,True,,,,,18.0,planned
+I29,optional,R1,mlp,43,100,0.05,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,,new,True,,,,,18.0,planned
+I29,optional,R1,mlp,44,100,0.05,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,,new,True,,,,,18.0,planned
+I29,optional,R1,mlp,42,500,0.05,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,,new,True,,,,,18.0,planned
+I29,optional,R1,mlp,43,500,0.05,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,,new,True,,,,,18.0,planned
+I29,optional,R1,mlp,44,500,0.05,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,,new,True,,,,,18.0,planned
+I29,optional,R1,pinn,42,5,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I29,optional,R1,pinn,43,5,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I29,optional,R1,pinn,44,5,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I29,optional,R1,pinn,42,15,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I29,optional,R1,pinn,43,15,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I29,optional,R1,pinn,44,15,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I29,optional,R1,pinn,42,30,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I29,optional,R1,pinn,43,30,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I29,optional,R1,pinn,44,30,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I29,optional,R1,pinn,42,100,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I29,optional,R1,pinn,43,100,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I29,optional,R1,pinn,44,100,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I29,optional,R1,pinn,42,500,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I29,optional,R1,pinn,43,500,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I29,optional,R1,pinn,44,500,0.05,A,1.0,1.0,1.0,1.0,20000,0.05,32,1000,,new,True,,,,,65.0,planned
+I29,optional,R1,strengthened_mlp,42,5,0.05,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""reg_type"": ""selected in I3""}",new,True,,,,,18.0,planned
+I29,optional,R1,strengthened_mlp,43,5,0.05,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""reg_type"": ""selected in I3""}",new,True,,,,,18.0,planned
+I29,optional,R1,strengthened_mlp,44,5,0.05,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""reg_type"": ""selected in I3""}",new,True,,,,,18.0,planned
+I29,optional,R1,strengthened_mlp,42,15,0.05,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""reg_type"": ""selected in I3""}",new,True,,,,,18.0,planned
+I29,optional,R1,strengthened_mlp,43,15,0.05,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""reg_type"": ""selected in I3""}",new,True,,,,,18.0,planned
+I29,optional,R1,strengthened_mlp,44,15,0.05,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""reg_type"": ""selected in I3""}",new,True,,,,,18.0,planned
+I29,optional,R1,strengthened_mlp,42,30,0.05,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""reg_type"": ""selected in I3""}",new,True,,,,,18.0,planned
+I29,optional,R1,strengthened_mlp,43,30,0.05,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""reg_type"": ""selected in I3""}",new,True,,,,,18.0,planned
+I29,optional,R1,strengthened_mlp,44,30,0.05,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""reg_type"": ""selected in I3""}",new,True,,,,,18.0,planned
+I29,optional,R1,strengthened_mlp,42,100,0.05,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""reg_type"": ""selected in I3""}",new,True,,,,,18.0,planned
+I29,optional,R1,strengthened_mlp,43,100,0.05,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""reg_type"": ""selected in I3""}",new,True,,,,,18.0,planned
+I29,optional,R1,strengthened_mlp,44,100,0.05,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""reg_type"": ""selected in I3""}",new,True,,,,,18.0,planned
+I29,optional,R1,strengthened_mlp,42,500,0.05,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""reg_type"": ""selected in I3""}",new,True,,,,,18.0,planned
+I29,optional,R1,strengthened_mlp,43,500,0.05,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""reg_type"": ""selected in I3""}",new,True,,,,,18.0,planned
+I29,optional,R1,strengthened_mlp,44,500,0.05,A,1.0,1.0,1.0,0.0,20000,0.05,32,1000,"{""reg_type"": ""selected in I3""}",new,True,,,,,18.0,planned
+I11 I12 I13 I24,no training,,post_bounds.py,,,,,,,,,,,,,,postprocessing,False,,,,,,planned
+I9 I10,no training,,post_energy.py,,,,,,,,,,,,,,postprocessing,False,,,,,,planned
+I14 I15,no training,,post_e7.py,,,,,,,,,,,,,,postprocessing,False,,,,,,planned
+I17 I18,no training,,post_amplitude.py,,,,,,,,,,,,,,postprocessing,False,,,,,,planned
+I19,no training,,post_gradients.py,,,,,,,,,,,,,,postprocessing,False,,,,,,planned
+I20,no training,,post_stats.py,,,,,,,,,,,,,,postprocessing,False,,,,,,planned
+I22,no training,,post_sensors.py,,,,,,,,,,,,,,postprocessing,False,,,,,,planned
+I23,no training,,post_spectral.py,,,,,,,,,,,,,,postprocessing,False,,,,,,planned
+I6,no training,,sequential timing (one process),,,,,,,,,,,,,,postprocessing,False,,,,,,planned

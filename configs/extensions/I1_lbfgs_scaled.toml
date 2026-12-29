@@ -1,0 +1,226 @@
+# I1, L-BFGS part repeated with the loss multiplied by 1e6 (S40): 14 parents x seeds 42-44 = 42 continuations.
+# With the unscaled loss (results/extensions/optimizer_continuation/run_005) the L-BFGS history stayed empty in 11 of 42 cases.
+[suite]
+name = "I1_lbfgs_scaled"
+
+[data]
+seeds = [42, 43, 44]
+
+[train]
+log_grad_norms = true
+
+[suite.s2]
+checkpoints = [500, 2000]
+diag_steps = [10, 100, 500, 1000]
+closure_budget = 2000
+lbfgs_loss_scale = 1e6
+
+[[suite.blocks]]
+name = "I1_A_nodata_pde_only"
+[suite.blocks.set]
+"data.n_obs_list" = [20]
+"data.sigma_list" = [0.05]
+"train.w_data" = 0.0
+"train.w_ic" = 0.0
+"train.w_bc" = 0.0
+"train.w_pde" = 1.0
+"suite.s2.parent_run" = "run_005"
+[[suite.blocks.variants]]
+name = "pde_only_lbfgs"
+[suite.blocks.variants.set]
+"suite.s2.continue_opt" = "lbfgs"
+
+[[suite.blocks]]
+name = "I1_A_nodata_physics_only"
+[suite.blocks.set]
+"data.n_obs_list" = [20]
+"data.sigma_list" = [0.05]
+"train.w_data" = 0.0
+"train.w_ic" = 1.0
+"train.w_bc" = 1.0
+"train.w_pde" = 1.0
+"suite.s2.parent_run" = "run_005"
+[[suite.blocks.variants]]
+name = "physics_only_lbfgs"
+[suite.blocks.variants.set]
+"suite.s2.continue_opt" = "lbfgs"
+
+[[suite.blocks]]
+name = "I1_R1_mlp"
+[suite.blocks.set]
+"data.n_obs_list" = [20]
+"data.sigma_list" = [0.05]
+"train.w_data" = 1.0
+"train.w_ic" = 1.0
+"train.w_bc" = 1.0
+"train.w_pde" = 0.0
+"suite.s2.parent_run" = "run_004"
+[[suite.blocks.variants]]
+name = "mlp_lbfgs"
+[suite.blocks.variants.set]
+"suite.s2.continue_opt" = "lbfgs"
+
+[[suite.blocks]]
+name = "I1_R1_pinn_l1"
+[suite.blocks.set]
+"data.n_obs_list" = [20]
+"data.sigma_list" = [0.05]
+"train.w_data" = 1.0
+"train.w_ic" = 1.0
+"train.w_bc" = 1.0
+"train.w_pde" = 1.0
+"suite.s2.parent_run" = "run_004"
+[[suite.blocks.variants]]
+name = "pinn_l1_lbfgs"
+[suite.blocks.variants.set]
+"suite.s2.continue_opt" = "lbfgs"
+
+[[suite.blocks]]
+name = "I1_R1_pinn_l10"
+[suite.blocks.set]
+"data.n_obs_list" = [20]
+"data.sigma_list" = [0.05]
+"train.w_data" = 1.0
+"train.w_ic" = 1.0
+"train.w_bc" = 1.0
+"train.w_pde" = 10.0
+"suite.s2.parent_run" = "run_005"
+[[suite.blocks.variants]]
+name = "pinn_l10_lbfgs"
+[suite.blocks.variants.set]
+"suite.s2.continue_opt" = "lbfgs"
+
+[[suite.blocks]]
+name = "I1_R1_pinn_l100"
+[suite.blocks.set]
+"data.n_obs_list" = [20]
+"data.sigma_list" = [0.05]
+"train.w_data" = 1.0
+"train.w_ic" = 1.0
+"train.w_bc" = 1.0
+"train.w_pde" = 100.0
+"suite.s2.parent_run" = "run_005"
+[[suite.blocks.variants]]
+name = "pinn_l100_lbfgs"
+[suite.blocks.variants.set]
+"suite.s2.continue_opt" = "lbfgs"
+
+[[suite.blocks]]
+name = "I1_R1_pinn_l1000"
+[suite.blocks.set]
+"data.n_obs_list" = [20]
+"data.sigma_list" = [0.05]
+"train.w_data" = 1.0
+"train.w_ic" = 1.0
+"train.w_bc" = 1.0
+"train.w_pde" = 1000.0
+"suite.s2.parent_run" = "run_009"
+[[suite.blocks.variants]]
+name = "pinn_l1000_lbfgs"
+[suite.blocks.variants.set]
+"suite.s2.continue_opt" = "lbfgs"
+
+[[suite.blocks]]
+name = "I1_R1_pinn_l10000"
+[suite.blocks.set]
+"data.n_obs_list" = [20]
+"data.sigma_list" = [0.05]
+"train.w_data" = 1.0
+"train.w_ic" = 1.0
+"train.w_bc" = 1.0
+"train.w_pde" = 10000.0
+"suite.s2.parent_run" = "run_009"
+[[suite.blocks.variants]]
+name = "pinn_l10000_lbfgs"
+[suite.blocks.variants.set]
+"suite.s2.continue_opt" = "lbfgs"
+
+[[suite.blocks]]
+name = "I1_R2_mlp"
+[suite.blocks.set]
+"data.n_obs_list" = [200]
+"data.sigma_list" = [0.0]
+"train.w_data" = 1.0
+"train.w_ic" = 1.0
+"train.w_bc" = 1.0
+"train.w_pde" = 0.0
+"suite.s2.parent_run" = "run_004"
+[[suite.blocks.variants]]
+name = "mlp_lbfgs"
+[suite.blocks.variants.set]
+"suite.s2.continue_opt" = "lbfgs"
+
+[[suite.blocks]]
+name = "I1_R2_pinn_l1"
+[suite.blocks.set]
+"data.n_obs_list" = [200]
+"data.sigma_list" = [0.0]
+"train.w_data" = 1.0
+"train.w_ic" = 1.0
+"train.w_bc" = 1.0
+"train.w_pde" = 1.0
+"suite.s2.parent_run" = "run_004"
+[[suite.blocks.variants]]
+name = "pinn_l1_lbfgs"
+[suite.blocks.variants.set]
+"suite.s2.continue_opt" = "lbfgs"
+
+[[suite.blocks]]
+name = "I1_R2_pinn_l10"
+[suite.blocks.set]
+"data.n_obs_list" = [200]
+"data.sigma_list" = [0.0]
+"train.w_data" = 1.0
+"train.w_ic" = 1.0
+"train.w_bc" = 1.0
+"train.w_pde" = 10.0
+"suite.s2.parent_run" = "run_008"
+[[suite.blocks.variants]]
+name = "pinn_l10_lbfgs"
+[suite.blocks.variants.set]
+"suite.s2.continue_opt" = "lbfgs"
+
+[[suite.blocks]]
+name = "I1_R2_pinn_l100"
+[suite.blocks.set]
+"data.n_obs_list" = [200]
+"data.sigma_list" = [0.0]
+"train.w_data" = 1.0
+"train.w_ic" = 1.0
+"train.w_bc" = 1.0
+"train.w_pde" = 100.0
+"suite.s2.parent_run" = "run_008"
+[[suite.blocks.variants]]
+name = "pinn_l100_lbfgs"
+[suite.blocks.variants.set]
+"suite.s2.continue_opt" = "lbfgs"
+
+[[suite.blocks]]
+name = "I1_R2_pinn_l1000"
+[suite.blocks.set]
+"data.n_obs_list" = [200]
+"data.sigma_list" = [0.0]
+"train.w_data" = 1.0
+"train.w_ic" = 1.0
+"train.w_bc" = 1.0
+"train.w_pde" = 1000.0
+"suite.s2.parent_run" = "run_009"
+[[suite.blocks.variants]]
+name = "pinn_l1000_lbfgs"
+[suite.blocks.variants.set]
+"suite.s2.continue_opt" = "lbfgs"
+
+[[suite.blocks]]
+name = "I1_R2_pinn_l10000"
+[suite.blocks.set]
+"data.n_obs_list" = [200]
+"data.sigma_list" = [0.0]
+"train.w_data" = 1.0
+"train.w_ic" = 1.0
+"train.w_bc" = 1.0
+"train.w_pde" = 10000.0
+"suite.s2.parent_run" = "run_009"
+[[suite.blocks.variants]]
+name = "pinn_l10000_lbfgs"
+[suite.blocks.variants.set]
+"suite.s2.continue_opt" = "lbfgs"

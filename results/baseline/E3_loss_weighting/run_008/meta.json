@@ -1,0 +1,63 @@
+{
+ "date": "2026-12-21T02:26:09",
+ "command": "run.py --config configs/suites/E3_level2.toml --desc E3_level2",
+ "description": "E3_level2",
+ "config_file": "configs/suites/E3_level2.toml",
+ "set_overrides": [],
+ "diff_from_default": {
+  "description": "E3_level2",
+  "train.log_grad_norms": true,
+  "suite.name": "E3_level2",
+  "suite.blocks": [
+   {
+    "name": "E3b_R2",
+    "set": {
+     "data.n_obs_list": [
+      200
+     ],
+     "data.sigma_list": [
+      0.0
+     ]
+    },
+    "sweep": {
+     "mode": "grid",
+     "axes": {
+      "train.w_pde": "@suite.lambda_list"
+     }
+    }
+   },
+   {
+    "name": "E3c_R2",
+    "set": {
+     "data.n_obs_list": [
+      200
+     ],
+     "data.sigma_list": [
+      0.0
+     ]
+    },
+    "variants": [
+     {
+      "name": "data_pde_no_conditions",
+      "set": {
+       "train.w_ic": 0.0,
+       "train.w_bc": 0.0,
+       "train.w_pde": 1.0
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "n_cases": 21,
+ "versions": {
+  "python": "3.11.9",
+  "torch": "2.16.0",
+  "numpy": "2.4.6",
+  "pandas": "3.1.2",
+  "platform": "macOS-27.3-arm64-arm-64bit"
+ },
+ "n_done": 21,
+ "finished": "2026-12-21T02:29:30",
+ "elapsed_s": 201.24925729099778
+}

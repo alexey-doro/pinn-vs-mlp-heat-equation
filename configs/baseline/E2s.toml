@@ -1,0 +1,11 @@
+# E2s (optional, only on user's command): sensors layout, sigma = 0.05, grids [4,5] (N=20) and [5,10] (N=50), 12 trainings
+[suite]
+name = "E2s"
+[data]
+obs_layout = "sensors"
+sensor_grid_list = [[4, 5], [5, 10]]
+sigma_list = [0.05]
+[sweep]
+mode = "grid"
+[sweep.axes]
+"train.w_pde" = [0.0, 1.0]

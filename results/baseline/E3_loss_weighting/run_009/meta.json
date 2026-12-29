@@ -1,0 +1,65 @@
+{
+ "date": "2026-12-21T02:29:31",
+ "command": "run.py --config configs/suites/E3_ext.toml --desc E3_ext",
+ "description": "E3_ext",
+ "config_file": "configs/suites/E3_ext.toml",
+ "set_overrides": [],
+ "diff_from_default": {
+  "description": "E3_ext",
+  "train.log_grad_norms": true,
+  "suite.name": "E3_ext",
+  "suite.blocks": [
+   {
+    "name": "E3a_R1_ext",
+    "set": {
+     "data.n_obs_list": [
+      20
+     ],
+     "data.sigma_list": [
+      0.05
+     ]
+    },
+    "sweep": {
+     "mode": "grid",
+     "axes": {
+      "train.w_pde": [
+       1000.0,
+       10000.0
+      ]
+     }
+    }
+   },
+   {
+    "name": "E3b_R2_ext",
+    "set": {
+     "data.n_obs_list": [
+      200
+     ],
+     "data.sigma_list": [
+      0.0
+     ]
+    },
+    "sweep": {
+     "mode": "grid",
+     "axes": {
+      "train.w_pde": [
+       1000.0,
+       10000.0
+      ]
+     }
+    }
+   }
+  ]
+ },
+ "n_cases": 12,
+ "versions": {
+  "python": "3.11.9",
+  "torch": "2.16.0",
+  "numpy": "2.4.6",
+  "pandas": "3.1.2",
+  "platform": "macOS-27.3-arm64-arm-64bit"
+ },
+ "n_done": 12,
+ "finished": "2026-12-21T02:31:44",
+ "elapsed_s": 132.96852054199917
+}

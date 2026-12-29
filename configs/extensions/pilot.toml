@@ -1,0 +1,106 @@
+# Step 2B pilot: seed 42, one case per new option. Checks convergence and run time only; nothing is selected by
+# test error. Coefficients here (reg_weight 1e-4) are trial values, not choices.
+[suite]
+name = "pilot"
+
+[data]
+seeds = [42]
+n_obs_list = [20]
+sigma_list = [0.05]
+
+[[suite.blocks]]                 # I25
+name = "pilot_I25"
+[[suite.blocks.variants]]
+name = "compensated_physics"
+[suite.blocks.variants.set]
+"train.w_ic" = 100.0
+"train.w_bc" = 100.0
+"train.w_pde" = 1000.0
+
+[[suite.blocks]]                 # I3: L2 and AdamW, both with the early-stopping record
+name = "pilot_I3"
+[suite.blocks.set]
+"train.w_pde" = 0.0
+"suite.s2.n_val" = 20
+"suite.s2.reg_weight" = 1e-4
+[[suite.blocks.variants]]
+name = "mlp_l2"
+[suite.blocks.variants.set]
+"suite.s2.reg_type" = "l2"
+[[suite.blocks.variants]]
+name = "mlp_adamw"
+[suite.blocks.variants.set]
+"suite.s2.reg_type" = "adamw"
+
+[[suite.blocks]]                 # I2: the three ansatz
+name = "pilot_I2"
+[[suite.blocks.variants]]
+name = "hard_ic_bc_l1000"
+[suite.blocks.variants.set]
+"suite.s2.ansatz" = "hard_ic_bc"
+"train.w_ic" = 0.0
+"train.w_bc" = 0.0
+"train.w_pde" = 1000.0
+[[suite.blocks.variants]]
+name = "hard_ic"
+[suite.blocks.variants.set]
+"suite.s2.ansatz" = "hard_ic"
+"train.w_ic" = 0.0
+[[suite.blocks.variants]]
+name = "hard_bc"
+[suite.blocks.variants.set]
+"suite.s2.ansatz" = "hard_bc"
+"train.w_bc" = 0.0
+
+[[suite.blocks]]                 # I1: continuation of saved series-1 models
+name = "pilot_I1"
+[suite.blocks.set]
+"suite.s2.checkpoints" = [500, 2000]
+"suite.s2.diag_steps" = [500, 1000]
+"train.log_grad_norms" = true
+[[suite.blocks.variants]]
+name = "lbfgs_l1000"
+[suite.blocks.variants.set]
+"train.w_pde" = 1000.0
+"suite.s2.continue_opt" = "lbfgs"
+"suite.s2.parent_run" = "run_009"
+[[suite.blocks.variants]]
+name = "adam_l1000"
+[suite.blocks.variants.set]
+"train.w_pde" = 1000.0
+"suite.s2.continue_opt" = "adam"
+"suite.s2.parent_run" = "run_009"
+[[suite.blocks.variants]]
+name = "lbfgs_mlp"
+[suite.blocks.variants.set]
+"train.w_pde" = 0.0
+"suite.s2.continue_opt" = "lbfgs"
+"suite.s2.parent_run" = "run_004"
+
+[[suite.blocks]]                 # I21: long run with checkpoints and gradient diagnostics
+name = "pilot_I21"
+[[suite.blocks.variants]]
+name = "pinn_40k"
+[suite.blocks.variants.set]
+"train.steps" = 40000
+"train.log_grad_norms" = true
+"suite.s2.checkpoints" = [100, 500, 1000, 2500, 5000, 10000, 20000, 30000, 40000]
+"suite.s2.diag_steps" = [0, 10, 100, 500, 1000, 2500, 5000, 10000, 20000, 40000]
+
+[[suite.blocks]]                 # I5, I27, I16: medium / optional options
+name = "pilot_later"
+[[suite.blocks.variants]]
+name = "resample_every_step"
+[suite.blocks.variants.set]
+"suite.s2.colloc_strategy" = "every_k"
+"suite.s2.colloc_every" = 1
+[[suite.blocks.variants]]
+name = "nested_2000"
+[suite.blocks.variants.set]
+"suite.s2.colloc_nested" = true
+"data.n_colloc" = 2000
+[[suite.blocks.variants]]
+name = "learn_nu"
+[suite.blocks.variants.set]
+"suite.s2.learn_nu" = true
+"suite.s2.nu_init" = 0.02

@@ -1,0 +1,157 @@
+{
+ "date": "2026-12-28T18:11:47",
+ "command": "stage2/run2.py --config stage2/configs/suites/I21.toml --desc I21 checkpoints, 40000 steps",
+ "description": "I21 checkpoints, 40000 steps",
+ "config_file": "stage2/configs/suites/I21.toml",
+ "set_overrides": [],
+ "diff_from_default": {
+  "description": "I21 checkpoints, 40000 steps",
+  "train.steps": 40000,
+  "train.log_grad_norms": true,
+  "suite.s2.ansatz": "none",
+  "suite.s2.reg_type": "none",
+  "suite.s2.reg_weight": 0.0,
+  "suite.s2.n_val": 20,
+  "suite.s2.val_every": 100,
+  "suite.s2.patience": 20,
+  "suite.s2.checkpoints": [
+   100,
+   500,
+   1000,
+   2500,
+   5000,
+   10000,
+   20000,
+   30000,
+   40000
+  ],
+  "suite.s2.diag_steps": [
+   0,
+   10,
+   100,
+   500,
+   1000,
+   2500,
+   5000,
+   10000,
+   20000,
+   40000
+  ],
+  "suite.s2.colloc_strategy": "fixed",
+  "suite.s2.colloc_every": 100,
+  "suite.s2.colloc_nested": false,
+  "suite.s2.colloc_base": 1000,
+  "suite.s2.parent_run": "",
+  "suite.s2.continue_opt": "",
+  "suite.s2.closure_budget": 2000,
+  "suite.s2.continue_dtype": "float64",
+  "suite.s2.continue_lr": 1e-05,
+  "suite.s2.lbfgs_lr": 1.0,
+  "suite.s2.lbfgs_max_iter": 20,
+  "suite.s2.lbfgs_history": 50,
+  "suite.s2.lbfgs_tolerance_grad": 0.0,
+  "suite.s2.lbfgs_tolerance_change": 0.0,
+  "suite.s2.lbfgs_loss_scale": 1.0,
+  "suite.s2.learn_nu": false,
+  "suite.s2.nu_init": 0.05,
+  "suite.s2.nu_eps": 1e-06,
+  "suite.s2.n_test_new": 10000,
+  "suite.name": "I21",
+  "suite.blocks": [
+   {
+    "name": "I21_R1",
+    "set": {
+     "data.n_obs_list": [
+      20
+     ],
+     "data.sigma_list": [
+      0.05
+     ]
+    },
+    "variants": [
+     {
+      "name": "mlp",
+      "set": {
+       "train.w_pde": 0.0
+      }
+     },
+     {
+      "name": "regularized_mlp",
+      "set": {
+       "train.w_pde": 0.0,
+       "suite.s2.reg_type": "l2",
+       "suite.s2.reg_weight": 0.001
+      }
+     },
+     {
+      "name": "physics_only",
+      "set": {
+       "train.w_data": 0.0,
+       "train.w_pde": 1.0
+      }
+     },
+     {
+      "name": "pinn_l1",
+      "set": {
+       "train.w_pde": 1.0
+      }
+     },
+     {
+      "name": "pinn_l100",
+      "set": {
+       "train.w_pde": 100.0
+      }
+     },
+     {
+      "name": "pinn_l1000",
+      "set": {
+       "train.w_pde": 1000.0
+      }
+     }
+    ]
+   },
+   {
+    "name": "I21_R2",
+    "set": {
+     "data.n_obs_list": [
+      200
+     ],
+     "data.sigma_list": [
+      0.0
+     ]
+    },
+    "variants": [
+     {
+      "name": "mlp",
+      "set": {
+       "train.w_pde": 0.0
+      }
+     },
+     {
+      "name": "pinn_l1",
+      "set": {
+       "train.w_pde": 1.0
+      }
+     },
+     {
+      "name": "pinn_l1000",
+      "set": {
+       "train.w_pde": 1000.0
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "n_cases": 27,
+ "versions": {
+  "python": "3.11.9",
+  "torch": "2.16.0",
+  "numpy": "2.4.6",
+  "pandas": "3.1.2",
+  "platform": "macOS-27.3-arm64-arm-64bit"
+ },
+ "n_done": 27,
+ "finished": "2026-12-28T18:18:56",
+ "elapsed_s": 428.83435979200294
+}

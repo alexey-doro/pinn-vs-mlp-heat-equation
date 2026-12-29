@@ -1,0 +1,6 @@
+2026-12-28T11:00:22 [1/6] harmonic__mlp__w_pde=0.0__seed43__n050__sig0.0: done wall=27.1s rmse=7.379e-03
+2026-12-28T11:00:23 [2/6] harmonic__mlp__w_pde=0.0__seed42__n050__sig0.0: done wall=27.6s rmse=7.315e-03
+2026-12-28T11:00:48 [3/6] harmonic__mlp__w_pde=0.0__seed44__n050__sig0.0: done wall=25.7s rmse=7.227e-03
+2026-12-28T11:01:42 [4/6] harmonic__pinn__w_pde=1.0__seed42__n050__sig0.0: done wall=79.8s rmse=7.094e-03
+2026-12-28T11:02:08 [5/6] harmonic__pinn__w_pde=1.0__seed43__n050__sig0.0: done wall=79.9s rmse=7.087e-03
+2026-12-28T11:03:07 [6/6] harmonic__pinn__w_pde=1.0__seed44__n050__sig0.0: done wall=85.0s rmse=7.091e-03

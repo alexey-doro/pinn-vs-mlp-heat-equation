@@ -1,0 +1,12 @@
+2026-12-21T02:30:39 [1/12] E3a_R1_ext__pinn__w_pde=10000.0__seed43__n020__sig0.05: done wall=66.9s rmse=1.759e-02
+2026-12-21T02:30:39 [2/12] E3a_R1_ext__pinn__w_pde=1000.0__seed44__n020__sig0.05: done wall=67.2s rmse=9.223e-03
+2026-12-21T02:30:39 [3/12] E3a_R1_ext__pinn__w_pde=10000.0__seed44__n020__sig0.05: done wall=67.5s rmse=2.107e-02
+2026-12-21T02:30:39 [4/12] E3a_R1_ext__pinn__w_pde=1000.0__seed43__n020__sig0.05: done wall=67.6s rmse=5.937e-03
+2026-12-21T02:30:40 [5/12] E3a_R1_ext__pinn__w_pde=10000.0__seed42__n020__sig0.05: done wall=67.8s rmse=3.254e-02
+2026-12-21T02:30:40 [6/12] E3a_R1_ext__pinn__w_pde=1000.0__seed42__n020__sig0.05: done wall=68.0s rmse=5.046e-03
+2026-12-21T02:30:41 [7/12] E3b_R2_ext__pinn__w_pde=1000.0__seed42__n200__sig0.0: done wall=68.8s rmse=2.819e-03
+2026-12-21T02:31:40 [8/12] E3b_R2_ext__pinn__w_pde=10000.0__seed42__n200__sig0.0: done wall=60.5s rmse=2.734e-02
+2026-12-21T02:31:41 [9/12] E3b_R2_ext__pinn__w_pde=1000.0__seed43__n200__sig0.0: done wall=62.1s rmse=3.797e-03
+2026-12-21T02:31:42 [10/12] E3b_R2_ext__pinn__w_pde=10000.0__seed43__n200__sig0.0: done wall=62.8s rmse=1.383e-02
+2026-12-21T02:31:43 [11/12] E3b_R2_ext__pinn__w_pde=10000.0__seed44__n200__sig0.0: done wall=63.1s rmse=2.089e-02
+2026-12-21T02:31:44 [12/12] E3b_R2_ext__pinn__w_pde=1000.0__seed44__n200__sig0.0: done wall=64.9s rmse=3.441e-03

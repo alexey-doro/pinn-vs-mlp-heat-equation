@@ -1,0 +1,35 @@
+# Post-processing of the control experiments (scripts/controls/). No training.
+
+[runs]                      # results/baseline/
+E2 = 4
+E3 = [5, 8, 9]              # loss-weight sweep (blocks E3a_, E3b_)
+E7 = 13                     # wrong diffusivity, 20000 steps
+
+[control_runs]              # results/controls/
+E7_short = 14
+regularized = 15            # original L2 control
+harmonic = 16               # mode 24
+short_controls = 17         # matched MLP and correct-nu PINN, 5000 steps
+equal_time = 18
+
+[regimes.R1]
+n_obs = 20
+sigma = 0.05
+[regimes.R2]
+n_obs = 200
+sigma = 0.0
+
+[mode24]
+mode = 24
+nx = 1201                   # nodes of the sine projection
+times = [0.0, 0.001, 0.003, 0.005, 0.01, 0.02]
+
+[reduced]                   # u = a exp(-b t) sin(pi x); a analytically, b by scan and ternary search
+b_min = 0.0
+b_max = 3.0
+scan_points = 151
+half_width = 0.02
+iterations = 50
+
+[historical_audit]
+runs = [4, 5, 6, 8, 9, 10]  # the 126 entries of the earlier audit; grids and tolerance: [e6] in configs/default.toml

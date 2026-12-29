@@ -1,0 +1,6 @@
+2026-12-28T10:58:51 [1/6] wd_R1__mlp__seed42__n020__sig0.05: done wall=28.3s rmse=2.629e-02
+2026-12-28T10:58:52 [2/6] wd_R1__mlp__seed43__n020__sig0.05: done wall=29.8s rmse=4.405e-02
+2026-12-28T10:59:16 [3/6] wd_R1__mlp__seed44__n020__sig0.05: done wall=25.1s rmse=2.335e-02
+2026-12-28T10:59:21 [4/6] wd_R2__mlp__seed42__n200__sig0.0: done wall=28.4s rmse=4.438e-03
+2026-12-28T10:59:45 [5/6] wd_R2__mlp__seed43__n200__sig0.0: done wall=29.2s rmse=5.103e-03
+2026-12-28T10:59:51 [6/6] wd_R2__mlp__seed44__n200__sig0.0: done wall=30.8s rmse=4.259e-03

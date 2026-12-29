@@ -1,0 +1,67 @@
+# I21: one 40000-step training with checkpoints, its own cosine schedule; seeds 42-44: 9 x 3 = 27.
+# Regularized MLP = L2 1e-3. n_val = 20 only records the validation loss (PV); nothing is stopped or selected.
+[suite]
+name = "I21"
+
+[data]
+seeds = [42, 43, 44]
+
+[train]
+steps = 40000
+log_grad_norms = true
+
+[suite.s2]
+n_val = 20
+checkpoints = [100, 500, 1000, 2500, 5000, 10000, 20000, 30000, 40000]
+diag_steps = [0, 10, 100, 500, 1000, 2500, 5000, 10000, 20000, 40000]
+
+[[suite.blocks]]
+name = "I21_R1"
+[suite.blocks.set]
+"data.n_obs_list" = [20]
+"data.sigma_list" = [0.05]
+[[suite.blocks.variants]]
+name = "mlp"
+[suite.blocks.variants.set]
+"train.w_pde" = 0.0
+[[suite.blocks.variants]]
+name = "regularized_mlp"
+[suite.blocks.variants.set]
+"train.w_pde" = 0.0
+"suite.s2.reg_type" = "l2"
+"suite.s2.reg_weight" = 0.001
+[[suite.blocks.variants]]
+name = "physics_only"
+[suite.blocks.variants.set]
+"train.w_data" = 0.0
+"train.w_pde" = 1.0
+[[suite.blocks.variants]]
+name = "pinn_l1"
+[suite.blocks.variants.set]
+"train.w_pde" = 1.0
+[[suite.blocks.variants]]
+name = "pinn_l100"
+[suite.blocks.variants.set]
+"train.w_pde" = 100.0
+[[suite.blocks.variants]]
+name = "pinn_l1000"
+[suite.blocks.variants.set]
+"train.w_pde" = 1000.0
+
+[[suite.blocks]]
+name = "I21_R2"
+[suite.blocks.set]
+"data.n_obs_list" = [200]
+"data.sigma_list" = [0.0]
+[[suite.blocks.variants]]
+name = "mlp"
+[suite.blocks.variants.set]
+"train.w_pde" = 0.0
+[[suite.blocks.variants]]
+name = "pinn_l1"
+[suite.blocks.variants.set]
+"train.w_pde" = 1.0
+[[suite.blocks.variants]]
+name = "pinn_l1000"
+[suite.blocks.variants.set]
+"train.w_pde" = 1000.0

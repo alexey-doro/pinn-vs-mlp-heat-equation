@@ -1,0 +1,26 @@
+# E-S: sensitivity to S. R1 (A, N = 20, sigma = 0.05), S in {5000, 40000},
+# MLP / PINN / physics_only, 3 seeds = 18 trainings. S = 20000 comes from E2 / E3c. Cosine decay is stretched over each S.
+[suite]
+name = "E-S"
+[data]
+n_obs_list = [20]
+sigma_list = [0.05]
+[[suite.blocks]]
+name = "ES_R1"
+[suite.blocks.sweep]
+mode = "grid"
+[suite.blocks.sweep.axes]
+"train.steps" = [5000, 40000]
+[[suite.blocks.variants]]
+name = "mlp"
+[suite.blocks.variants.set]
+"train.w_pde" = 0.0
+[[suite.blocks.variants]]
+name = "pinn"
+[suite.blocks.variants.set]
+"train.w_pde" = 1.0
+[[suite.blocks.variants]]
+name = "physics_only"
+[suite.blocks.variants.set]
+"train.w_data" = 0.0
+"train.w_pde" = 1.0

@@ -1,0 +1,12 @@
+# E4 (by remaining time): profile B, N in {20, 50}, sigma = 0, MLP and PINN: 12 trainings
+[suite]
+name = "E4"
+[problem]
+ic = "B"
+[data]
+n_obs_list = [20, 50]
+sigma_list = [0.0]
+[sweep]
+mode = "grid"
+[sweep.axes]
+"train.w_pde" = [0.0, 1.0]

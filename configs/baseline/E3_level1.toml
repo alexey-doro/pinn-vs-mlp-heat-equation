@@ -1,0 +1,45 @@
+# E3 level 1: E3a (R1 lambda scan, 18 incl. retrained lambda = 0 and 1) + E3c physics_only, pde_only (3 each)
+# and data_pde_no_conditions in R1 (3) = 27 trainings. Gradient norms are logged in all E3 runs.
+[suite]
+name = "E3_level1"
+[train]
+log_grad_norms = true
+[[suite.blocks]]
+name = "E3a_R1"
+[suite.blocks.set]
+"data.n_obs_list" = [20]
+"data.sigma_list" = [0.05]
+[suite.blocks.sweep]
+mode = "grid"
+[suite.blocks.sweep.axes]
+"train.w_pde" = "@suite.lambda_list"
+
+[[suite.blocks]]
+name = "E3c_nodata"          # P1 is generated for metrics only; w_data = 0 keeps it out of the loss
+[suite.blocks.set]
+"data.n_obs_list" = [20]
+"data.sigma_list" = [0.05]
+[[suite.blocks.variants]]
+name = "physics_only"
+[suite.blocks.variants.set]
+"train.w_data" = 0.0
+"train.w_pde" = 1.0
+[[suite.blocks.variants]]
+name = "pde_only"
+[suite.blocks.variants.set]
+"train.w_data" = 0.0
+"train.w_ic" = 0.0
+"train.w_bc" = 0.0
+"train.w_pde" = 1.0
+
+[[suite.blocks]]
+name = "E3c_R1"
+[suite.blocks.set]
+"data.n_obs_list" = [20]
+"data.sigma_list" = [0.05]
+[[suite.blocks.variants]]
+name = "data_pde_no_conditions"
+[suite.blocks.variants.set]
+"train.w_ic" = 0.0
+"train.w_bc" = 0.0
+"train.w_pde" = 1.0

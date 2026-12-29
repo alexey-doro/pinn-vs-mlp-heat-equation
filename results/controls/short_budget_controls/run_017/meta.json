@@ -1,0 +1,69 @@
+{
+ "date": "2026-12-28T11:03:10",
+ "command": "run.py --config configs/suites/short_controls.toml --workers 2",
+ "description": "short_controls",
+ "config_file": "configs/suites/short_controls.toml",
+ "set_overrides": [],
+ "diff_from_default": {
+  "description": "short_controls",
+  "train.steps": 5000,
+  "suite.name": "short_controls",
+  "suite.blocks": [
+   {
+    "name": "controls_R1",
+    "set": {
+     "data.n_obs_list": [
+      20
+     ],
+     "data.sigma_list": [
+      0.05
+     ]
+    },
+    "sweep": {
+     "axes": {
+      "train.w_pde": [
+       0.0,
+       0.1,
+       1.0,
+       10.0,
+       100.0
+      ]
+     }
+    }
+   },
+   {
+    "name": "controls_R2",
+    "set": {
+     "data.n_obs_list": [
+      200
+     ],
+     "data.sigma_list": [
+      0.0
+     ]
+    },
+    "sweep": {
+     "axes": {
+      "train.w_pde": [
+       0.0,
+       0.1,
+       1.0,
+       10.0,
+       100.0
+      ]
+     }
+    }
+   }
+  ]
+ },
+ "n_cases": 30,
+ "versions": {
+  "python": "3.12.16",
+  "torch": "2.16.0",
+  "numpy": "2.5.5",
+  "pandas": "3.1.2",
+  "platform": "macOS-27.0.1-arm64-arm-64bit"
+ },
+ "n_done": 30,
+ "finished": "2026-12-28T11:05:15",
+ "elapsed_s": 124.73486929199134
+}

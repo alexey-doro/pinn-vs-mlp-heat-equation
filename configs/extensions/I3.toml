@@ -1,0 +1,293 @@
+# I3: {MLP, PINN} x {no regularisation, L2 x 5, AdamW x 5}, R1 and R2, seeds 42-44 = 132 trainings.
+# Every training stores the final model and the early-stopped one (PV, patience 20); P7 is the oracle record.
+# The coefficient is selected afterwards by mean PV loss, separately per model and regime, never by test error.
+[suite]
+name = "I3"
+
+[data]
+seeds = [42, 43, 44]
+
+[train]
+log_grad_norms = true
+
+[suite.s2]
+n_val = 20
+val_every = 100
+patience = 20
+diag_steps = [0, 10, 100, 500, 1000, 2500, 5000, 10000, 20000]
+
+[[suite.blocks]]
+name = "I3_R1"
+[suite.blocks.set]
+"data.n_obs_list" = [20]
+"data.sigma_list" = [0.05]
+[[suite.blocks.variants]]
+name = "mlp_none"
+[suite.blocks.variants.set]
+"train.w_pde" = 0.0
+"suite.s2.reg_type" = "none"
+"suite.s2.reg_weight" = 0.0
+[[suite.blocks.variants]]
+name = "mlp_l2_1e-06"
+[suite.blocks.variants.set]
+"train.w_pde" = 0.0
+"suite.s2.reg_type" = "l2"
+"suite.s2.reg_weight" = 1e-06
+[[suite.blocks.variants]]
+name = "mlp_l2_1e-05"
+[suite.blocks.variants.set]
+"train.w_pde" = 0.0
+"suite.s2.reg_type" = "l2"
+"suite.s2.reg_weight" = 1e-05
+[[suite.blocks.variants]]
+name = "mlp_l2_1e-04"
+[suite.blocks.variants.set]
+"train.w_pde" = 0.0
+"suite.s2.reg_type" = "l2"
+"suite.s2.reg_weight" = 0.0001
+[[suite.blocks.variants]]
+name = "mlp_l2_1e-03"
+[suite.blocks.variants.set]
+"train.w_pde" = 0.0
+"suite.s2.reg_type" = "l2"
+"suite.s2.reg_weight" = 0.001
+[[suite.blocks.variants]]
+name = "mlp_l2_1e-02"
+[suite.blocks.variants.set]
+"train.w_pde" = 0.0
+"suite.s2.reg_type" = "l2"
+"suite.s2.reg_weight" = 0.01
+[[suite.blocks.variants]]
+name = "mlp_adamw_1e-06"
+[suite.blocks.variants.set]
+"train.w_pde" = 0.0
+"suite.s2.reg_type" = "adamw"
+"suite.s2.reg_weight" = 1e-06
+[[suite.blocks.variants]]
+name = "mlp_adamw_1e-05"
+[suite.blocks.variants.set]
+"train.w_pde" = 0.0
+"suite.s2.reg_type" = "adamw"
+"suite.s2.reg_weight" = 1e-05
+[[suite.blocks.variants]]
+name = "mlp_adamw_1e-04"
+[suite.blocks.variants.set]
+"train.w_pde" = 0.0
+"suite.s2.reg_type" = "adamw"
+"suite.s2.reg_weight" = 0.0001
+[[suite.blocks.variants]]
+name = "mlp_adamw_1e-03"
+[suite.blocks.variants.set]
+"train.w_pde" = 0.0
+"suite.s2.reg_type" = "adamw"
+"suite.s2.reg_weight" = 0.001
+[[suite.blocks.variants]]
+name = "mlp_adamw_1e-02"
+[suite.blocks.variants.set]
+"train.w_pde" = 0.0
+"suite.s2.reg_type" = "adamw"
+"suite.s2.reg_weight" = 0.01
+[[suite.blocks.variants]]
+name = "pinn_none"
+[suite.blocks.variants.set]
+"train.w_pde" = 1.0
+"suite.s2.reg_type" = "none"
+"suite.s2.reg_weight" = 0.0
+[[suite.blocks.variants]]
+name = "pinn_l2_1e-06"
+[suite.blocks.variants.set]
+"train.w_pde" = 1.0
+"suite.s2.reg_type" = "l2"
+"suite.s2.reg_weight" = 1e-06
+[[suite.blocks.variants]]
+name = "pinn_l2_1e-05"
+[suite.blocks.variants.set]
+"train.w_pde" = 1.0
+"suite.s2.reg_type" = "l2"
+"suite.s2.reg_weight" = 1e-05
+[[suite.blocks.variants]]
+name = "pinn_l2_1e-04"
+[suite.blocks.variants.set]
+"train.w_pde" = 1.0
+"suite.s2.reg_type" = "l2"
+"suite.s2.reg_weight" = 0.0001
+[[suite.blocks.variants]]
+name = "pinn_l2_1e-03"
+[suite.blocks.variants.set]
+"train.w_pde" = 1.0
+"suite.s2.reg_type" = "l2"
+"suite.s2.reg_weight" = 0.001
+[[suite.blocks.variants]]
+name = "pinn_l2_1e-02"
+[suite.blocks.variants.set]
+"train.w_pde" = 1.0
+"suite.s2.reg_type" = "l2"
+"suite.s2.reg_weight" = 0.01
+[[suite.blocks.variants]]
+name = "pinn_adamw_1e-06"
+[suite.blocks.variants.set]
+"train.w_pde" = 1.0
+"suite.s2.reg_type" = "adamw"
+"suite.s2.reg_weight" = 1e-06
+[[suite.blocks.variants]]
+name = "pinn_adamw_1e-05"
+[suite.blocks.variants.set]
+"train.w_pde" = 1.0
+"suite.s2.reg_type" = "adamw"
+"suite.s2.reg_weight" = 1e-05
+[[suite.blocks.variants]]
+name = "pinn_adamw_1e-04"
+[suite.blocks.variants.set]
+"train.w_pde" = 1.0
+"suite.s2.reg_type" = "adamw"
+"suite.s2.reg_weight" = 0.0001
+[[suite.blocks.variants]]
+name = "pinn_adamw_1e-03"
+[suite.blocks.variants.set]
+"train.w_pde" = 1.0
+"suite.s2.reg_type" = "adamw"
+"suite.s2.reg_weight" = 0.001
+[[suite.blocks.variants]]
+name = "pinn_adamw_1e-02"
+[suite.blocks.variants.set]
+"train.w_pde" = 1.0
+"suite.s2.reg_type" = "adamw"
+"suite.s2.reg_weight" = 0.01
+
+[[suite.blocks]]
+name = "I3_R2"
+[suite.blocks.set]
+"data.n_obs_list" = [200]
+"data.sigma_list" = [0.0]
+[[suite.blocks.variants]]
+name = "mlp_none"
+[suite.blocks.variants.set]
+"train.w_pde" = 0.0
+"suite.s2.reg_type" = "none"
+"suite.s2.reg_weight" = 0.0
+[[suite.blocks.variants]]
+name = "mlp_l2_1e-06"
+[suite.blocks.variants.set]
+"train.w_pde" = 0.0
+"suite.s2.reg_type" = "l2"
+"suite.s2.reg_weight" = 1e-06
+[[suite.blocks.variants]]
+name = "mlp_l2_1e-05"
+[suite.blocks.variants.set]
+"train.w_pde" = 0.0
+"suite.s2.reg_type" = "l2"
+"suite.s2.reg_weight" = 1e-05
+[[suite.blocks.variants]]
+name = "mlp_l2_1e-04"
+[suite.blocks.variants.set]
+"train.w_pde" = 0.0
+"suite.s2.reg_type" = "l2"
+"suite.s2.reg_weight" = 0.0001
+[[suite.blocks.variants]]
+name = "mlp_l2_1e-03"
+[suite.blocks.variants.set]
+"train.w_pde" = 0.0
+"suite.s2.reg_type" = "l2"
+"suite.s2.reg_weight" = 0.001
+[[suite.blocks.variants]]
+name = "mlp_l2_1e-02"
+[suite.blocks.variants.set]
+"train.w_pde" = 0.0
+"suite.s2.reg_type" = "l2"
+"suite.s2.reg_weight" = 0.01
+[[suite.blocks.variants]]
+name = "mlp_adamw_1e-06"
+[suite.blocks.variants.set]
+"train.w_pde" = 0.0
+"suite.s2.reg_type" = "adamw"
+"suite.s2.reg_weight" = 1e-06
+[[suite.blocks.variants]]
+name = "mlp_adamw_1e-05"
+[suite.blocks.variants.set]
+"train.w_pde" = 0.0
+"suite.s2.reg_type" = "adamw"
+"suite.s2.reg_weight" = 1e-05
+[[suite.blocks.variants]]
+name = "mlp_adamw_1e-04"
+[suite.blocks.variants.set]
+"train.w_pde" = 0.0
+"suite.s2.reg_type" = "adamw"
+"suite.s2.reg_weight" = 0.0001
+[[suite.blocks.variants]]
+name = "mlp_adamw_1e-03"
+[suite.blocks.variants.set]
+"train.w_pde" = 0.0
+"suite.s2.reg_type" = "adamw"
+"suite.s2.reg_weight" = 0.001
+[[suite.blocks.variants]]
+name = "mlp_adamw_1e-02"
+[suite.blocks.variants.set]
+"train.w_pde" = 0.0
+"suite.s2.reg_type" = "adamw"
+"suite.s2.reg_weight" = 0.01
+[[suite.blocks.variants]]
+name = "pinn_none"
+[suite.blocks.variants.set]
+"train.w_pde" = 1.0
+"suite.s2.reg_type" = "none"
+"suite.s2.reg_weight" = 0.0
+[[suite.blocks.variants]]
+name = "pinn_l2_1e-06"
+[suite.blocks.variants.set]
+"train.w_pde" = 1.0
+"suite.s2.reg_type" = "l2"
+"suite.s2.reg_weight" = 1e-06
+[[suite.blocks.variants]]
+name = "pinn_l2_1e-05"
+[suite.blocks.variants.set]
+"train.w_pde" = 1.0
+"suite.s2.reg_type" = "l2"
+"suite.s2.reg_weight" = 1e-05
+[[suite.blocks.variants]]
+name = "pinn_l2_1e-04"
+[suite.blocks.variants.set]
+"train.w_pde" = 1.0
+"suite.s2.reg_type" = "l2"
+"suite.s2.reg_weight" = 0.0001
+[[suite.blocks.variants]]
+name = "pinn_l2_1e-03"
+[suite.blocks.variants.set]
+"train.w_pde" = 1.0
+"suite.s2.reg_type" = "l2"
+"suite.s2.reg_weight" = 0.001
+[[suite.blocks.variants]]
+name = "pinn_l2_1e-02"
+[suite.blocks.variants.set]
+"train.w_pde" = 1.0
+"suite.s2.reg_type" = "l2"
+"suite.s2.reg_weight" = 0.01
+[[suite.blocks.variants]]
+name = "pinn_adamw_1e-06"
+[suite.blocks.variants.set]
+"train.w_pde" = 1.0
+"suite.s2.reg_type" = "adamw"
+"suite.s2.reg_weight" = 1e-06
+[[suite.blocks.variants]]
+name = "pinn_adamw_1e-05"
+[suite.blocks.variants.set]
+"train.w_pde" = 1.0
+"suite.s2.reg_type" = "adamw"
+"suite.s2.reg_weight" = 1e-05
+[[suite.blocks.variants]]
+name = "pinn_adamw_1e-04"
+[suite.blocks.variants.set]
+"train.w_pde" = 1.0
+"suite.s2.reg_type" = "adamw"
+"suite.s2.reg_weight" = 0.0001
+[[suite.blocks.variants]]
+name = "pinn_adamw_1e-03"
+[suite.blocks.variants.set]
+"train.w_pde" = 1.0
+"suite.s2.reg_type" = "adamw"
+"suite.s2.reg_weight" = 0.001
+[[suite.blocks.variants]]
+name = "pinn_adamw_1e-02"
+[suite.blocks.variants.set]
+"train.w_pde" = 1.0
+"suite.s2.reg_type" = "adamw"
+"suite.s2.reg_weight" = 0.01

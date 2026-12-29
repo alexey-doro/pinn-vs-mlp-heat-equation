@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-21T02:34:32",
+ "command": "run.py --config configs/suites/E2s.toml --desc E2s",
+ "description": "E2s",
+ "config_file": "configs/suites/E2s.toml",
+ "set_overrides": [],
+ "diff_from_default": {
+  "description": "E2s",
+  "data.sigma_list": [
+   0.05
+  ],
+  "data.obs_layout": "sensors",
+  "data.sensor_grid_list": [
+   [
+    4,
+    5
+   ],
+   [
+    5,
+    10
+   ]
+  ],
+  "suite.name": "E2s",
+  "sweep.mode": "grid",
+  "sweep.axes.train.w_pde": [
+   0.0,
+   1.0
+  ]
+ },
+ "n_cases": 12,
+ "versions": {
+  "python": "3.11.9",
+  "torch": "2.16.0",
+  "numpy": "2.4.6",
+  "pandas": "3.1.2",
+  "platform": "macOS-27.3-arm64-arm-64bit"
+ },
+ "n_done": 12,
+ "finished": "2026-12-21T02:41:05",
+ "elapsed_s": 1.0546503340010531
+}

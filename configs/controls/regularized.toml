@@ -1,0 +1,18 @@
+
+# Control run_015, the "original L2 control": MLP with coupled Adam weight decay 1e-4 (alpha = 5e-5 in L + alpha*||theta||^2).
+# A single value without selection. It is not the strengthened L2 baseline of the extension stage (alpha = 1e-3).
+[suite]
+name = "regularized"
+[train]
+w_pde = 0.0
+weight_decay = 0.0001
+[[suite.blocks]]
+name = "wd_R1"
+[suite.blocks.set]
+"data.n_obs_list" = [20]
+"data.sigma_list" = [0.05]
+[[suite.blocks]]
+name = "wd_R2"
+[suite.blocks.set]
+"data.n_obs_list" = [200]
+"data.sigma_list" = [0.0]

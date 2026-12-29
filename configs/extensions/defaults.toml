@@ -1,0 +1,38 @@
+# Extension-stage parameters. Merged on top of configs/default.toml.
+# With these values a series-2 training is bit-for-bit a series-1 training.
+
+[suite.s2]
+ansatz = "none"            # "none" | "hard_ic_bc" | "hard_ic" | "hard_bc"
+
+reg_type = "none"          # "none" | "l2" (penalty reg_weight * sum(theta^2) in the loss) | "adamw" (decoupled decay)
+reg_weight = 0.0
+
+n_val = 0                  # noisy validation points PV; 0 = no validation, no early stopping
+val_every = 100
+patience = 20              # validation checks without improvement; training itself always runs to train.steps
+
+checkpoints = []           # steps (continuation: gradient evaluations) at which weights are stored and evaluated
+diag_steps = []            # steps at which gradient diagnostics are recorded
+
+colloc_strategy = "fixed"  # "fixed" | "every_k" (new collocation points every colloc_every steps)
+colloc_every = 100
+colloc_nested = false      # nested collocation sets for different data.n_colloc
+colloc_base = 1000         # size of the series-1 set from which nested sets are built
+
+parent_run = ""            # continuation: run folder holding the parent models, e.g. "run_005"
+continue_opt = ""          # "" (train from scratch) | "lbfgs" | "adam"
+closure_budget = 2000      # continuation: closure calls (L-BFGS) or gradient evaluations (Adam control)
+continue_dtype = "float64"
+continue_lr = 1e-5         # Adam control: final learning rate of series 1
+lbfgs_lr = 1.0
+lbfgs_max_iter = 20        # per outer call
+lbfgs_history = 50
+lbfgs_tolerance_grad = 0.0     # zero: stop only on the budget or on a failed line search
+lbfgs_tolerance_change = 0.0
+lbfgs_loss_scale = 1.0      # L-BFGS sees scale * loss (same minimiser); torch drops pairs with y.s <= 1e-10
+
+learn_nu = false           # nu = softplus(eta) + nu_eps is trained with the network (I16)
+nu_init = 0.05
+nu_eps = 1e-6
+
+n_test_new = 10000         # independent test set PT

@@ -1,0 +1,17 @@
+
+# Control run_018: MLP against PINN with the same wall-clock budget (R1, constant learning rate).
+# The number of steps depends on hardware and load; run one worker (--workers 1).
+[suite]
+name = "equal_time"
+[data]
+n_obs_list = [20]
+sigma_list = [0.05]
+[train]
+steps = 200000
+time_budget_s = 10.0
+lr_schedule = "const"
+lr = 0.001
+[sweep]
+mode = "grid"
+[sweep.axes]
+"train.w_pde" = [0.0, 1.0]

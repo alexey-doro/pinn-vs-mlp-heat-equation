@@ -1,0 +1,136 @@
+# I2: hard constraints, seeds 42-44: 14 x 3 = 42 trainings. Soft counterparts are series-1 models.
+# Hard IC knows u0 on the whole domain, not only at the 50 IC points.
+[suite]
+name = "I2"
+
+[data]
+seeds = [42, 43, 44]
+
+[train]
+log_grad_norms = true
+
+[suite.s2]
+diag_steps = [0, 10, 100, 500, 1000, 2500, 5000, 10000, 20000]
+
+[[suite.blocks]]
+name = "I2_R1"
+[suite.blocks.set]
+"data.n_obs_list" = [20]
+"data.sigma_list" = [0.05]
+"problem.ic" = "A"
+[[suite.blocks.variants]]
+name = "hard_mlp"
+[suite.blocks.variants.set]
+"train.w_pde" = 0.0
+"suite.s2.ansatz" = "hard_ic_bc"
+"train.w_ic" = 0.0
+"train.w_bc" = 0.0
+[[suite.blocks.variants]]
+name = "hard_pinn_l1"
+[suite.blocks.variants.set]
+"train.w_pde" = 1.0
+"suite.s2.ansatz" = "hard_ic_bc"
+"train.w_ic" = 0.0
+"train.w_bc" = 0.0
+[[suite.blocks.variants]]
+name = "hard_pinn_l100"
+[suite.blocks.variants.set]
+"train.w_pde" = 100.0
+"suite.s2.ansatz" = "hard_ic_bc"
+"train.w_ic" = 0.0
+"train.w_bc" = 0.0
+[[suite.blocks.variants]]
+name = "hard_pinn_l1000"
+[suite.blocks.variants.set]
+"train.w_pde" = 1000.0
+"suite.s2.ansatz" = "hard_ic_bc"
+"train.w_ic" = 0.0
+"train.w_bc" = 0.0
+[[suite.blocks.variants]]
+name = "hard_ic_only"
+[suite.blocks.variants.set]
+"train.w_pde" = 1.0
+"suite.s2.ansatz" = "hard_ic"
+"train.w_ic" = 0.0
+[[suite.blocks.variants]]
+name = "hard_bc_only"
+[suite.blocks.variants.set]
+"train.w_pde" = 1.0
+"suite.s2.ansatz" = "hard_bc"
+"train.w_bc" = 0.0
+
+[[suite.blocks]]
+name = "I2_R2"
+[suite.blocks.set]
+"data.n_obs_list" = [200]
+"data.sigma_list" = [0.0]
+"problem.ic" = "A"
+[[suite.blocks.variants]]
+name = "hard_mlp"
+[suite.blocks.variants.set]
+"train.w_pde" = 0.0
+"suite.s2.ansatz" = "hard_ic_bc"
+"train.w_ic" = 0.0
+"train.w_bc" = 0.0
+[[suite.blocks.variants]]
+name = "hard_pinn_l1"
+[suite.blocks.variants.set]
+"train.w_pde" = 1.0
+"suite.s2.ansatz" = "hard_ic_bc"
+"train.w_ic" = 0.0
+"train.w_bc" = 0.0
+[[suite.blocks.variants]]
+name = "hard_pinn_l100"
+[suite.blocks.variants.set]
+"train.w_pde" = 100.0
+"suite.s2.ansatz" = "hard_ic_bc"
+"train.w_ic" = 0.0
+"train.w_bc" = 0.0
+[[suite.blocks.variants]]
+name = "hard_pinn_l1000"
+[suite.blocks.variants.set]
+"train.w_pde" = 1000.0
+"suite.s2.ansatz" = "hard_ic_bc"
+"train.w_ic" = 0.0
+"train.w_bc" = 0.0
+[[suite.blocks.variants]]
+name = "hard_ic_only"
+[suite.blocks.variants.set]
+"train.w_pde" = 1.0
+"suite.s2.ansatz" = "hard_ic"
+"train.w_ic" = 0.0
+[[suite.blocks.variants]]
+name = "hard_bc_only"
+[suite.blocks.variants.set]
+"train.w_pde" = 1.0
+"suite.s2.ansatz" = "hard_bc"
+"train.w_bc" = 0.0
+
+[[suite.blocks]]
+name = "I2_A_nodata"
+[suite.blocks.set]
+"data.n_obs_list" = [20]
+"data.sigma_list" = [0.05]
+"problem.ic" = "A"
+[[suite.blocks.variants]]
+name = "hard_physics_only"
+[suite.blocks.variants.set]
+"train.w_pde" = 1.0
+"suite.s2.ansatz" = "hard_ic_bc"
+"train.w_ic" = 0.0
+"train.w_bc" = 0.0
+"train.w_data" = 0.0
+
+[[suite.blocks]]
+name = "I2_B"
+[suite.blocks.set]
+"data.n_obs_list" = [20]
+"data.sigma_list" = [0.0]
+"problem.ic" = "B"
+[[suite.blocks.variants]]
+name = "hard_pinn_l1"
+[suite.blocks.variants.set]
+"train.w_pde" = 1.0
+"suite.s2.ansatz" = "hard_ic_bc"
+"train.w_ic" = 0.0
+"train.w_bc" = 0.0

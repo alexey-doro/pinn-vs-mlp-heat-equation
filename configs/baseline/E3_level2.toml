@@ -1,0 +1,26 @@
+# E3 level 2: E3b (R2 lambda scan, 18) + data_pde_no_conditions in R2 (3) = 21 trainings
+[suite]
+name = "E3_level2"
+[train]
+log_grad_norms = true
+[[suite.blocks]]
+name = "E3b_R2"
+[suite.blocks.set]
+"data.n_obs_list" = [200]
+"data.sigma_list" = [0.0]
+[suite.blocks.sweep]
+mode = "grid"
+[suite.blocks.sweep.axes]
+"train.w_pde" = "@suite.lambda_list"
+
+[[suite.blocks]]
+name = "E3c_R2"
+[suite.blocks.set]
+"data.n_obs_list" = [200]
+"data.sigma_list" = [0.0]
+[[suite.blocks.variants]]
+name = "data_pde_no_conditions"
+[suite.blocks.variants.set]
+"train.w_ic" = 0.0
+"train.w_bc" = 0.0
+"train.w_pde" = 1.0

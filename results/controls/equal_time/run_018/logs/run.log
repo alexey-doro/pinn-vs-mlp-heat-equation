@@ -1,0 +1,6 @@
+2026-12-28T11:05:29 [1/6] equal_time__mlp__w_pde=0.0__seed42__n020__sig0.05: done wall=10.6s rmse=1.286e-01
+2026-12-28T11:05:39 [2/6] equal_time__mlp__w_pde=0.0__seed43__n020__sig0.05: done wall=10.1s rmse=1.440e-01
+2026-12-28T11:05:49 [3/6] equal_time__mlp__w_pde=0.0__seed44__n020__sig0.05: done wall=10.1s rmse=1.016e-01
+2026-12-28T11:05:59 [4/6] equal_time__pinn__w_pde=1.0__seed42__n020__sig0.05: done wall=10.0s rmse=4.645e-03
+2026-12-28T11:06:09 [5/6] equal_time__pinn__w_pde=1.0__seed43__n020__sig0.05: done wall=10.0s rmse=5.952e-03
+2026-12-28T11:06:19 [6/6] equal_time__pinn__w_pde=1.0__seed44__n020__sig0.05: done wall=10.0s rmse=9.761e-03

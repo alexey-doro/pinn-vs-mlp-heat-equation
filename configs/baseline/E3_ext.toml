@@ -1,0 +1,24 @@
+# E3 lambda extension: lambda in {1000, 10000} in R1 (N=20, sigma=0.05) and R2 (N=200, sigma=0): 12 trainings.
+[suite]
+name = "E3_ext"
+[train]
+log_grad_norms = true
+[[suite.blocks]]
+name = "E3a_R1_ext"
+[suite.blocks.set]
+"data.n_obs_list" = [20]
+"data.sigma_list" = [0.05]
+[suite.blocks.sweep]
+mode = "grid"
+[suite.blocks.sweep.axes]
+"train.w_pde" = [1000.0, 10000.0]
+
+[[suite.blocks]]
+name = "E3b_R2_ext"
+[suite.blocks.set]
+"data.n_obs_list" = [200]
+"data.sigma_list" = [0.0]
+[suite.blocks.sweep]
+mode = "grid"
+[suite.blocks.sweep.axes]
+"train.w_pde" = [1000.0, 10000.0]

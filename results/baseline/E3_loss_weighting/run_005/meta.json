@@ -1,0 +1,92 @@
+{
+ "date": "2026-12-21T02:12:27",
+ "command": "run.py --config configs/suites/E3_level1.toml --desc E3_level1",
+ "description": "E3_level1",
+ "config_file": "configs/suites/E3_level1.toml",
+ "set_overrides": [],
+ "diff_from_default": {
+  "description": "E3_level1",
+  "train.log_grad_norms": true,
+  "suite.name": "E3_level1",
+  "suite.blocks": [
+   {
+    "name": "E3a_R1",
+    "set": {
+     "data.n_obs_list": [
+      20
+     ],
+     "data.sigma_list": [
+      0.05
+     ]
+    },
+    "sweep": {
+     "mode": "grid",
+     "axes": {
+      "train.w_pde": "@suite.lambda_list"
+     }
+    }
+   },
+   {
+    "name": "E3c_nodata",
+    "set": {
+     "data.n_obs_list": [
+      20
+     ],
+     "data.sigma_list": [
+      0.05
+     ]
+    },
+    "variants": [
+     {
+      "name": "physics_only",
+      "set": {
+       "train.w_data": 0.0,
+       "train.w_pde": 1.0
+      }
+     },
+     {
+      "name": "pde_only",
+      "set": {
+       "train.w_data": 0.0,
+       "train.w_ic": 0.0,
+       "train.w_bc": 0.0,
+       "train.w_pde": 1.0
+      }
+     }
+    ]
+   },
+   {
+    "name": "E3c_R1",
+    "set": {
+     "data.n_obs_list": [
+      20
+     ],
+     "data.sigma_list": [
+      0.05
+     ]
+    },
+    "variants": [
+     {
+      "name": "data_pde_no_conditions",
+      "set": {
+       "train.w_ic": 0.0,
+       "train.w_bc": 0.0,
+       "train.w_pde": 1.0
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "n_cases": 27,
+ "versions": {
+  "python": "3.11.9",
+  "torch": "2.16.0",
+  "numpy": "2.4.6",
+  "pandas": "3.1.2",
+  "platform": "macOS-27.3-arm64-arm-64bit"
+ },
+ "n_done": 27,
+ "finished": "2026-12-21T02:16:40",
+ "elapsed_s": 253.13375224999982
+}

@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this project in your work, please cite the final research report."
+title: "Can Neural Networks Learn Physical Laws? A mathematical and experimental study of physics-informed neural networks for the one-dimensional heat equation"
+type: software
+authors:
+  - family-names: Svetlitskiy
+    given-names: Lev
+  - family-names: Dorovskiy
+    given-names: Alexey
+  - family-names: Zverev
+    given-names: Maxim
+license: MIT
+repository-code: "https://github.com/alexey-doro/pinn-vs-mlp-heat-equation"
+preferred-citation:
+  type: report
+  title: "Can Neural Networks Learn Physical Laws? A mathematical and experimental study of physics-informed neural networks for the one-dimensional heat equation"
+  authors:
+    - family-names: Svetlitskiy
+      given-names: Lev
+    - family-names: Dorovskiy
+      given-names: Alexey
+    - family-names: Zverev
+      given-names: Maxim
+  year: 2026
+  month: 12
+  notes: "Final team project for AI Through the Lens of Mathematics, dated 29 December 2026."
+  repository-code: "https://github.com/alexey-doro/pinn-vs-mlp-heat-equation"

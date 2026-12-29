@@ -1,0 +1,240 @@
+{
+ "date": "2026-12-28T17:56:06",
+ "command": "stage2/run2.py --config stage2/configs/suites/I2.toml --desc I2 hard constraints",
+ "description": "I2 hard constraints",
+ "config_file": "stage2/configs/suites/I2.toml",
+ "set_overrides": [],
+ "diff_from_default": {
+  "description": "I2 hard constraints",
+  "train.log_grad_norms": true,
+  "suite.s2.ansatz": "none",
+  "suite.s2.reg_type": "none",
+  "suite.s2.reg_weight": 0.0,
+  "suite.s2.n_val": 0,
+  "suite.s2.val_every": 100,
+  "suite.s2.patience": 20,
+  "suite.s2.checkpoints": [],
+  "suite.s2.diag_steps": [
+   0,
+   10,
+   100,
+   500,
+   1000,
+   2500,
+   5000,
+   10000,
+   20000
+  ],
+  "suite.s2.colloc_strategy": "fixed",
+  "suite.s2.colloc_every": 100,
+  "suite.s2.colloc_nested": false,
+  "suite.s2.colloc_base": 1000,
+  "suite.s2.parent_run": "",
+  "suite.s2.continue_opt": "",
+  "suite.s2.closure_budget": 2000,
+  "suite.s2.continue_dtype": "float64",
+  "suite.s2.continue_lr": 1e-05,
+  "suite.s2.lbfgs_lr": 1.0,
+  "suite.s2.lbfgs_max_iter": 20,
+  "suite.s2.lbfgs_history": 50,
+  "suite.s2.lbfgs_tolerance_grad": 0.0,
+  "suite.s2.lbfgs_tolerance_change": 0.0,
+  "suite.s2.learn_nu": false,
+  "suite.s2.nu_init": 0.05,
+  "suite.s2.nu_eps": 1e-06,
+  "suite.s2.n_test_new": 10000,
+  "suite.name": "I2",
+  "suite.blocks": [
+   {
+    "name": "I2_R1",
+    "set": {
+     "data.n_obs_list": [
+      20
+     ],
+     "data.sigma_list": [
+      0.05
+     ],
+     "problem.ic": "A"
+    },
+    "variants": [
+     {
+      "name": "hard_mlp",
+      "set": {
+       "train.w_pde": 0.0,
+       "suite.s2.ansatz": "hard_ic_bc",
+       "train.w_ic": 0.0,
+       "train.w_bc": 0.0
+      }
+     },
+     {
+      "name": "hard_pinn_l1",
+      "set": {
+       "train.w_pde": 1.0,
+       "suite.s2.ansatz": "hard_ic_bc",
+       "train.w_ic": 0.0,
+       "train.w_bc": 0.0
+      }
+     },
+     {
+      "name": "hard_pinn_l100",
+      "set": {
+       "train.w_pde": 100.0,
+       "suite.s2.ansatz": "hard_ic_bc",
+       "train.w_ic": 0.0,
+       "train.w_bc": 0.0
+      }
+     },
+     {
+      "name": "hard_pinn_l1000",
+      "set": {
+       "train.w_pde": 1000.0,
+       "suite.s2.ansatz": "hard_ic_bc",
+       "train.w_ic": 0.0,
+       "train.w_bc": 0.0
+      }
+     },
+     {
+      "name": "hard_ic_only",
+      "set": {
+       "train.w_pde": 1.0,
+       "suite.s2.ansatz": "hard_ic",
+       "train.w_ic": 0.0
+      }
+     },
+     {
+      "name": "hard_bc_only",
+      "set": {
+       "train.w_pde": 1.0,
+       "suite.s2.ansatz": "hard_bc",
+       "train.w_bc": 0.0
+      }
+     }
+    ]
+   },
+   {
+    "name": "I2_R2",
+    "set": {
+     "data.n_obs_list": [
+      200
+     ],
+     "data.sigma_list": [
+      0.0
+     ],
+     "problem.ic": "A"
+    },
+    "variants": [
+     {
+      "name": "hard_mlp",
+      "set": {
+       "train.w_pde": 0.0,
+       "suite.s2.ansatz": "hard_ic_bc",
+       "train.w_ic": 0.0,
+       "train.w_bc": 0.0
+      }
+     },
+     {
+      "name": "hard_pinn_l1",
+      "set": {
+       "train.w_pde": 1.0,
+       "suite.s2.ansatz": "hard_ic_bc",
+       "train.w_ic": 0.0,
+       "train.w_bc": 0.0
+      }
+     },
+     {
+      "name": "hard_pinn_l100",
+      "set": {
+       "train.w_pde": 100.0,
+       "suite.s2.ansatz": "hard_ic_bc",
+       "train.w_ic": 0.0,
+       "train.w_bc": 0.0
+      }
+     },
+     {
+      "name": "hard_pinn_l1000",
+      "set": {
+       "train.w_pde": 1000.0,
+       "suite.s2.ansatz": "hard_ic_bc",
+       "train.w_ic": 0.0,
+       "train.w_bc": 0.0
+      }
+     },
+     {
+      "name": "hard_ic_only",
+      "set": {
+       "train.w_pde": 1.0,
+       "suite.s2.ansatz": "hard_ic",
+       "train.w_ic": 0.0
+      }
+     },
+     {
+      "name": "hard_bc_only",
+      "set": {
+       "train.w_pde": 1.0,
+       "suite.s2.ansatz": "hard_bc",
+       "train.w_bc": 0.0
+      }
+     }
+    ]
+   },
+   {
+    "name": "I2_A_nodata",
+    "set": {
+     "data.n_obs_list": [
+      20
+     ],
+     "data.sigma_list": [
+      0.05
+     ],
+     "problem.ic": "A"
+    },
+    "variants": [
+     {
+      "name": "hard_physics_only",
+      "set": {
+       "train.w_pde": 1.0,
+       "suite.s2.ansatz": "hard_ic_bc",
+       "train.w_ic": 0.0,
+       "train.w_bc": 0.0,
+       "train.w_data": 0.0
+      }
+     }
+    ]
+   },
+   {
+    "name": "I2_B",
+    "set": {
+     "data.n_obs_list": [
+      20
+     ],
+     "data.sigma_list": [
+      0.0
+     ],
+     "problem.ic": "B"
+    },
+    "variants": [
+     {
+      "name": "hard_pinn_l1",
+      "set": {
+       "train.w_pde": 1.0,
+       "suite.s2.ansatz": "hard_ic_bc",
+       "train.w_ic": 0.0,
+       "train.w_bc": 0.0
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "n_cases": 42,
+ "versions": {
+  "python": "3.11.9",
+  "torch": "2.16.0",
+  "numpy": "2.4.6",
+  "pandas": "3.1.2",
+  "platform": "macOS-27.3-arm64-arm-64bit"
+ },
+ "n_done": 42,
+ "finished": "2026-12-28T18:03:56",
+ "elapsed_s": 469.78603166600806
+}

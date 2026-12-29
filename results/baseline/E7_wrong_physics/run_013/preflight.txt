@@ -1,0 +1,125 @@
+### case E7_R1__pinn__w_pde=0.1_nu_pde=0.03__seed42__n020__sig0.05
+PREFLIGHT
+seed = 42
+profile = A  (K = 1 modes, 1 nonzero, ||S_K(.,0) - u0||_L2 = 0.00e+00, tol 1e-10)
+u0(0) = u0(L) = 0: OK;  time windows inside [0, T = 1.0]: OK
+tau_max = nu T / L^2 = 0.05
+obs_layout = 'random' (n_obs = 20, nested subsample of a pool of 200; sensor_grid_list unused)
+obs_t_range = [0.0, 1.0], colloc_t_range = [0.0, 1.0], bc_t_range = [0.0, 1.0]
+densities: observations 20.0, collocation 1000.0 points per unit area; IC 50.0 per unit length
+
+set  name                          size  x range            t range            labels
+P1   observations (train)            20  [0.06321, 0.8959]  [0.09304, 0.9741]  y = u* + noise, sigma = 0.05
+P2   initial condition (train)       50  [0, 1]             [0, 0]             exact u0
+P3   boundary (train)               100  [0, 1]             [0, 1]             0
+P4   collocation (train, PINN)     1000  [0.0005733, 0.9998] [0.0006045, 0.9983] none
+P5   test grid                    10000  [0, 1]             [0, 1]             exact u*
+P6   residual points (metric)     10000  [0.0001637, 1]     [3.154e-05, 1]     none
+P7   validation                    1000  [0.001289, 0.9975] [4.886e-05, 0.9999] exact u* (logging only)
+P8a  dense IC (metric)              200  [0, 1]             [0, 0]             exact u0
+P8b  dense BC (metric)              400  [0, 1]             [0, 1]             0
+
+### case E7_R1__pinn__w_pde=0.1_nu_pde=0.03__seed43__n020__sig0.05
+PREFLIGHT
+seed = 43
+profile = A  (K = 1 modes, 1 nonzero, ||S_K(.,0) - u0||_L2 = 0.00e+00, tol 1e-10)
+u0(0) = u0(L) = 0: OK;  time windows inside [0, T = 1.0]: OK
+tau_max = nu T / L^2 = 0.05
+obs_layout = 'random' (n_obs = 20, nested subsample of a pool of 200; sensor_grid_list unused)
+obs_t_range = [0.0, 1.0], colloc_t_range = [0.0, 1.0], bc_t_range = [0.0, 1.0]
+densities: observations 20.0, collocation 1000.0 points per unit area; IC 50.0 per unit length
+
+set  name                          size  x range            t range            labels
+P1   observations (train)            20  [0.09307, 0.9634]  [0.06401, 0.9747]  y = u* + noise, sigma = 0.05
+P2   initial condition (train)       50  [0, 1]             [0, 0]             exact u0
+P3   boundary (train)               100  [0, 1]             [0, 1]             0
+P4   collocation (train, PINN)     1000  [0.001495, 0.9998] [0.0006782, 0.9999] none
+P5   test grid                    10000  [0, 1]             [0, 1]             exact u*
+P6   residual points (metric)     10000  [6.567e-05, 0.9999] [4.163e-05, 0.9999] none
+P7   validation                    1000  [0.0003084, 0.9982] [0.001388, 0.999]  exact u* (logging only)
+P8a  dense IC (metric)              200  [0, 1]             [0, 0]             exact u0
+P8b  dense BC (metric)              400  [0, 1]             [0, 1]             0
+
+### case E7_R1__pinn__w_pde=0.1_nu_pde=0.03__seed44__n020__sig0.05
+PREFLIGHT
+seed = 44
+profile = A  (K = 1 modes, 1 nonzero, ||S_K(.,0) - u0||_L2 = 0.00e+00, tol 1e-10)
+u0(0) = u0(L) = 0: OK;  time windows inside [0, T = 1.0]: OK
+tau_max = nu T / L^2 = 0.05
+obs_layout = 'random' (n_obs = 20, nested subsample of a pool of 200; sensor_grid_list unused)
+obs_t_range = [0.0, 1.0], colloc_t_range = [0.0, 1.0], bc_t_range = [0.0, 1.0]
+densities: observations 20.0, collocation 1000.0 points per unit area; IC 50.0 per unit length
+
+set  name                          size  x range            t range            labels
+P1   observations (train)            20  [0.01118, 0.9684]  [0.08196, 0.9703]  y = u* + noise, sigma = 0.05
+P2   initial condition (train)       50  [0, 1]             [0, 0]             exact u0
+P3   boundary (train)               100  [0, 1]             [0, 1]             0
+P4   collocation (train, PINN)     1000  [0.001621, 0.999]  [0.001419, 0.9998] none
+P5   test grid                    10000  [0, 1]             [0, 1]             exact u*
+P6   residual points (metric)     10000  [1.188e-05, 1]     [1.975e-05, 0.9998] none
+P7   validation                    1000  [1.916e-05, 0.9991] [5.821e-05, 0.9994] exact u* (logging only)
+P8a  dense IC (metric)              200  [0, 1]             [0, 0]             exact u0
+P8b  dense BC (metric)              400  [0, 1]             [0, 1]             0
+
+### case E7_R2__pinn__w_pde=0.1_nu_pde=0.03__seed42__n200__sig0.0
+PREFLIGHT
+seed = 42
+profile = A  (K = 1 modes, 1 nonzero, ||S_K(.,0) - u0||_L2 = 0.00e+00, tol 1e-10)
+u0(0) = u0(L) = 0: OK;  time windows inside [0, T = 1.0]: OK
+tau_max = nu T / L^2 = 0.05
+obs_layout = 'random' (n_obs = 200, nested subsample of a pool of 200; sensor_grid_list unused)
+obs_t_range = [0.0, 1.0], colloc_t_range = [0.0, 1.0], bc_t_range = [0.0, 1.0]
+densities: observations 200.0, collocation 1000.0 points per unit area; IC 50.0 per unit length
+
+set  name                          size  x range            t range            labels
+P1   observations (train)           200  [0.001738, 0.9975] [0.00829, 0.9956]  y = u* + noise, sigma = 0.0
+P2   initial condition (train)       50  [0, 1]             [0, 0]             exact u0
+P3   boundary (train)               100  [0, 1]             [0, 1]             0
+P4   collocation (train, PINN)     1000  [0.0005733, 0.9998] [0.0006045, 0.9983] none
+P5   test grid                    10000  [0, 1]             [0, 1]             exact u*
+P6   residual points (metric)     10000  [0.0001637, 1]     [3.154e-05, 1]     none
+P7   validation                    1000  [0.001289, 0.9975] [4.886e-05, 0.9999] exact u* (logging only)
+P8a  dense IC (metric)              200  [0, 1]             [0, 0]             exact u0
+P8b  dense BC (metric)              400  [0, 1]             [0, 1]             0
+
+### case E7_R2__pinn__w_pde=0.1_nu_pde=0.03__seed43__n200__sig0.0
+PREFLIGHT
+seed = 43
+profile = A  (K = 1 modes, 1 nonzero, ||S_K(.,0) - u0||_L2 = 0.00e+00, tol 1e-10)
+u0(0) = u0(L) = 0: OK;  time windows inside [0, T = 1.0]: OK
+tau_max = nu T / L^2 = 0.05
+obs_layout = 'random' (n_obs = 200, nested subsample of a pool of 200; sensor_grid_list unused)
+obs_t_range = [0.0, 1.0], colloc_t_range = [0.0, 1.0], bc_t_range = [0.0, 1.0]
+densities: observations 200.0, collocation 1000.0 points per unit area; IC 50.0 per unit length
+
+set  name                          size  x range            t range            labels
+P1   observations (train)           200  [0.01033, 0.9874]  [0.000523, 0.9986] y = u* + noise, sigma = 0.0
+P2   initial condition (train)       50  [0, 1]             [0, 0]             exact u0
+P3   boundary (train)               100  [0, 1]             [0, 1]             0
+P4   collocation (train, PINN)     1000  [0.001495, 0.9998] [0.0006782, 0.9999] none
+P5   test grid                    10000  [0, 1]             [0, 1]             exact u*
+P6   residual points (metric)     10000  [6.567e-05, 0.9999] [4.163e-05, 0.9999] none
+P7   validation                    1000  [0.0003084, 0.9982] [0.001388, 0.999]  exact u* (logging only)
+P8a  dense IC (metric)              200  [0, 1]             [0, 0]             exact u0
+P8b  dense BC (metric)              400  [0, 1]             [0, 1]             0
+
+### case E7_R2__pinn__w_pde=0.1_nu_pde=0.03__seed44__n200__sig0.0
+PREFLIGHT
+seed = 44
+profile = A  (K = 1 modes, 1 nonzero, ||S_K(.,0) - u0||_L2 = 0.00e+00, tol 1e-10)
+u0(0) = u0(L) = 0: OK;  time windows inside [0, T = 1.0]: OK
+tau_max = nu T / L^2 = 0.05
+obs_layout = 'random' (n_obs = 200, nested subsample of a pool of 200; sensor_grid_list unused)
+obs_t_range = [0.0, 1.0], colloc_t_range = [0.0, 1.0], bc_t_range = [0.0, 1.0]
+densities: observations 200.0, collocation 1000.0 points per unit area; IC 50.0 per unit length
+
+set  name                          size  x range            t range            labels
+P1   observations (train)           200  [0.01118, 0.9932]  [0.0007138, 0.9985] y = u* + noise, sigma = 0.0
+P2   initial condition (train)       50  [0, 1]             [0, 0]             exact u0
+P3   boundary (train)               100  [0, 1]             [0, 1]             0
+P4   collocation (train, PINN)     1000  [0.001621, 0.999]  [0.001419, 0.9998] none
+P5   test grid                    10000  [0, 1]             [0, 1]             exact u*
+P6   residual points (metric)     10000  [1.188e-05, 1]     [1.975e-05, 0.9998] none
+P7   validation                    1000  [1.916e-05, 0.9991] [5.821e-05, 0.9994] exact u* (logging only)
+P8a  dense IC (metric)              200  [0, 1]             [0, 0]             exact u0
+P8b  dense BC (metric)              400  [0, 1]             [0, 1]             0

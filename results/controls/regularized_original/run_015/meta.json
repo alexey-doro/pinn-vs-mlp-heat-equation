@@ -1,0 +1,48 @@
+{
+ "date": "2026-12-28T10:58:21",
+ "command": "run.py --config configs/suites/regularized.toml --workers 2",
+ "description": "regularized",
+ "config_file": "configs/suites/regularized.toml",
+ "set_overrides": [],
+ "diff_from_default": {
+  "description": "regularized",
+  "train.weight_decay": 0.0001,
+  "train.w_pde": 0.0,
+  "suite.name": "regularized",
+  "suite.blocks": [
+   {
+    "name": "wd_R1",
+    "set": {
+     "data.n_obs_list": [
+      20
+     ],
+     "data.sigma_list": [
+      0.05
+     ]
+    }
+   },
+   {
+    "name": "wd_R2",
+    "set": {
+     "data.n_obs_list": [
+      200
+     ],
+     "data.sigma_list": [
+      0.0
+     ]
+    }
+   }
+  ]
+ },
+ "n_cases": 6,
+ "versions": {
+  "python": "3.12.16",
+  "torch": "2.16.0",
+  "numpy": "2.5.5",
+  "pandas": "3.1.2",
+  "platform": "macOS-27.0.1-arm64-arm-64bit"
+ },
+ "n_done": 6,
+ "finished": "2026-12-28T10:59:51",
+ "elapsed_s": 90.52459095799713
+}

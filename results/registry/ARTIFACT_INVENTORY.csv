@@ -1,0 +1,38 @@
+item,status,count,location,note
+RESULTS_SUMMARY.md,present,1,RESULTS_SUMMARY.md,
+DECISIONS.md,present,1,DECISIONS.md,
+PREDICTIONS.md,present,1,PREDICTIONS.md,
+STATUS.md,present,1,STATUS.md,
+results/INDEX.csv,present,1,results/INDEX.csv,
+results/gate3_figures/all_series_metrics.csv,present,1,results/gate3_figures/all_series_metrics.csv,
+results/gate3_figures/E3_mechanism_table.csv,present,1,results/gate3_figures/E3_mechanism_table.csv,
+train.py,present,1,train.py,
+models.py,present,1,models.py,
+exact.py,present,1,exact.py,
+profiles.py,present,1,profiles.py,
+data.py,present,1,data.py,
+metrics.py,present,1,metrics.py,
+experiments.py,present,1,experiments.py,
+visualization.py,present,1,visualization.py,
+compare.py,present,1,compare.py,
+run.py,present,1,run.py,
+e6.py,present,1,e6.py,"energy, residual and E6 estimate code"
+e6_summary.csv,present,6,results/run_004/e6/e6_summary.csv,one per E6 run
+e6_traces.npz,present,6,results/run_004/e6/e6_traces.npz,time series on the original grid
+run configurations,present,13,results/run_001/config_resolved.toml,
+case configurations,present,311,results/run_001/cases/pilot__mlp__seed42__n020__sig0.05/config.json,
+final weights,present,311,results/run_001/cases/pilot__mlp__seed42__n020__sig0.05/weights.npz,
+intermediate checkpoints,absent,0,,not saved in series 1
+optimizer state,absent,0,,not saved; a continuation starts a new Adam state
+scheduler state,absent,0,,not saved; recomputable from the config (cosine)
+"training points, clean and noisy observations",present,311,results/run_001/cases/pilot__mlp__seed42__n020__sig0.05/points.npz,"arrays P1-P8: observations, noise, IC, BC, collocation, test, residual, validation"
+validation set P7,present,1,points.npz:P7_*,exact values without noise (oracle); inside points.npz
+test set P5 and residual set P6,present,1,"points.npz:P5_*, P6_*",inside points.npz
+loss logs,present,311,results/run_001/cases/pilot__mlp__seed42__n020__sig0.05/log.csv,every 100 steps
+learning-rate log,absent,0,,not logged; recomputable from the config
+gradient-norm logs,present,66,results/run_001/cases/pilot__mlp__seed42__n020__sig0.05/log.csv,"cases with log_grad_norms = true; norms only, no cosines"
+run logs,present,13,results/run_001/logs/run.log,
+run_013 results (E7),present,1,results/run_013/metrics.csv,
+figures of series 1,present,235,results/,PNG count; PDF next to them
+saved pytest reports,absent,0,,none saved in series 1; rerun in step 0: stage2/logs/pytest_original.log
+saved smoke-test logs,present,1,results/smoke/run_001/logs/run.log,results/smoke

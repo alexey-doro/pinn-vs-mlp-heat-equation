@@ -1,0 +1,20 @@
+# Environment and caches
+.venv/
+__pycache__/
+.pytest_cache/
+.DS_Store
+
+# New runs are written here, never into results/
+outputs/
+
+# Local-only files, not part of the repository
+/CLAUDE.md
+/submission_package/
+/PINN_Project_package.zip
+/stage2/archives/
+
+# Packaging
+*.egg-info/
+
+# Rebuilt from results/points_store/ (python -m heatpinn.pointstore)
+results/**/points.npz

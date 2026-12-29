@@ -1,0 +1,404 @@
+{
+ "id": "I25_R2__data_low__seed42__n200__sig0.0",
+ "block": "I25_R2",
+ "variant": "data_low",
+ "axes": {},
+ "seed": 42,
+ "n_obs": 200,
+ "grid": null,
+ "sigma": 0.0,
+ "cfg": {
+  "description": "I25 loss weights",
+  "problem": {
+   "nu": 0.05,
+   "L": 1.0,
+   "T": 1.0,
+   "ic": "A",
+   "ic_expr": "",
+   "series_tol": 1e-10
+  },
+  "data": {
+   "seeds": [
+    42,
+    43,
+    44
+   ],
+   "n_obs_list": [
+    200
+   ],
+   "sigma_list": [
+    0.0
+   ],
+   "n_ic": 50,
+   "n_bc": 50,
+   "n_colloc": 1000,
+   "n_valid": 1000,
+   "n_resid_points": 10000,
+   "n_dense_ic_bc": 200,
+   "test_grid": [
+    100,
+    100
+   ],
+   "colloc_resample": false,
+   "obs_t_range": [
+    0.0,
+    1.0
+   ],
+   "colloc_t_range": [
+    0.0,
+    1.0
+   ],
+   "bc_t_range": [
+    0.0,
+    1.0
+   ],
+   "time_warp_power_colloc": 1.0,
+   "time_warp_power_test": 1.0,
+   "eval_windows": [
+    [
+     0.0,
+     0.5
+    ],
+    [
+     0.5,
+     1.0
+    ]
+   ],
+   "obs_layout": "random",
+   "sensor_grid_list": [
+    [
+     2,
+     5
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     10
+    ],
+    [
+     10,
+     20
+    ]
+   ],
+   "sensor_x": []
+  },
+  "model": {
+   "hidden_layers": 3,
+   "width": 32,
+   "activation": "tanh",
+   "fourier_features": false,
+   "fourier_n": 3,
+   "init": "xavier"
+  },
+  "train": {
+   "optimizer": "adam",
+   "lr": 0.001,
+   "lr_schedule": "cosine",
+   "lr_final": 1e-05,
+   "steps": 20000,
+   "lbfgs_steps": 0,
+   "dtype": "float32",
+   "w_data": 0.1,
+   "w_ic": 1.0,
+   "w_bc": 1.0,
+   "w_pde": 1.0,
+   "nu_pde": 0.0,
+   "compute_pde": "auto",
+   "log_every": 100,
+   "log_grad_norms": true
+  },
+  "e6": {
+   "nx": 200,
+   "nt": 201,
+   "refine": 2,
+   "mono_rel_tol": 1e-06,
+   "bound_rel_tol": 1e-06
+  },
+  "suite": {
+   "lambda_list": [
+    0.0,
+    0.01,
+    0.1,
+    1.0,
+    10.0,
+    100.0
+   ],
+   "r1": {
+    "n_obs": 20,
+    "sigma": 0.05
+   },
+   "r2": {
+    "n_obs": 200,
+    "sigma": 0.0
+   },
+   "s2": {
+    "ansatz": "none",
+    "reg_type": "none",
+    "reg_weight": 0.0,
+    "n_val": 0,
+    "val_every": 100,
+    "patience": 20,
+    "checkpoints": [],
+    "diag_steps": [
+     0,
+     10,
+     100,
+     500,
+     1000,
+     2500,
+     5000,
+     10000,
+     20000
+    ],
+    "colloc_strategy": "fixed",
+    "colloc_every": 100,
+    "colloc_nested": false,
+    "colloc_base": 1000,
+    "parent_run": "",
+    "continue_opt": "",
+    "closure_budget": 2000,
+    "continue_dtype": "float64",
+    "continue_lr": 1e-05,
+    "lbfgs_lr": 1.0,
+    "lbfgs_max_iter": 20,
+    "lbfgs_history": 50,
+    "lbfgs_tolerance_grad": 0.0,
+    "lbfgs_tolerance_change": 0.0,
+    "learn_nu": false,
+    "nu_init": 0.05,
+    "nu_eps": 1e-06,
+    "n_test_new": 10000
+   },
+   "name": "I25",
+   "blocks": [
+    {
+     "name": "I25_R1",
+     "set": {
+      "data.n_obs_list": [
+       20
+      ],
+      "data.sigma_list": [
+       0.05
+      ]
+     },
+     "variants": [
+      {
+       "name": "data_low",
+       "set": {
+        "train.w_data": 0.1,
+        "train.w_ic": 1.0,
+        "train.w_bc": 1.0,
+        "train.w_pde": 1.0
+       }
+      },
+      {
+       "name": "data_high",
+       "set": {
+        "train.w_data": 10.0,
+        "train.w_ic": 1.0,
+        "train.w_bc": 1.0,
+        "train.w_pde": 1.0
+       }
+      },
+      {
+       "name": "ic_low",
+       "set": {
+        "train.w_data": 1.0,
+        "train.w_ic": 0.1,
+        "train.w_bc": 1.0,
+        "train.w_pde": 1.0
+       }
+      },
+      {
+       "name": "ic_high",
+       "set": {
+        "train.w_data": 1.0,
+        "train.w_ic": 10.0,
+        "train.w_bc": 1.0,
+        "train.w_pde": 1.0
+       }
+      },
+      {
+       "name": "bc_low",
+       "set": {
+        "train.w_data": 1.0,
+        "train.w_ic": 1.0,
+        "train.w_bc": 0.1,
+        "train.w_pde": 1.0
+       }
+      },
+      {
+       "name": "bc_high",
+       "set": {
+        "train.w_data": 1.0,
+        "train.w_ic": 1.0,
+        "train.w_bc": 10.0,
+        "train.w_pde": 1.0
+       }
+      },
+      {
+       "name": "strong_conditions",
+       "set": {
+        "train.w_data": 1.0,
+        "train.w_ic": 10.0,
+        "train.w_bc": 10.0,
+        "train.w_pde": 1.0
+       }
+      },
+      {
+       "name": "compensated_physics",
+       "set": {
+        "train.w_data": 1.0,
+        "train.w_ic": 100.0,
+        "train.w_bc": 100.0,
+        "train.w_pde": 1000.0
+       }
+      },
+      {
+       "name": "scaling_control",
+       "set": {
+        "train.w_data": 0.01,
+        "train.w_ic": 1.0,
+        "train.w_bc": 1.0,
+        "train.w_pde": 10.0
+       }
+      },
+      {
+       "name": "ic_only_compensated",
+       "set": {
+        "train.w_data": 1.0,
+        "train.w_ic": 100.0,
+        "train.w_bc": 1.0,
+        "train.w_pde": 1000.0
+       }
+      },
+      {
+       "name": "bc_only_compensated",
+       "set": {
+        "train.w_data": 1.0,
+        "train.w_ic": 1.0,
+        "train.w_bc": 100.0,
+        "train.w_pde": 1000.0
+       }
+      }
+     ]
+    },
+    {
+     "name": "I25_R2",
+     "set": {
+      "data.n_obs_list": [
+       200
+      ],
+      "data.sigma_list": [
+       0.0
+      ]
+     },
+     "variants": [
+      {
+       "name": "data_low",
+       "set": {
+        "train.w_data": 0.1,
+        "train.w_ic": 1.0,
+        "train.w_bc": 1.0,
+        "train.w_pde": 1.0
+       }
+      },
+      {
+       "name": "data_high",
+       "set": {
+        "train.w_data": 10.0,
+        "train.w_ic": 1.0,
+        "train.w_bc": 1.0,
+        "train.w_pde": 1.0
+       }
+      },
+      {
+       "name": "ic_low",
+       "set": {
+        "train.w_data": 1.0,
+        "train.w_ic": 0.1,
+        "train.w_bc": 1.0,
+        "train.w_pde": 1.0
+       }
+      },
+      {
+       "name": "ic_high",
+       "set": {
+        "train.w_data": 1.0,
+        "train.w_ic": 10.0,
+        "train.w_bc": 1.0,
+        "train.w_pde": 1.0
+       }
+      },
+      {
+       "name": "bc_low",
+       "set": {
+        "train.w_data": 1.0,
+        "train.w_ic": 1.0,
+        "train.w_bc": 0.1,
+        "train.w_pde": 1.0
+       }
+      },
+      {
+       "name": "bc_high",
+       "set": {
+        "train.w_data": 1.0,
+        "train.w_ic": 1.0,
+        "train.w_bc": 10.0,
+        "train.w_pde": 1.0
+       }
+      },
+      {
+       "name": "strong_conditions",
+       "set": {
+        "train.w_data": 1.0,
+        "train.w_ic": 10.0,
+        "train.w_bc": 10.0,
+        "train.w_pde": 1.0
+       }
+      },
+      {
+       "name": "compensated_physics",
+       "set": {
+        "train.w_data": 1.0,
+        "train.w_ic": 100.0,
+        "train.w_bc": 100.0,
+        "train.w_pde": 1000.0
+       }
+      },
+      {
+       "name": "scaling_control",
+       "set": {
+        "train.w_data": 0.01,
+        "train.w_ic": 1.0,
+        "train.w_bc": 1.0,
+        "train.w_pde": 10.0
+       }
+      },
+      {
+       "name": "ic_only_compensated",
+       "set": {
+        "train.w_data": 1.0,
+        "train.w_ic": 100.0,
+        "train.w_bc": 1.0,
+        "train.w_pde": 1000.0
+       }
+      },
+      {
+       "name": "bc_only_compensated",
+       "set": {
+        "train.w_data": 1.0,
+        "train.w_ic": 1.0,
+        "train.w_bc": 100.0,
+        "train.w_pde": 1000.0
+       }
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

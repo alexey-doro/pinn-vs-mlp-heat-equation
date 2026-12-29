@@ -1,0 +1,48 @@
+# Control run_014: wrong diffusivity with a budget of 5000 steps (saved in results/controls/E7_short_budget/).
+# The matched MLP and correct-nu PINN trainings are in short_controls.toml.
+# E7 (bonus): wrong nu in the physics term. Data, IC, BC and test grid use the true nu* = problem.nu = 0.05;
+# the PDE residual uses nu_m = train.nu_pde. PINN: lambda in {0.1, 1, 10, 100} x nu_m x {R1, R2} x 3 seeds = 120;
+# physics_only (no observations in the loss): nu_m x 3 seeds = 15. MLP does not depend on nu_m: taken from E3 (lambda = 0).
+[suite]
+name = "E7_short"
+nu_m_list = [0.03, 0.04, 0.06, 0.07, 0.10]
+E7_lambda_list = [0.1, 1.0, 10.0, 100.0]
+
+[[suite.blocks]]
+name = "E7_R1"
+[suite.blocks.set]
+"data.n_obs_list" = [20]
+"data.sigma_list" = [0.05]
+[suite.blocks.sweep]
+mode = "grid"
+[suite.blocks.sweep.axes]
+"train.w_pde" = "@suite.E7_lambda_list"
+"train.nu_pde" = "@suite.nu_m_list"
+
+[[suite.blocks]]
+name = "E7_R2"
+[suite.blocks.set]
+"data.n_obs_list" = [200]
+"data.sigma_list" = [0.0]
+[suite.blocks.sweep]
+mode = "grid"
+[suite.blocks.sweep.axes]
+"train.w_pde" = "@suite.E7_lambda_list"
+"train.nu_pde" = "@suite.nu_m_list"
+
+[[suite.blocks]]
+name = "E7_nodata"          # P1 generated for metrics only; w_data = 0 keeps it out of the loss
+[suite.blocks.set]
+"data.n_obs_list" = [20]
+"data.sigma_list" = [0.05]
+"train.w_data" = 0.0
+"train.w_pde" = 1.0
+[suite.blocks.sweep]
+mode = "grid"
+[suite.blocks.sweep.axes]
+"train.nu_pde" = "@suite.nu_m_list"
+[[suite.blocks.variants]]
+name = "physics_only"
+
+[train]
+steps = 5000
