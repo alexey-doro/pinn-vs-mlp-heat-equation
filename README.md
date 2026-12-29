@@ -6,6 +6,8 @@ Final team project for the university course *AI Through the Lens of Mathematics
 
 **Authors:** Lev Svetlitskiy, Alexey Dorovskiy, Maxim Zverev
 
+**Affiliation:** [HSE University](https://www.hse.ru/en/), Russia
+
 When does a known partial differential equation (PDE) improve neural reconstruction of a temperature field from sparse or noisy observations? We compare a standard multilayer perceptron (MLP) with a physics-informed neural network (PINN) under a controlled experimental protocol, then investigate when the physical constraint helps, when it fails, and what a small PDE residual actually guarantees.
 
 Our results support the use of **known physics as an inductive bias**, particularly in the tested sparse, noisy-data regime. They do not establish that a neural network discovers an unknown physical law. Accurate prediction also depends on the initial and boundary conditions, the validity of the supplied physics, the balance of loss terms and the effectiveness of optimisation.
@@ -27,23 +29,24 @@ Our results support the use of **known physics as an inductive bias**, particula
 
 We study the one-dimensional heat equation on a finite interval with homogeneous Dirichlet boundary conditions:
 
-$$
+```math
 \begin{aligned}
 \partial_t u &= \nu\,\partial_{xx}u, \qquad (x,t)\in(0,L)\times(0,T),\\
 u(x,0)&=u_0(x),\\
 u(0,t)&=u(L,t)=0.
 \end{aligned}
-$$
+```
 
-The main experiments use $L=T=1$ and true diffusivity $\nu^*=0.05$. The analytical reference solution is a Fourier sine expansion:
+The main experiments use $L=T=1$ and true diffusivity $`\nu^{\ast}=0.05`$. The analytical reference solution is a Fourier sine expansion:
 
-$$
-u^*(x,t)=\sum_{n\geq 1} c_n\exp\!\left[-\nu^*\left(\frac{n\pi}{L}\right)^2t\right]\sin\!\left(\frac{n\pi x}{L}\right),
-\qquad
-c_n=\frac{2}{L}\int_0^L u_0(x)\sin\!\left(\frac{n\pi x}{L}\right)\,dx.
-$$
+```math
+\begin{aligned}
+u^{\ast}(x,t) &= \sum_{n\geq 1} c_n\exp\!\left[-\nu^{\ast}\left(\frac{n\pi}{L}\right)^2t\right]\sin\!\left(\frac{n\pi x}{L}\right),\\
+c_n &= \frac{2}{L}\int_0^L u_0(x)\sin\!\left(\frac{n\pi x}{L}\right)\,dx.
+\end{aligned}
+```
 
-This provides a known ground truth for evaluating reconstruction errors without relying on a numerical reference solver. The two main initial profiles are $u_0(x)=\sin(\pi x)$ and $u_0(x)=\sin(\pi x)+0.4\sin(3\pi x)$ on the unit interval.
+This provides a known ground truth for evaluating reconstruction errors without relying on a numerical reference solver. The two main initial profiles are $`u_0(x)=\sin(\pi x)`$ and $`u_0(x)=\sin(\pi x)+0.4\sin(3\pi x)`$ on the unit interval.
 
 ![Exact heat-equation solution for profile A and spatial profiles at successive times](figures/baseline/summary/F2_exact_solution.png)
 
@@ -51,63 +54,63 @@ This provides a known ground truth for evaluating reconstruction errors without 
 
 ### MLP versus PINN
 
-Both baseline models have the same architecture: two inputs $(x,t)$, three hidden layers of width 32 with `tanh` activations, and a scalar output $u_\theta(x,t)$ (2,241 trainable parameters). The paired runs share observations, noise and initial network weights.
+Both baseline models have the same architecture: two inputs $(x,t)$, three hidden layers of width 32 with `tanh` activations, and a scalar output $`u_\theta(x,t)`$ (2,241 trainable parameters). The paired runs share observations, noise and initial network weights.
 
 The standard MLP minimises the mean-squared errors on the interior observations, sampled initial condition (IC) and sampled boundary conditions (BC). The soft PINN adds a mean-squared PDE residual:
 
-$$
+```math
 \begin{aligned}
 \mathcal L_{\mathrm{MLP}}&=\mathcal L_{\mathrm{data}}+\mathcal L_{\mathrm{IC}}+\mathcal L_{\mathrm{BC}},\\
 \mathcal L_{\mathrm{PINN}}&=\mathcal L_{\mathrm{MLP}}+\lambda\mathcal L_{\mathrm{PDE}},\\
 \mathcal L_{\mathrm{PDE}}&=\frac{1}{N_r}\sum_{k=1}^{N_r}\left|r_\theta(x_k^{(r)},t_k^{(r)})\right|^2,\\
 r_\theta&=\partial_t u_\theta-\nu\,\partial_{xx}u_\theta.
 \end{aligned}
-$$
+```
 
-Coordinate derivatives are computed by automatic differentiation. The collocation points do not require temperature labels. The baseline is not an interior-data-only regressor: it receives the same IC and BC samples as the standard PINN. Setting $\lambda=0$ recovers the original MLP objective.
+Coordinate derivatives are computed by automatic differentiation. The collocation points do not require temperature labels. The baseline is not an interior-data-only regressor: it receives the same IC and BC samples as the standard PINN. Setting $`\lambda=0`$ recovers the original MLP objective.
 
 ## Main findings
 
 ### 1. Known physics improves reconstruction in the tested regimes
 
-The standard PINN ($\lambda=1$) achieves lower test RMSE than the original MLP in **all 24 paired comparisons** of E2 (four sample sizes, two noise levels and three seeds). The ranking persists on a restricted interior test grid that excludes the initial and final time slices, spatial boundaries and training points. These are paired, partly dependent comparisons, not 24 independent statistical trials.
+The standard PINN ($`\lambda=1`$) achieves lower test RMSE than the original MLP in **all 24 paired comparisons** of E2 (four sample sizes, two noise levels and three seeds). The ranking persists on a restricted interior test grid that excludes the initial and final time slices, spatial boundaries and training points. These are paired, partly dependent comparisons, not 24 independent statistical trials.
 
 ![Test RMSE and paired MLP-to-PINN error ratios across sample sizes and noise levels](figures/baseline/summary/F13_error_vs_N_rmse.png)
 
 *E2: test RMSE versus the number of observations. The upper panels show mean errors and seed-level variation; the lower panels show paired MLP/PINN RMSE ratios. A lower error bar extending below zero represents variability, not a negative individual RMSE ratio. The relative advantage is not monotone in sample size.*
 
-To test whether the original MLP is an overly weak baseline, we also examine regularisation and early stopping. On seven new seeds (45–51), with configurations fixed before those runs, the standard PINN retains its advantage in R1 (20 noisy interior observations, $\sigma=0.05$):
+To test whether the original MLP is an overly weak baseline, we also examine regularisation and early stopping. On seven new seeds (45–51), with configurations fixed before those runs, the standard PINN retains its advantage in R1 (20 noisy interior observations, $`\sigma=0.05`$):
 
 | Reference model | Geometric mean of paired RMSE ratios (reference / PINN) | PINN wins |
 | --- | ---: | ---: |
 | Original MLP | 10.83 | 7/7 |
 | Strengthened MLP (early-stopped AdamW) | 3.65 | 7/7 |
-| Strengthened L2 baseline (validation-selected explicit penalty, $\alpha=10^{-3}$) | 3.52 | 7/7 |
+| Strengthened L2 baseline (validation-selected explicit penalty, $`\alpha=10^{-3}`$) | 3.52 | 7/7 |
 
-For the last comparison, the descriptive 95% Student-$t$ interval is [2.42, 5.14], assuming independent, approximately normal log ratios. See [the report, Section 3.1](docs/paper/PINN_final_report.pdf) and the [seed-extension figure](figures/extensions/summary/G21_extended_seeds.png), which shows both the development and confirmation seeds.
+For the last comparison, the descriptive 95% Student-$`t`$ interval is [2.42, 5.14], assuming independent, approximately normal log ratios. See [the report, Section 3.1](docs/paper/PINN_final_report.pdf) and the [seed-extension figure](figures/extensions/summary/G21_extended_seeds.png), which shows both the development and confirmation seeds.
 
 A separate 10-second equal-training-time control also favours the standard PINN over the original MLP in R1. It is limited to one regime and does not establish a general computational advantage or equal-time superiority against strengthened baselines.
 
 ### 2. A small PDE residual is not sufficient for a correct solution
 
-The heat equation alone does not determine the initial-boundary value solution. For instance, the identically zero field has zero PDE residual but generally fails to match the initial profile. The loss ablation (E3c) illustrates the distinction: the PDE-only model has an independently evaluated residual RMS of $3.09\times10^{-5}$, but a test RMSE of $0.553$. Both initial and boundary information matter.
+The heat equation alone does not determine the initial-boundary value solution. For instance, the identically zero field has zero PDE residual but generally fails to match the initial profile. The loss ablation (E3c) illustrates the distinction: the PDE-only model has an independently evaluated residual RMS of $`3.09\times10^{-5}`$, but a test RMSE of $0.553$. Both initial and boundary information matter.
 
-The report derives stability estimates that remain applicable when the neural approximation satisfies boundary conditions only approximately. Let $e=u_\theta-u^*$, $r=\partial_t u_\theta-\nu^*\partial_{xx}u_\theta$, and define the linear lifting of the actual boundary errors by
+The report derives stability estimates that remain applicable when the neural approximation satisfies boundary conditions only approximately. Let $`e=u_\theta-u^{\ast}`$, $`r=\partial_t u_\theta-\nu^{\ast}\partial_{xx}u_\theta`$, and define the linear lifting of the actual boundary errors by
 
-$$
+```math
 b(x,t)=\left(1-\frac{x}{L}\right)e(0,t)+\frac{x}{L}e(L,t).
-$$
+```
 
 Using boundary lifting, an energy inequality and Poincaré's inequality gives the dissipative estimate
 
-$$
+```math
 \begin{aligned}
 \|e(t)\|_{L^2} \leq {}& e^{-\alpha t}\|e(0)-b(0)\|_{L^2}+\|b(t)\|_{L^2}\\
 &+\int_0^t e^{-\alpha(t-s)}\|r(s)-\partial_s b(s)\|_{L^2}\,ds,
 \end{aligned}
-$$
+```
 
-where $\alpha=\nu^*\pi^2/L^2$ and the norms are spatial. The estimate assumes sufficient regularity and uses continuous quantities, not just the sampled training loss.
+where $`\alpha=\nu^{\ast}\pi^2/L^2`$ and the norms are spatial. The estimate assumes sufficient regularity and uses continuous quantities, not just the sampled training loss.
 
 In the expanded numerical audit of **1,037 stored weight-set entries**, the original estimate (which assumes exact boundary values) exhibits 38 resolved violations when applied to the stored approximations. None of the three boundary-corrected estimates exhibits a violation above the prescribed numerical tolerance. This is numerical validation, not a rigorous continuous certificate for each trained network. The mathematical guarantee follows from the derivation under its assumptions.
 
@@ -127,11 +130,11 @@ See [the report, Section 5](docs/paper/PINN_final_report.pdf), the [optimiser co
 
 ### 4. An inaccurate physical model can produce an inaccurate prediction
 
-We deliberately use an incorrect diffusivity $\nu_m$ in the training residual. Writing $r_m=\partial_t u_\theta-\nu_m\partial_{xx}u_\theta$ and $r^*=\partial_t u_\theta-\nu^*\partial_{xx}u_\theta$, we obtain
+We deliberately use an incorrect diffusivity $`\nu_m`$ in the training residual. Writing $`r_m=\partial_t u_\theta-\nu_m\partial_{xx}u_\theta`$ and $`r^{\ast}=\partial_t u_\theta-\nu^{\ast}\partial_{xx}u_\theta`$, we obtain
 
-$$
-r^*=r_m+(\nu_m-\nu^*)\partial_{xx}u_\theta.
-$$
+```math
+r^{\ast}=r_m+(\nu_m-\nu^{\ast})\partial_{xx}u_\theta.
+```
 
 A low residual for the assumed equation therefore does not certify a low residual for the true equation. The analytical solution of the wrong equation gives a benchmark for model misspecification, against which the physics-only networks are compared.
 
@@ -139,13 +142,13 @@ A low residual for the assumed equation therefore does not certify a low residua
 
 *E7: analytical wrong-equation benchmark and neural prediction errors in R1 and R2. The dashed MLP reference in this figure is the original MLP, not the strengthened L2 baseline.*
 
-In R1 at 20,000 Adam steps, wrong-diffusivity PINNs beat the original MLP in all 20 tested $(\nu_m,\lambda)$ cells, but the strengthened L2 baseline in only **9 of 20** cells, comparing cell-mean RMSE over three seeds. In R2, there are no wins against the original MLP at either tested budget. The wrong-physics advantage also depends on the training budget.
+In R1 at 20,000 Adam steps, wrong-diffusivity PINNs beat the original MLP in all 20 tested $`(\nu_m,\lambda)`$ cells, but the strengthened L2 baseline in only **9 of 20** cells, comparing cell-mean RMSE over three seeds. In R2, there are no wins against the original MLP at either tested budget. The wrong-physics advantage also depends on the training budget.
 
 See [the report, Section 6](docs/paper/PINN_final_report.pdf) and the [training-budget comparison](figures/controls/F22_E7_budget.png).
 
 ### 5. Global error metrics can conceal failed recovery
 
-The mode-24 stress test uses the initial profile $\sin(\pi x)+0.1\sin(24\pi x)$ and 50 noise-free interior observations. Neither network recovers the rapidly decaying mode: the mean signed initial coefficient is 0.000613 for the MLP and 0.000290 for the PINN, compared with the exact coefficient 0.100000. Yet both have relatively low global RMSE (0.00731 and 0.00709, respectively). Rapid physical decay can make a global space-time metric insensitive to missing early-time oscillations; it does not, by itself, explain why the models fail to learn the initial mode.
+The mode-24 stress test uses the initial profile $`\sin(\pi x)+0.1\sin(24\pi x)`$ and 50 noise-free interior observations. Neither network recovers the rapidly decaying mode: the mean signed initial coefficient is 0.000613 for the MLP and 0.000290 for the PINN, compared with the exact coefficient 0.100000. Yet both have relatively low global RMSE (0.00731 and 0.00709, respectively). Rapid physical decay can make a global space-time metric insensitive to missing early-time oscillations; it does not, by itself, explain why the models fail to learn the initial mode.
 
 The temporal extrapolation experiments also favour PINN over the original MLP in the tested settings, but must be interpreted according to whether future boundary and collocation information is supplied. They have not been repeated against strengthened MLP baselines. See [the report, Section 7](docs/paper/PINN_final_report.pdf) and the [additional controls](figures/controls/F21_controls.png).
 
@@ -164,14 +167,14 @@ The original controlled protocol uses the following settings unless an experimen
 
 | Component | Setting |
 | --- | --- |
-| Interior data | $N\in\lbrace10,20,50,200\rbrace$; independent Gaussian noise with $\sigma\in\lbrace0,0.05\rbrace$; nested random subsets |
+| Interior data | $`N\in\lbrace10,20,50,200\rbrace`$; independent Gaussian noise with $`\sigma\in\lbrace0,0.05\rbrace`$; nested random subsets |
 | Initial and boundary data | 50 exact IC points and 50 BC times on each endpoint |
 | Physics collocation | 1,000 fixed collocation points |
-| Optimisation | Full-batch Adam, 20,000 steps, cosine learning rate from $10^{-3}$ to $10^{-5}$; CPU, float32 |
+| Optimisation | Full-batch Adam, 20,000 steps, cosine learning rate from $`10^{-3}`$ to $`10^{-5}`$; CPU, float32 |
 | Pairing | Shared data, noise and Xavier-uniform initialisation; development seeds 42–44 |
-| Evaluation | $100\times100$ test grid; 10,000 independent residual points; dense IC/BC diagnostics |
-| R1 | Scarce noisy observations: $N=20$, $\sigma=0.05$ |
-| R2 | Ample clean observations: $N=200$, $\sigma=0$ |
+| Evaluation | $`100\times100`$ test grid; 10,000 independent residual points; dense IC/BC diagnostics |
+| R1 | Scarce noisy observations: $N=20$, $`\sigma=0.05`$ |
+| R2 | Ample clean observations: $N=200$, $`\sigma=0`$ |
 | Confirmation | Seven new seeds, 45–51, with configurations fixed before these runs |
 
 ### Experiment stages
@@ -186,7 +189,7 @@ The original series contains 303 cases. The extension summary contains 484 compa
 
 The extension questions were formulated after the baseline results were known. The separate extension implementations in `heatpinn.extensions` are not interchangeable with the baseline modules.
 
-**Baseline terminology.** The original L2 control uses Adam weight decay $10^{-4}$ (equivalent to an explicit penalty coefficient $\alpha=5\times10^{-5}$). The strengthened L2 baseline uses the validation-selected explicit penalty $\alpha=10^{-3}$. The strengthened MLP denotes a third configuration: the selected early-stopped AdamW model. These must not be conflated.
+**Baseline terminology.** The original L2 control uses Adam weight decay $`10^{-4}`$ (equivalent to an explicit penalty coefficient $`\alpha=5\times10^{-5}`$). The strengthened L2 baseline uses the validation-selected explicit penalty $`\alpha=10^{-3}`$. The strengthened MLP denotes a third configuration: the selected early-stopped AdamW model. These must not be conflated.
 
 The complete experimental protocol, run identifiers, metrics and selection procedures are documented in [methodology.md](docs/methodology.md).
 
@@ -344,6 +347,8 @@ This leaves the published report untouched. The figure-generation commands and s
 ## Authors and license
 
 Lev Svetlitskiy, Alexey Dorovskiy and Maxim Zverev. Final team project for *AI Through the Lens of Mathematics*, 29 December 2026.
+
+**Affiliation:** [HSE University](https://www.hse.ru/en/), Russia
 
 The project's original source code is distributed under the MIT License; see [LICENSE](LICENSE) and the note on presentation materials below. References are included in the [research report](docs/paper/PINN_final_report.pdf).
 

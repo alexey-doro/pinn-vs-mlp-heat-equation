@@ -5,10 +5,13 @@ type: software
 authors:
   - family-names: Svetlitskiy
     given-names: Lev
+    affiliation: HSE University
   - family-names: Dorovskiy
     given-names: Alexey
+    affiliation: HSE University
   - family-names: Zverev
     given-names: Maxim
+    affiliation: HSE University
 license: MIT
 repository-code: "https://github.com/alexey-doro/pinn-vs-mlp-heat-equation"
 preferred-citation:
@@ -17,10 +20,13 @@ preferred-citation:
   authors:
     - family-names: Svetlitskiy
       given-names: Lev
+      affiliation: HSE University
     - family-names: Dorovskiy
       given-names: Alexey
+      affiliation: HSE University
     - family-names: Zverev
       given-names: Maxim
+      affiliation: HSE University
   year: 2026
   month: 12
   notes: "Final team project for AI Through the Lens of Mathematics, dated 29 December 2026."
